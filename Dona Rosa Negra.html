@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Calendario Estrategico 30 Dias: Casa da Dona Rosa Negra da Calunga</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0a0e;--bg2:#111118;--bg3:#181820;--bg4:#1f1f2a;
+  --gold:#c9a84c;--gold2:#e8c96e;--gold3:#f5e0a0;
+  --pur:#7c3aed;--pur2:#a855f7;--pur3:#d8b4fe;
+  --txt:#f0ede8;--txt2:#c8c4bc;--txt3:#8a8680;
+  --border:rgba(201,168,76,.18);--border2:rgba(124,58,237,.22);
+  --r:14px;--r2:10px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--txt);font-family:'DM Sans',sans-serif;min-height:100vh;padding-bottom:calc(env(safe-area-inset-bottom) + 1rem)}
+.topbar{position:sticky;top:0;z-index:100;background:rgba(10,10,14,.95);backdrop-filter:blur(14px);border-bottom:1px solid var(--border);padding:.6rem 1.2rem;display:flex;align-items:center;gap:.7rem}
+.topbar img{width:34px;height:34px;object-fit:contain}
+.topbar-name{font-family:'DM Serif Display',serif;font-size:.95rem;color:var(--gold2);line-height:1.1}
+.topbar-sub{font-size:.68rem;color:var(--txt3);letter-spacing:.05em;text-transform:uppercase}
+.hero{padding:1.6rem 1.2rem 1.2rem;border-bottom:1px solid var(--border);text-align:center;background:linear-gradient(180deg,rgba(124,58,237,.06) 0%,transparent 100%)}
+.hero-tag{display:inline-block;background:linear-gradient(135deg,var(--pur),var(--gold));color:#fff;font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:.28rem .75rem;border-radius:20px;margin-bottom:.7rem}
+.hero h1{font-family:'DM Serif Display',serif;font-size:clamp(1.2rem,4.5vw,1.8rem);color:var(--gold2);line-height:1.25;margin-bottom:.35rem}
+.hero p{font-size:.83rem;color:var(--txt2);max-width:480px;margin:0 auto}
+.prog-wrap{padding:.8rem 1.2rem;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:.9rem;background:var(--bg2)}
+.prog-track{flex:1;height:7px;background:var(--bg4);border-radius:4px;overflow:hidden}
+.prog-fill{height:100%;background:linear-gradient(90deg,var(--pur),var(--gold));border-radius:4px;transition:width .4s ease;width:0%}
+.prog-nums{font-size:.8rem;font-weight:600;color:var(--gold2);white-space:nowrap}
+.seals{display:flex;gap:.5rem}
+.seal{font-size:.75rem;padding:.18rem .5rem;border-radius:8px;background:var(--bg4);color:var(--txt3);transition:.3s;border:1px solid transparent;font-weight:600}
+.seal.active{background:rgba(201,168,76,.14);color:var(--gold2);border-color:var(--border)}
+nav{padding:.5rem .8rem;border-bottom:1px solid var(--border);background:var(--bg2);display:flex;flex-wrap:wrap;gap:.35rem;position:sticky;top:52px;z-index:90}
+.tbtn{background:var(--bg3);border:1px solid var(--border);border-radius:8px;color:var(--txt2);font-size:.78rem;font-weight:600;padding:.42rem .85rem;cursor:pointer;transition:.2s;font-family:'DM Sans',sans-serif}
+.tbtn:hover{color:var(--gold2)}
+.tbtn.on{background:linear-gradient(135deg,rgba(124,58,237,.25),rgba(201,168,76,.18));border-color:var(--gold);color:var(--gold2)}
+.tpanel{display:none;padding:1.1rem 1.2rem}
+.tpanel.on{display:block}
+.stitle{font-family:'DM Serif Display',serif;font-size:1.1rem;color:var(--gold2);margin-bottom:1rem;padding-bottom:.5rem;border-bottom:1px solid var(--border)}
+.dblock{background:var(--bg2);border:1px solid var(--border);border-radius:var(--r);padding:1rem 1.1rem;margin-bottom:.9rem}
+.dblock h3{font-family:'DM Serif Display',serif;font-size:.95rem;color:var(--gold);margin-bottom:.6rem}
+.dblock p,.dblock li{font-size:.84rem;color:var(--txt2);line-height:1.65}
+.dblock ul{padding-left:1.1rem;margin-top:.3rem}
+.dblock li{margin-bottom:.3rem}
+.dblock strong{color:var(--txt);font-weight:600}
+.bio-box{background:rgba(201,168,76,.07);border:1px solid var(--gold);border-radius:var(--r2);padding:.9rem 1rem;margin-top:.5rem;font-size:.86rem;color:var(--txt);line-height:1.7;white-space:pre-line}
+.bio-box strong{color:var(--gold2)}
+.pilar-card{background:var(--bg3);border:1px solid var(--border2);border-radius:var(--r);padding:.9rem 1rem;margin-bottom:.75rem}
+.pilar-card h4{font-family:'DM Serif Display',serif;font-size:.9rem;color:var(--pur3);margin-bottom:.4rem}
+.pilar-card p{font-size:.82rem;color:var(--txt2);line-height:1.6}
+.fbtn-row{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:.9rem}
+.fbtn{background:var(--bg3);border:1px solid var(--border);border-radius:8px;color:var(--txt3);font-size:.74rem;font-weight:600;padding:.3rem .7rem;cursor:pointer;transition:.2s;font-family:'DM Sans',sans-serif}
+.fbtn.on,.fbtn:hover{background:rgba(201,168,76,.12);color:var(--gold2);border-color:var(--gold)}
+.dcard{background:var(--bg2);border:1px solid var(--border);border-radius:var(--r);margin-bottom:.7rem;overflow:hidden;transition:.2s}
+.dcard.done{opacity:.6;border-color:rgba(201,168,76,.4)}
+.dcard.hidden{display:none}
+.dcard-head{padding:.75rem 1rem;display:flex;align-items:center;gap:.7rem;cursor:pointer}
+.dnum{min-width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,var(--pur),var(--gold));display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.75rem;color:#fff;flex-shrink:0}
+.dcard-title{flex:1;min-width:0}
+.dcard-title h4{font-size:.84rem;font-weight:600;color:var(--txt);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dcard-title p{font-size:.72rem;color:var(--txt3);margin-top:.1rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dfmt{font-size:.66rem;font-weight:700;padding:.15rem .45rem;border-radius:6px;white-space:nowrap;flex-shrink:0}
+.dfmt.reel{background:rgba(124,58,237,.2);color:var(--pur3)}
+.dfmt.car{background:rgba(201,168,76,.14);color:var(--gold2)}
+.dfmt.est{background:rgba(16,185,129,.12);color:#6ee7b7}
+.dchk{width:17px;height:17px;accent-color:var(--gold);cursor:pointer;flex-shrink:0}
+.dcard-body{display:none;padding:.8rem 1rem 1rem;border-top:1px solid var(--border)}
+.dcard-body.open{display:block}
+.drow{margin-bottom:.7rem}
+.drow-label{font-size:.66rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:.25rem}
+.drow-val{font-size:.82rem;color:var(--txt2);line-height:1.6}
+.drow-val strong{color:var(--txt)}
+.slides-box{background:var(--bg3);border-radius:var(--r2);padding:.6rem .8rem;margin-top:.3rem}
+.slides-box p{font-size:.8rem;color:var(--txt2);line-height:1.55;padding:.35rem 0;border-bottom:1px solid rgba(255,255,255,.05)}
+.slides-box p:last-child{border-bottom:none}
+.ach-grid{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-top:.5rem}
+.ach{background:var(--bg3);border:1px solid var(--border);border-radius:var(--r2);padding:.8rem;text-align:center;opacity:.45;transition:.3s}
+.ach.unlocked{opacity:1;border-color:var(--gold);background:rgba(201,168,76,.08)}
+.ach-ico{font-size:1.5rem;margin-bottom:.3rem}
+.ach-name{font-size:.78rem;font-weight:700;color:var(--gold2);margin-bottom:.2rem}
+.ach-desc{font-size:.7rem;color:var(--txt3)}
+.bonus-section{margin-bottom:1.2rem}
+.bonus-section h3{font-family:'DM Serif Display',serif;font-size:.95rem;color:var(--gold2);margin-bottom:.7rem}
+.story-card{background:var(--bg3);border:1px solid var(--border);border-radius:var(--r);padding:.9rem 1rem;margin-bottom:.75rem}
+.story-card h4{font-size:.82rem;font-weight:700;color:var(--pur3);margin-bottom:.5rem}
+.story-card ul{padding-left:1.1rem}
+.story-card li{font-size:.8rem;color:var(--txt2);line-height:1.6;margin-bottom:.25rem}
+.story-card strong{color:var(--txt)}
+.rcard{background:var(--bg2);border:1px solid var(--border);border-radius:var(--r);margin-bottom:1.4rem;overflow:hidden}
+.rcard-head{padding:1rem 1.2rem;border-bottom:1px solid var(--border);display:flex;align-items:flex-start;gap:.9rem}
+.rcard-num{min-width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--pur),var(--gold));display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.9rem;color:#fff;flex-shrink:0}
+.rcard-info h2{font-family:'DM Serif Display',serif;font-size:1rem;color:var(--gold2);margin-bottom:.2rem}
+.rcard-meta{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.35rem}
+.badge{display:inline-block;padding:.18rem .55rem;border-radius:8px;font-size:.68rem;font-weight:700}
+.badge.nicho{background:rgba(124,58,237,.2);color:var(--pur3)}
+.badge.dur{background:rgba(201,168,76,.15);color:var(--gold2)}
+.rcard-body{padding:1.1rem 1.2rem}
+.bloco{margin-bottom:1.1rem}
+.bloco-label{font-size:.68rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--gold);margin-bottom:.45rem;display:flex;align-items:center;gap:.4rem}
+.bloco-label::after{content:'';flex:1;height:1px;background:var(--border)}
+.cena-box{background:rgba(124,58,237,.08);border:1px solid var(--border2);border-radius:var(--r2);padding:.8rem 1rem;margin:.4rem 0}
+.cena-box p{font-size:.8rem;color:var(--txt2);line-height:1.55;margin-bottom:.3rem}
+.cena-box strong{color:var(--pur3)}
+.fala{background:var(--bg3);border-left:3px solid var(--gold);border-radius:0 var(--r2) var(--r2) 0;padding:.85rem 1rem;margin:.5rem 0}
+.fala p{font-size:.85rem;color:var(--txt);line-height:1.7;margin-bottom:.4rem}
+.fala p:last-child{margin-bottom:0}
+.beat{font-size:.7rem;font-weight:700;color:var(--pur2);text-transform:uppercase;letter-spacing:.07em;margin:.4rem 0 .15rem;display:block}
+.beat:first-child{margin-top:0}
+.leg-box{background:rgba(201,168,76,.06);border:1px solid var(--border);border-radius:var(--r2);padding:.9rem 1rem}
+.leg-box p{font-size:.83rem;color:var(--txt2);line-height:1.65;margin-bottom:.4rem}
+.cta-line{color:var(--gold2);font-weight:600;margin-top:.6rem;display:block;font-size:.83rem}
+.tip{font-size:.75rem;color:var(--txt3);font-style:italic;margin-top:.5rem;padding:.5rem .8rem;border-radius:var(--r2);background:var(--bg4)}
+.toast{position:fixed;bottom:calc(env(safe-area-inset-bottom)+1.2rem);left:50%;transform:translateX(-50%) translateY(20px);background:var(--gold);color:#0a0a0e;font-size:.82rem;font-weight:700;padding:.5rem 1.1rem;border-radius:20px;opacity:0;transition:.3s;pointer-events:none;white-space:nowrap;z-index:999}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+footer{text-align:center;padding:1.8rem 1.2rem;border-top:1px solid var(--border);margin-top:.5rem}
+footer img{width:48px;height:48px;object-fit:contain;margin-bottom:.5rem}
+footer p{font-size:.74rem;color:var(--txt3);line-height:1.7}
+footer a{color:var(--gold);text-decoration:none;font-weight:600}
+@media(max-width:480px){.ach-grid{grid-template-columns:1fr}.hero h1{font-size:1.2rem}.tbtn{font-size:.72rem;padding:.38rem .7rem}}
+@media(max-width:360px){.tbtn{font-size:.7rem;padding:.32rem .6rem}}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <img src= + logo +  alt="CF Performance Digital">
+  <div>
+    <div class="topbar-name">CF Performance Digital</div>
+    <div class="topbar-sub">Calendario Estrategico</div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-tag">Casa da Dona Rosa Negra da Calunga</div>
+  <h1>Diagnostico, Posicionamento<br>e Calendario de 30 Dias</h1>
+  <p>Estrategia completa para crescimento organico e conversao no nicho de espiritualidade e Quimbanda Luciferiana.</p>
+</div>
+
+<div class="prog-wrap">
+  <div class="prog-track"><div class="prog-fill" id="pbar"></div></div>
+  <div class="prog-nums" id="pnums">0/30</div>
+  <div class="seals">
+    <span class="seal" id="s-bro">Bronze</span>
+    <span class="seal" id="s-sil">Prata</span>
+    <span class="seal" id="s-gol">Ouro</span>
+  </div>
+</div>
+
+<nav>
+  <button class="tbtn on" onclick="goTab('tp-diag',this)">Diagnostico</button>
+  <button class="tbtn" onclick="goTab('tp-pos',this)">Posicionamento</button>
+  <button class="tbtn" onclick="goTab('tp-ed',this)">Editorial</button>
+  <button class="tbtn" onclick="goTab('tp-cal',this)">Calendario</button>
+  <button class="tbtn" onclick="goTab('tp-ach',this)">Conquistas</button>
+  <button class="tbtn" onclick="goTab('tp-bonus',this)">Bonus</button>
+</nav>
+
+<div id="tp-diag" class="tpanel on">
+<p class="stitle">Diagnostico Estrategico do Perfil</p>
+
+<div class="dblock">
+<h3>Posicionamento atual</h3>
+<p>O perfil comunica dois perfis distintos ao mesmo tempo: um terreiro de Quimbanda com praticas ritualisticas visiveis em giras e cortes de videos, e uma prateleira de servicos espirituais precificados com tabela de precos direta. Essa divisao cria ambiguidade. O visitante nao sabe se esta diante de um centro religioso, de um prestador de servicos espirituais ou de um sacerdote que atende individualmente.</p>
+<p style="margin-top:.5rem">A marca d'agua usa <strong>@tataolokunona</strong>, a bio menciona esse mesmo handle, mas o perfil se chama <strong>@casadadonarosanegradacalunga</strong>. Para quem chega pela primeira vez, isso gera duvida sobre quem esta por tras do servico e quem e a autoridade espiritual central.</p>
+<p style="margin-top:.5rem">Os posts de oferta com tabela de precos exposta e valores como R$ 7.000 (Pacto com Belzebu) ao lado de R$ 150 (Banhos) criam uma percepcao de cardapio, nao de consulta especializada. Em nichos de espiritualidade com ticket alto, a venda por tabela de precos visivel reduz percepcao de valor e atrai comparacao com concorrentes.</p>
+</div>
+
+<div class="dblock">
+<h3>Pontos criticos de bloqueio</h3>
+<ul>
+<li><strong>Identidade dividida:</strong> dois handles disputando espaco (@casadadonarosanegradacalunga e @tataolokunona) sem hierarquia clara entre o templo e o sacerdote.</li>
+<li><strong>Tabela de precos exposta no grid:</strong> posts com valor de cada trabalho visiveis no feed tornam o servico comparavel e depreciam o posicionamento premium do nicho.</li>
+<li><strong>Ausencia de conteudo educativo-religioso:</strong> o grid quase nao tem conteudo que explique a Quimbanda Luciferiana, sua cosmologia, seus Exus e Marias, sua diferenca das outras correntes. Quem nao conhece a religiao nao tem caminho de entrada.</li>
+<li><strong>Categoria da conta:</strong> esta como "Centro religioso", o que limita os recursos comerciais disponiveis para perfis de criadores ou prestadores de servico.</li>
+<li><strong>Grid fragmentado:</strong> reels de gira ao lado de posts de oferta ao lado de frases motivacionais. Nao ha linha visual ou tematica coerente que posicione autoridade.</li>
+<li><strong>Call to action difuso:</strong> beacons.ai no link, mas a bio nao entrega transformacao, nao ha proposta de valor clara para quem ainda nao conhece a casa.</li>
+</ul>
+</div>
+
+<div class="dblock">
+<h3>Dores visiveis do publico</h3>
+<ul>
+<li>Situacoes estagnadas que nao mudam com esforco proprio: financas, relacionamentos, carreira.</li>
+<li>Sensacao de que ha "algo pesando" ou bloqueando a vida sem causa aparente.</li>
+<li>Ja tentou outros trabalhos espirituais e nao teve resultado.</li>
+<li>Duvida sobre qual entidade ou linha espiritual e a certa para o seu caso.</li>
+<li>Medo de ser enganado por quem promete resultado garantido.</li>
+</ul>
+</div>
+
+<div class="dblock">
+<h3>Dores ocultas do publico</h3>
+<ul>
+<li>Vergonha de buscar ajuda espiritual por medo de julgamento social ou familiar.</li>
+<li>Inseguranca sobre se "merece" receber essa ajuda ou se a situacao e "grave o suficiente".</li>
+<li>Medo real do contato com entidades do povo da rua, misturando respeito com terror.</li>
+<li>Necessidade de se sentir visto e compreendido por alguem com autoridade espiritual real.</li>
+<li>Desconfianca estrutural: ja foi enganado antes e nao quer se expor de novo.</li>
+</ul>
+</div>
+
+<div class="dblock">
+<h3>Desejos emocionais</h3>
+<ul>
+<li>Sentir que tem alguem do lado espiritual trabalhando por eles.</li>
+<li>Ser recebido com acolhimento e sem julgamento.</li>
+<li>Sentir pertencimento a uma tradicao real, com fundamento e seriedade.</li>
+<li>Viver com a sensacao de que os caminhos estao abertos e os obstaculos foram removidos.</li>
+</ul>
+</div>
+
+<div class="dblock">
+<h3>Desejos praticos</h3>
+<ul>
+<li>Resolver um bloqueio especifico em financas, amor ou saude.</li>
+<li>Receber uma leitura que explique o que esta acontecendo na vida.</li>
+<li>Fazer um trabalho com respaldo espiritual e seguranca religiosa.</li>
+<li>Ter acesso a uma frente espiritual (abertura de caminhos, protecao) a preco acessivel como porta de entrada.</li>
+</ul>
+</div>
+
+<div class="dblock">
+<h3>Objecoes que seguram a decisao</h3>
+<ul>
+<li><strong>"Como eu sei que e de verdade?"</strong> O nicho tem muitos charlatoes. Quem nao conhece a casa nao tem referencia de autenticidade ainda.</li>
+<li><strong>"E muito caro pra algo que pode nao funcionar."</strong> Ticket de R$ 500+ sem prova social visivel e sem processo de consulta previa explicado gera resistencia financeira.</li>
+<li><strong>"Nao sei se meu caso tem solucao espiritual."</strong> O publico nao sabe se a situacao dele se encaixa no que a casa faz.</li>
+<li><strong>"E se eu precisar de mais trabalhos depois?"</strong> Medo de um ciclo sem fim de investimento.</li>
+<li><strong>"Minha familia nao aprova."</strong> Objecao externa que se manifesta internamente como culpa.</li>
+</ul>
+</div>
+
+<div class="dblock">
+<h3>Oportunidade de mercado</h3>
+<p>A maioria dos perfis de Quimbanda no Instagram ou exibe rituais sem contexto (o que afasta quem nao conhece) ou so posta tabela de precos (o que posiciona como servico barato sem autoridade). A <strong>Casa da Dona Rosa Negra da Calunga</strong> tem 14 anos de fundamento real, um Tata com identidade forte e um par de entidades centrais com personalidade propria. Isso abre espaco para um posicionamento que nenhum concorrente esta ocupando: a casa que educa antes de atender, que tem tradicao visivel no grid e que trata o cliente como alguem que veio buscar cura, nao comprar produto.</p>
+</div>
+</div>
+
+<div id="tp-pos" class="tpanel">
+<p class="stitle">Posicionamento de Marca</p>
+
+<div class="dblock">
+<h3>Territorio de marca</h3>
+<p>A marca principal e <strong>Casa da Dona Rosa Negra da Calunga</strong>, com o handle @casadadonarosanegradacalunga. O Tata Olokun Ona e a voz humana da casa, o sacerdote por tras da tradicao. Essa hierarquia precisa estar visivel: a casa e a entidade, o Tata e quem atende. As marcas d'agua nos videos devem seguir um unico padrao. O beacons.ai deve ser substituido por um link direto para WhatsApp ou agendamento.</p>
+</div>
+
+<div class="dblock">
+<h3>Nova bio estrategica</h3>
+<div class="bio-box"><strong>Casa da Dona Rosa Negra da Calunga</strong>
+Quimbanda Luciferiana: 14 anos de fundamento
+Leituras, trabalhos e consultas com Tata Olokun Ona
+Atendimento online para todo o Brasil
+Agende sua consulta</div>
+</div>
+
+<div class="dblock">
+<h3>Arquetipo de marca</h3>
+<p><strong>Principal: Sabio + Cuidador.</strong> A casa carrega conhecimento de uma tradicao de 14 anos e usa esse saber para acolher quem esta perdido. O Sabio educa, explica, abre caminhos com fundamento. O Cuidador recebe sem julgamento, escuta e resolve.</p>
+<p style="margin-top:.5rem"><strong>Aplicacao pratica:</strong> o tom dos conteudos equilibra ensinamento com acolhimento. Nunca postura de superioridade ou exclusividade. A autoridade vem do saber, nao da intimidacao.</p>
+</div>
+
+<div class="dblock">
+<h3>Frase de posicionamento</h3>
+<p style="font-family:'DM Serif Display',serif;font-size:1.05rem;color:var(--gold2);line-height:1.5;margin-top:.3rem">"Quimbanda com fundamento: a casa que recebe, orienta e trabalha pela sua virada."</p>
+</div>
+</div>
+
+<div id="tp-ed" class="tpanel">
+<p class="stitle">Linha Editorial e Comunicacao</p>
+
+<div class="pilar-card">
+<h4>Pilar 1: Educacao sobre a Quimbanda</h4>
+<p>Conteudos que explicam a religiao, suas entidades, sua cosmologia e sua diferenca das outras correntes, sem revelar fundamentos internos. Objetivo: criar ponte de entrada para quem ainda nao conhece a tradicao.</p>
+</div>
+<div class="pilar-card">
+<h4>Pilar 2: Autoridade do Tata</h4>
+<p>Presenca do Tata Olokun Ona como sacerdote com historia, trajetoria e fundamento real. Bastidores da rotina espiritual, sem expor rituais privados ou de clientes. Humaniza a figura de autoridade.</p>
+</div>
+<div class="pilar-card">
+<h4>Pilar 3: Entidades da Casa</h4>
+<p>Dona Rosa Negra da Calunga, Ze Pilintra, Exu Capa Preta: quem sao, o que trabalham, como se comunicam. Conteudo que educa sobre as entidades sem revelar o que e privado de cada gira.</p>
+</div>
+<div class="pilar-card">
+<h4>Pilar 4: Transformacao e Resultado</h4>
+<p>Depoimentos, relatos de clientes (com autorizacao e sem identificar dados sensiveis), descricoes de situacoes antes e depois. Prova social que aproxima quem esta em duvida.</p>
+</div>
+<div class="pilar-card">
+<h4>Pilar 5: Desmistificacao</h4>
+<p>Corrigir mitos, medos e equivocos sobre a Quimbanda e as religioes de matriz africana. Quebrar objecoes antes que o publico as formule. Posiciona a casa como referencia de seriedade no nicho.</p>
+</div>
+<div class="pilar-card">
+<h4>Pilar 6: Orientacao Espiritual Pratica</h4>
+<p>Conteudos que ensinam como reconhecer bloqueios espirituais, quando buscar ajuda, como se preparar para uma consulta. Educa o publico para o proximo passo sem prometer resultado.</p>
+</div>
+
+<div class="dblock" style="margin-top:1rem">
+<h3>Tom por formato</h3>
+<ul>
+<li><strong>Reels (7s, sem fala):</strong> cenas do dia a dia do Tata e da casa. Silencio que cria presenca. Texto na tela com conteudo denso. A conversao vem da legenda.</li>
+<li><strong>Carrossel:</strong> educativo, narrativo. Comeca com gancho de identificacao e termina com orientacao pratica. Linguagem clara, acessivel, respeitosa.</li>
+<li><strong>Estatico:</strong> frases com peso espiritual, datas comemorativas da tradicao, comunicados da casa. Visual escuro, tipografia forte.</li>
+<li><strong>Stories:</strong> bastidor real, perguntas abertas, caixinha de duvidas, interacao com o publico. Tom mais proximo e informal que o feed.</li>
+</ul>
+</div>
+
+<div class="dblock">
+<h3>Regras de comunicacao</h3>
+<ul>
+<li><strong>Sempre:</strong> nomear as entidades com reverencia, explicar antes de oferecer, manter o acolhimento mesmo em conteudos de autoridade.</li>
+<li><strong>Nunca:</strong> prometer resultado garantido de trabalho, expor rituais privados ou dados de clientes, usar linguagem de "guru digital" ou urgencia artificial.</li>
+<li><strong>Nunca:</strong> mostrar tabela de precos no feed. O preco e informado na consulta ou no direct, depois do interesse gerado pelo conteudo.</li>
+</ul>
+</div>
+
+<div class="dblock">
+<h3>Paleta de sentimentos por funil</h3>
+<ul>
+<li><strong>Topo:</strong> curiosidade, reconhecimento, pertencimento. "Isso faz sentido comigo."</li>
+<li><strong>Meio:</strong> confianca, admiracao, seguranca. "Essa casa tem fundamento de verdade."</li>
+<li><strong>Fundo:</strong> esperanca, coragem, decisao. "Eu quero essa virada. Vou entrar em contato."</li>
+</ul>
+</div>
+</div>
+
+<div id="tp-cal" class="tpanel">
+<p class="stitle">Calendario de 30 Dias</p>
+<div class="fbtn-row">
+<button class="fbtn on" onclick="filt('all',this)">Todos</button>
+<button class="fbtn" onclick="filt('reel',this)">Reels</button>
+<button class="fbtn" onclick="filt('car',this)">Carrosseis</button>
+<button class="fbtn" onclick="filt('est',this)">Estaticos</button>
+</div>
+<div id="cal"></div>
+</div>
+
+<div id="tp-ach" class="tpanel">
+<p class="stitle">Conquistas</p>
+<div class="ach-grid" id="achl"></div>
+</div>
+
+<div id="tp-bonus" class="tpanel">
+<p class="stitle">Bonus: Stories + Roteiros de Reels</p>
+
+<div class="bonus-section">
+<h3>Stories Diarios e Semanais</h3>
+<div class="story-card">
+<h4>Stories Diarios (todo dia da semana)</h4>
+<ul>
+<li><strong>Segunda:</strong> Bastidor de inicio de semana. O que esta na agenda da casa essa semana. Enquete: "Voce ja teve uma semana em que tudo travou ao mesmo tempo?"</li>
+<li><strong>Terca:</strong> Ensinamento rapido sobre uma entidade ou conceito da Quimbanda. Tom didatico, sem revelar fundamentos internos.</li>
+<li><strong>Quarta:</strong> Pergunta aberta para a caixinha: "Qual e a sua maior duvida sobre espiritualidade?" ou "O que voce ja tentou resolver e continua parado?"</li>
+<li><strong>Quinta:</strong> Bastidor real: Tata preparando despacho, arrumando o conga, lendo buzios. Sem identificar cliente. Tom de rotina.</li>
+<li><strong>Sexta:</strong> Encerramento da semana espiritual. Frase de axe, despacho da semana, convite para agendar consulta.</li>
+<li><strong>Sabado:</strong> Tom mais leve: Tata no cotidiano, lugar de trabalho, algo pessoal sem perder a presenca de sacerdote.</li>
+<li><strong>Domingo:</strong> Reflexao sobre um tema espiritual da semana. CTA para a segunda.</li>
+</ul>
+</div>
+<div class="story-card">
+<h4>Stories Semanais Estrategicos</h4>
+<ul>
+<li><strong>Semana 1:</strong> Serie "O que e Quimbanda Luciferiana, de verdade" (um post por dia com um conceito diferente).</li>
+<li><strong>Semana 2:</strong> Serie sobre as entidades da casa: Dona Rosa Negra, Ze Pilintra, Exu Capa Preta. Um por dia.</li>
+<li><strong>Semana 3:</strong> Serie "Como saber se voce precisa de um trabalho espiritual" (sinais, situacoes, como avaliar).</li>
+<li><strong>Semana 4:</strong> Serie de depoimentos ou relatos de transformacao. Um por dia, com autorizacao.</li>
+</ul>
+</div>
+</div>
+
+<div class="bonus-section">
+<h3>Roteiros de Reels para a Casa</h3>
+
+<div class="rcard">
+<div class="rcard-head">
+<div class="rcard-num">01</div>
+<div class="rcard-info">
+<h2>O que separa Quimbanda de macumba</h2>
+<div class="rcard-meta">
+<span class="badge nicho">Desmistificacao</span>
+<span class="badge dur">60s a 90s</span>
+</div>
+</div>
+</div>
+<div class="rcard-body">
+<div class="bloco">
+<div class="bloco-label">Cena de abertura</div>
+<div class="cena-box">
+<p><strong>Take unico de 7s:</strong> Tata sentado ao lado do conga, iluminado por velas, sem olhar para a camera. Corta para fala direta.</p>
+<p><strong>Texto sobreposto nos primeiros 2s:</strong> "Quimbanda e macumba nao sao a mesma coisa."</p>
+</div>
+</div>
+<div class="bloco">
+<div class="bloco-label">Roteiro completo: fala para camera</div>
+<div class="fala">
+<span class="beat">GANCHO (0s-8s)</span>
+<p>"Quando alguem fala 'fui numa macumba', pode estar falando de qualquer coisa. Umbanda, Candomble, Quimbanda, pratica de feiticaria avulsa. Sao tradicoes completamente diferentes, com cosmologia, fundamento e forma de trabalhar distintos. Vou te explicar o que e a Quimbanda."</p>
+<span class="beat">DESENVOLVIMENTO (8s-55s)</span>
+<p>"A Quimbanda e uma religiao de matriz africana que trabalha com o povo de rua: Exu, as Marias e suas familias. Exu nao e o diabo cristao. Ele e uma entidade com personalidade propria, que trabalha dentro de uma hierarquia espiritual, com fundamento e etica."</p>
+<p>"Na Quimbanda Luciferiana, como trabalhamos aqui na casa, existe um alinhamento com a corrente luciferiana, que envolve a busca por iluminacao, autonomia espiritual e trabalho com as forcas da encruzilhada. Nao e satanismo. Nao e magia negra de filme."</p>
+<p>"Cada casa tem seu fundamento. Cada Tata tem sua corrente. O que fazemos aqui tem 14 anos de tradicao, com gira, buzios e consulta antes de qualquer trabalho."</p>
+<span class="beat">FECHAMENTO (55s-75s)</span>
+<p>"Se voce ainda nao entende bem o que e a Quimbanda, comeca por aqui. Vai ter mais conteudo sobre isso. E se tiver duvida especifica, manda no direct."</p>
+</div>
+</div>
+<div class="bloco">
+<div class="bloco-label">Legenda de alta conversao</div>
+<div class="leg-box">
+<p>Quimbanda e macumba nao sao sinonimos. A palavra macumba virou um guarda-chuva popular para qualquer pratica religiosa afro-brasileira, e esse uso apaga as diferencas reais entre tradicoes com fundamentos, cosmologias e formas de trabalhar completamente distintas.</p>
+<p>A Quimbanda Luciferiana, como trabalhamos na Casa da Dona Rosa Negra da Calunga, tem uma estrutura religiosa propria, hierarquia espiritual e uma relacao com o povo de rua que exige preparo, respeito e fundamento de quem conduz.</p>
+<p>Antes de qualquer trabalho, abrimos o oraculo. Antes de qualquer consulta, ha uma conversa. Porque o que voce precisa espiritualmente nao e o mesmo que o de outra pessoa, e um trabalho feito sem diagnostico nao tem direcao.</p>
+<span class="cta-line">Se voce quer entender mais sobre a tradicao ou precisa de uma consulta, o link de agendamento esta na bio.</span>
+</div>
+</div>
+<div class="tip">Dica de gravacao: a iluminacao de velas ao fundo cria contexto sem precisar mostrar nada do conga em detalhe. Mantem o misterio e reforca a seriedade.</div>
+</div>
+</div>
+
+<div class="rcard">
+<div class="rcard-head">
+<div class="rcard-num">02</div>
+<div class="rcard-info">
+<h2>Quando a situacao nao muda com esforco proprio</h2>
+<div class="rcard-meta">
+<span class="badge nicho">Orientacao Espiritual</span>
+<span class="badge dur">60s a 90s</span>
+</div>
+</div>
+</div>
+<div class="rcard-body">
+<div class="bloco">
+<div class="bloco-label">Cena de abertura</div>
+<div class="cena-box">
+<p><strong>Take unico de 7s:</strong> Tata caminhando devagar por um corredor ou ambiente da casa. Camera fixa, ele passa. Corta para fala.</p>
+<p><strong>Texto sobreposto nos primeiros 2s:</strong> "Voce faz, corre, trabalha. E a situacao nao muda."</p>
+</div>
+</div>
+<div class="bloco">
+<div class="bloco-label">Roteiro completo: fala para camera</div>
+<div class="fala">
+<span class="beat">GANCHO (0s-10s)</span>
+<p>"Tem gente que chega aqui depois de anos de esforco. Troca de emprego, troca de cidade, muda o relacionamento, reorganiza a vida. E a mesma coisa trava de novo. Outros caminhos, mesmo bloqueio."</p>
+<span class="beat">DESENVOLVIMENTO (10s-55s)</span>
+<p>"Quando o padrao se repete independente do esforco, pode haver uma raiz espiritual nessa trava. Nao estou dizendo que qualquer dificuldade tem causa espiritual. Estou dizendo que quando o esforco nao resolve e o ciclo se repete, vale abrir o oraculo e ver o que esta ali."</p>
+<p>"Na consulta, a gente olha para o que esta pesando no campo espiritual, se tem caminho fechado, se tem interferencia, se a espiritualidade da pessoa pede movimento. Sem diagnostico, qualquer trabalho e tiro no escuro."</p>
+<p>"Na nossa casa, o primeiro passo e sempre a consulta com buzios ou cartas. So depois, se houver indicacao espiritual, a gente fala sobre trabalho."</p>
+<span class="beat">FECHAMENTO (55s-75s)</span>
+<p>"Se voce se identificou com esse padrao, o link de agendamento esta na bio. Primeira conversa e pra entender o que esta acontecendo, nao pra vender nada."</p>
+</div>
+</div>
+<div class="bloco">
+<div class="bloco-label">Legenda de alta conversao</div>
+<div class="leg-box">
+<p>Quando a situacao nao muda com esforco, troca de ambiente ou reorganizacao de vida, o padrao de repeticao costuma ter uma raiz que vai alem do plano fisico.</p>
+<p>Isso nao significa que toda dificuldade tem causa espiritual. Significa que quando o ciclo se repete, quando a mesma trava aparece em contextos diferentes, quando voce ja fez o que estava ao seu alcance e continua no mesmo lugar, ai vale olhar para o campo espiritual com fundamento.</p>
+<p>Na Casa da Dona Rosa Negra da Calunga, o diagnostico vem antes de qualquer trabalho. A consulta e o primeiro passo, porque trabalho feito sem oraculo nao tem direcao correta.</p>
+<span class="cta-line">Se voce esta nesse ciclo e quer entender o que esta pesando, agenda uma consulta. Link na bio.</span>
+</div>
+</div>
+<div class="tip">Dica de gravacao: gravacao com iluminacao quente e tom de conversa proxima. Esse roteiro converte pela identificacao, nao pela espetacularizacao.</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<footer>
+  <img src= + logo +  alt="CF Performance Digital">
+  <p>Produzido por CF Performance Digital<br>
+  <a href="https://www.instagram.com/carolfilippeof" target="_blank">@carolfilippeof</a></p>
+</footer>
+
+<script>
+var LSKEY='cf_dona_rosa_2026';
+var WK=['Semana 1','Semana 2','Semana 3','Semana 4','Semana 5'];
+var FL={reel:'Reel',car:'Carrossel',est:'Estatico'};
+var DAYS=[
+{id:1,wk:0,fmt:'reel',pilar:'Desmistificacao',tema:'O que e Quimbanda Luciferiana',obj:'Captar publico novo e criar porta de entrada',gancho:'Quimbanda Luciferiana nao e o que voce pensa que e.',vis:'Take unico de 7s: Tata sentado ao lado do conga com velas acesas ao fundo, sem olhar para a camera. Sem fala. Texto sobreposto no centro da tela.',leg:'A Quimbanda Luciferiana carrega um dos mais antigos fundamentos do povo de rua. Exu, as Marias, a encruzilhada, a madrugada. Nao e satanismo de filme, nao e magia de entretenimento. E uma tradicao religiosa com hierarquia, liturgia e etica proprias. Aqui na Casa da Dona Rosa Negra da Calunga, trabalhamos com 14 anos de fundamento, gira e oraculo antes de qualquer movimento. Se voce tem curiosidade sobre a tradicao ou precisa de um diagnostico espiritual, o link de agendamento esta na bio.',cta:'Comenta uma duvida que voce sempre teve sobre Quimbanda'},
+{id:2,wk:0,fmt:'car',pilar:'Educacao sobre Quimbanda',tema:'Quem e Exu, de verdade',obj:'Educar e criar identificacao com o povo de rua',gancho:'Exu nao e o diabo. Aprenda quem ele e de verdade.',vis:'Fundo escuro com textura sutil. Tipografia em branco e dourado. Simbolos da encruzilhada como elemento decorativo discreto.',slides:['Slide 1: Exu nao e o diabo cristao.','Slide 2: Ele e uma entidade do povo de rua, com personalidade, hierarquia e etica dentro da tradicao.','Slide 3: Cada Exu tem seu nome, seu territorio e sua forma de trabalhar.','Slide 4: Exu Capa Preta, Exu Tranca Ruas, Exu das Almas: cada um abre um caminho diferente.','Slide 5: Na Quimbanda, nao se chama Exu sem preparo. Ha fundamento, oraculo e rituais de abertura.','Slide 6: Respeitar Exu e o primeiro passo pra trabalhar com ele com seguranca.','Slide 7: Quer entender mais? Proximas postagens trazem cada entidade da nossa casa com detalhe.','Slide 8 (CTA): Se voce se identificou, salva esse carrossel e manda a duvida no direct.'],leg:'Exu e um dos mais mal-interpretados e mais mal-representados do panteao afro-brasileiro. Seculos de demonizacao cultural criaram um imaginario que tem pouco a ver com a tradicao real. Na Quimbanda, Exu e a forca da encruzilhada: o que abre, o que fecha, o que atravessa. Trabalhar com ele exige respeito, preparo e fundamento. Na Casa da Dona Rosa Negra da Calunga, toda aproximacao com as entidades comeca pelo oraculo.',cta:'Salva e manda sua duvida sobre Exu no direct'},
+{id:3,wk:0,fmt:'est',pilar:'Autoridade do Tata',tema:'14 anos de fundamento',obj:'Construir autoridade e confianca',gancho:'14 anos de Quimbanda. O que ficou foi o que tem raiz.',vis:'Foto ou arte escura com o Tata em pose de autoridade. Tipografia central com o numero 14 em destaque dourado. Poucos elementos, muito peso visual.',leg:'14 anos nao e tempo de aprendizado. E tempo de fundamento construido, de erros corrigidos, de tradicao passada de forma correta. Na Casa da Dona Rosa Negra da Calunga, cada trabalho comeca pelo oraculo porque o que a espiritualidade indica nem sempre e o que a pessoa pede. E respeitar essa diferenca e o que separa um trabalho com resultado de um tiro no escuro. Se voce precisa de um diagnostico espiritual ou quer entender o que esta pesando na sua vida, o agendamento esta na bio.',cta:'Comenta quantos anos voce acompanha a tradicao'},
+{id:4,wk:0,fmt:'car',pilar:'Desmistificacao',tema:'5 mitos sobre trabalhos espirituais',obj:'Quebrar objecoes e aproximar o publico desconfiante',gancho:'5 coisas que voce acredita sobre trabalhos espirituais que nao sao verdade.',vis:'Fundo escuro. Cada slide com um mito em destaque e a realidade abaixo. Visual limpo, sem poluicao grafica.',slides:['Slide 1: 5 coisas que voce ouviu e nao sao verdade.','Slide 2: "Trabalho espiritual garante resultado." Falso. Garantia nao existe. O que existe e diagnostico correto, trabalho com fundamento e acompanhamento.','Slide 3: "Quem faz trabalho vai pagar depois." Essa crenca vem de uma confusao entre magia sem etica e trabalho com fundamento religioso. Sao coisas distintas.','Slide 4: "Exu so faz o mal." Exu trabalha com o que a situacao pede. Dentro da tradicao, ha etica e hierarquia que orientam cada trabalho.','Slide 5: "Trabalho e pra quem nao tem fe em Deus." Quimbanda nao exige que voce abandone nenhuma crenca pessoal.','Slide 6: "Se for caro, e melhor." Preco alto nao e garantia de seriedade. Fundamento, oraculo e transparencia no processo sao.','Slide 7: Duvida? A consulta comeca com um diagnostico, nao com uma venda.','Slide 8 (CTA): Manda a duvida no direct ou agenda pelo link na bio.'],leg:'A maioria das objecoes que as pessoas tem antes de buscar ajuda espiritual vem de informacao errada que ficou na cultura popular. A Quimbanda tem estrutura religiosa propria, com responsabilidade etica em cada trabalho realizado. Na Casa da Dona Rosa Negra da Calunga, nenhum trabalho comeca sem oraculo. Porque o que a espiritualidade indica nem sempre e o que a pessoa acredita que precisa.',cta:'Qual desses mitos voce ja acreditou? Comenta aqui'},
+{id:5,wk:0,fmt:'reel',pilar:'Entidades da Casa',tema:'Dona Rosa Negra da Calunga',obj:'Apresentar a entidade principal e construir identidade da casa',gancho:'Dona Rosa Negra da Calunga: a senhora desta casa.',vis:'Take unico de 7s: imagem ou detalhe simbolico do conga de Dona Rosa Negra, com velas rosas e pretas. Camera fixa, nenhum movimento brusco. Texto sobreposto.',leg:'Dona Rosa Negra da Calunga e a senhora desta casa. Uma Maria Padilha da vertente da Calunga, que trabalha com as passagens, as transformacoes e os caminhos que precisam de virada real. Sua presenca aqui nao e decorativa. Ela recebe, orienta e indica o que precisa ser feito antes de qualquer trabalho. Muita gente chega ate nos por ela. Poucos sabem o nome completo antes de precisar dela de verdade.',cta:'Voce ja teve alguma experiencia com Dona Rosa Negra? Conta nos comentarios'},
+{id:6,wk:0,fmt:'est',pilar:'Orientacao Espiritual',tema:'Como saber se voce precisa de uma consulta',obj:'Criar urgencia suave e aproximar potenciais clientes',gancho:'Tres sinais de que a situacao pede um diagnostico espiritual.',vis:'Post escuro com tres itens listados em tipografia limpa. Fundo sem imagem, apenas texto e cor.',leg:'Tres sinais mais frequentes que as pessoas trazem para ca: situacao financeira que nao avanca apesar do trabalho, relacionamento que nao anda nem pra frente nem pra tras, e sensacao persistente de que algo pesa sem causa identificavel. Se dois ou tres desses descrevem sua vida agora, o diagnostico espiritual e o proximo passo. O link de agendamento esta na bio.',cta:'Salva esse post e marca quem precisa ver'},
+{id:7,wk:0,fmt:'reel',pilar:'Transformacao e Resultado',tema:'Trabalho com oraculo vs. trabalho sem diagnostico',obj:'Educar e posicionar a casa como referencia de seriedade',gancho:'Trabalho espiritual sem oraculo e tiro no escuro.',vis:'Take unico de 7s: Tata abrindo um jogo de buzios, camera de cima mostrando as maos e os buzios caidos, sem mostrar o rosto. Sem fala. Texto na tela.',leg:'Qualquer trabalho espiritual feito sem diagnostico previo nao tem direcao. O oraculo, seja buzios ou cartas, e o que indica o que esta pesando no campo espiritual, se ha permissao das entidades para o trabalho e qual e o caminho correto para cada caso. Na Casa da Dona Rosa Negra da Calunga, nao existe "menu de trabalhos". Existe consulta, diagnostico e indicacao espiritual. O que voce precisa pode ser diferente do que voce acha que precisa, e essa diferenca e o que separa um trabalho com resultado de um trabalho que nao resolve.',cta:'Manda "diagnostico" no direct pra entender como funciona nossa consulta'},
+{id:8,wk:1,fmt:'car',pilar:'Educacao sobre Quimbanda',tema:'Quem e Ze Pilintra e como ele trabalha',obj:'Educar sobre entidade e atrair publico conectado com a malandragem',gancho:'Ze Pilintra: o malandro que nunca mente para quem o respeita.',vis:'Fundo escuro com textura urbana sutil. Tipografia com traco de malandragem elegante, sem kitsch.',slides:['Slide 1: Ze Pilintra: o malandro das encruzilhadas.','Slide 2: Ele e uma entidade do povo da rua, ligado a malandragem carioca, as viradas de sorte e aos caminhos que precisam de esperteza.','Slide 3: Mas malandragem aqui nao e desonestidade. E a habilidade de navegar por onde outros ficam parados.','Slide 4: Ze Pilintra trabalha com negocios, com saidas criativas, com caminhos que a visao comum nao enxerga.','Slide 5: Aqui na casa, ele e uma das presencas mais fortes nas consultas de quem esta travado financeiramente.','Slide 6: Respeitar a entidade e o primeiro passo. O segundo e abrir o oraculo.','Slide 7: Quer trabalhar com Ze Pilintra? Comeca com uma consulta.','Slide 8 (CTA): Salva esse carrossel e manda "Ze Pilintra" no direct se quiser saber mais.'],leg:'Ze Pilintra e um dos Exus mais conhecidos fora da tradicao, mas poucos entendem de verdade como ele trabalha dentro de uma casa com fundamento. A malandragem dele nao e trapaca. E inteligencia espiritual: a capacidade de encontrar saidas onde nao parece ter. Trabalhar com ele exige respeito, oraculo e uma consulta que mapeie o que esta travado.',cta:'Comenta se voce ja teve experiencia com Ze Pilintra'},
+{id:9,wk:1,fmt:'reel',pilar:'Autoridade do Tata',tema:'Por que abrir o oraculo antes de qualquer trabalho',obj:'Educar sobre o processo e construir confianca no metodo',gancho:'Nenhum trabalho sai daqui sem oraculo. Esse e o motivo.',vis:'Take unico de 7s: Tata com as maos sobre o jogo de buzios preparado, olhando para baixo com concentracao. Camera lateral, luz de velas. Sem fala. Texto na tela.',leg:'O oraculo nao e protocolo. E o que garante que o trabalho espiritual vai na direcao certa. Quando alguem chega aqui pedindo um trabalho especifico, a primeira coisa que fazemos e consultar as entidades para verificar o que esta de fato pesando, se ha permissao espiritual e qual e o caminho indicado. Muitas vezes o que a pessoa pede nao e o que a situacao espiritualmente precisa. E fazer um trabalho sem esse diagnostico e trabalhar sem bussola.',cta:'Manda "consulta" no direct pra saber como funciona o agendamento'},
+{id:10,wk:1,fmt:'est',pilar:'Desmistificacao',tema:'Fama nao e fundamento',obj:'Posicionar a casa como referencia de fundamento vs. fama',gancho:'Fama nao e fundamento.',vis:'Post escuro, frase central em tipografia grande. Sem imagem, apenas texto e cor. Elemento sutil de estrela ou simbolo da encruzilhada como decoracao.',leg:'O terreiro mais famoso nas redes pode ter mais seguidores, mais producao visual e mais stories por dia. Mas seguidores nao garantem fundamento, e alcance nao equivale a seriedade religiosa. O que faz uma casa ser seria e o tempo de tradicao, a forma como recebe quem chega, o processo que segue antes de qualquer trabalho e o respeito pelas entidades acima do interesse comercial. Na Casa da Dona Rosa Negra da Calunga, 14 anos de Quimbanda com gira, oraculo e acompanhamento.',cta:'Manda "fundamento" no direct se quiser entender como trabalhamos'},
+{id:11,wk:1,fmt:'car',pilar:'Orientacao Espiritual',tema:'O que esperar de uma consulta na nossa casa',obj:'Reduzir objecao de desconhecimento e facilitar o primeiro contato',gancho:'Como funciona uma consulta com a Casa da Dona Rosa Negra da Calunga.',vis:'Fundo escuro. Cada slide com um passo do processo. Visual limpo, tipografia clara.',slides:['Slide 1: Como funciona uma consulta aqui na casa.','Slide 2: Voce entra em contato pelo link de agendamento ou pelo direct.','Slide 3: A consulta comeca com uma conversa. O que esta pesando, ha quanto tempo, o que voce ja tentou.','Slide 4: Depois, abrimos o oraculo: buzios ou cartas, dependendo do caso.','Slide 5: O oraculo indica o que esta pesando no campo espiritual e se ha indicacao para trabalho.','Slide 6: So depois do diagnostico, e apenas se houver indicacao espiritual, a gente conversa sobre trabalho.','Slide 7: Transparencia do inicio ao fim. Sem promessa de resultado garantido. Com acompanhamento de verdade.','Slide 8 (CTA): Para agendar, o link esta na bio.'],leg:'Muita gente nao busca ajuda espiritual porque nao sabe o que vai encontrar do outro lado. A consulta na Casa da Dona Rosa Negra da Calunga comeca por uma conversa, passa pelo oraculo e so indica trabalho espiritual se houver diagnostico que justifique. Nao existe venda por tabela aqui. Existe processo, respeito ao que as entidades indicam e acompanhamento de quem chega.',cta:'Manda "consulta" no direct ou acessa o link na bio'},
+{id:12,wk:1,fmt:'reel',pilar:'Entidades da Casa',tema:'Exu Capa Preta das 7 Encruzilhadas',obj:'Apresentar entidade e criar identidade visual da casa',gancho:'Exu Capa Preta das 7 Encruzilhadas: o que ele abre nao fecha facil.',vis:'Take unico de 7s: detalhe do conga de Exu Capa Preta, com velas pretas e vermelhas. Camera fixa, sem mostrar o conjunto completo do conga. Texto na tela.',leg:'Exu Capa Preta das 7 Encruzilhadas e uma das presencas mais fortes desta casa. Ele trabalha com aberturas de caminho que passaram por muitos fechamentos, com situacoes que precisam de movimento real, nao de remendo. As encruzilhadas que ele domina sao os pontos de virada: onde um caminho termina e outro comeca. Trabalhar com Exu Capa Preta exige respeito, oraculo e um processo conduzido com fundamento.',cta:'Manda "Capa Preta" no direct se voce quer saber mais sobre essa entidade'},
+{id:13,wk:1,fmt:'est',pilar:'Transformacao e Resultado',tema:'Bloqueio financeiro recorrente',obj:'Criar identificacao com publico em bloqueio financeiro',gancho:'Muda o emprego, o bloqueio financeiro volta. Isso tem nome.',vis:'Post escuro com tipografia central em destaque. Fundo sem imagem, apenas texto e cor dourada.',leg:'Quando o bloqueio financeiro segue a pessoa independente do esforco, da troca de emprego, da mudanca de cidade, o padrao se repete porque a raiz nao foi tratada. Na tradicao da Quimbanda, existem bloqueios que tem origem espiritual e que, sem diagnostico e trabalho correto, continuam se manifestando em qualquer ambiente que a pessoa va. O oraculo e o que indica se e esse o caso.',cta:'Manda "bloqueio" no direct se voce se identificou'},
+{id:14,wk:1,fmt:'car',pilar:'Educacao sobre Quimbanda',tema:'A diferenca entre Umbanda e Quimbanda',obj:'Educar novos publicos e posicionar a tradicao da casa',gancho:'Umbanda e Quimbanda: mesmas raizes, caminhos diferentes.',vis:'Fundo escuro. Dois lados com identidade visual distinta para cada tradicao. Tipografia em branco.',slides:['Slide 1: Umbanda e Quimbanda tem raizes comuns, mas sao tradicoes distintas.','Slide 2: A Umbanda trabalha com caboclos, pretos-velhos, criancas e orixas. E uma religiao afro-brasileira com forte influencia espirita e kardecista.','Slide 3: A Quimbanda trabalha com o povo de rua: Exu e as Marias. Sua cosmologia e propria, com hierarquias espirituais especificas.','Slide 4: Na vertente Luciferiana da Quimbanda, como trabalhamos aqui, ha um alinhamento adicional com a corrente luciferiana.','Slide 5: Nenhuma e superior a outra. Sao tradicoes diferentes com fundamentos e formas de trabalhar distintos.','Slide 6: Entender a diferenca e o primeiro passo para saber em qual caminho a sua situacao se encaixa.','Slide 7: Duvida sobre qual caminho seguir? Comece por uma consulta.','Slide 8 (CTA): Manda "diferenca" no direct se quiser conversar sobre isso.'],leg:'A confusao entre Umbanda e Quimbanda e comum porque ambas trabalham com entidades do povo de rua e tem raizes no contexto afro-brasileiro. Mas as cosmologias, as hierarquias espirituais e as formas de trabalhar sao distintas. Conhecer essa diferenca ajuda a entender qual caminho faz mais sentido para a sua situacao.',cta:'Salva esse carrossel e manda a duvida no direct'},
+{id:15,wk:2,fmt:'reel',pilar:'Desmistificacao',tema:'O que acontece em uma gira de Quimbanda',obj:'Mostrar a realidade da tradicao e reduzir medo',gancho:'Muita gente tem medo de gira. Poucos sabem o que acontece de verdade.',vis:'Take unico de 7s: imagem de bastidor de preparacao antes da gira, arrumando o conga ou colocando o traje, sem mostrar a gira em si. Camera fixa. Texto na tela.',leg:'Gira de Quimbanda tem estrutura religiosa, hierarquia e liturgia. Nao e show, nao e performance, nao e entretenimento. E um trabalho espiritual coletivo, com fundamento, onde as entidades se incorporam em mediuns preparados e treinados para isso. O que acontece em uma gira fica na gira: fundamentos nao sao postados, identidade de filhos e clientes nao e exposta.',cta:'Manda "gira" no direct pra entender mais'},
+{id:16,wk:2,fmt:'car',pilar:'Transformacao e Resultado',tema:'Como um trabalho espiritual bem feito muda um caminho',obj:'Prova social sem prometer resultado garantido',gancho:'O trabalho espiritual nao muda a situacao. Ele abre o caminho pra voce mudar.',vis:'Fundo escuro. Cada slide com texto direto. Tom de relato, nao de propaganda.',slides:['Slide 1: O trabalho espiritual nao substitui a acao humana.','Slide 2: O que ele faz e remover o que estava pesando no campo espiritual e que bloqueava o movimento.','Slide 3: Quando o bloqueio sai, as coisas que voce ja estava tentando comecam a funcionar.','Slide 4: Uma consulta que a pessoa havia perdido se reabre. Uma proposta que estava parada se move.','Slide 5: Nao e magica. E o campo espiritual funcionando a favor, em vez de contra.','Slide 6: Mas isso so funciona quando o diagnostico esta correto e o trabalho foi feito com fundamento.','Slide 7: Aqui, o processo comeca pelo oraculo. Sem diagnostico, sem trabalho.','Slide 8 (CTA): Se voce quer entender o que esta pesando no seu caminho, o agendamento esta na bio.'],leg:'Trabalho espiritual bem feito nao resolve o que voce nao esta disposto a mover. O que ele faz e retirar o que esta pesando espiritualmente e que estava impedindo que o seu esforco tivesse o resultado esperado. Quando o campo espiritual esta limpo e alinhado, as oportunidades que ja existiam passam a ter tracao.',cta:'Comenta: o que voce tentou mudar e ficou parado mais vezes do que devia?'},
+{id:17,wk:2,fmt:'est',pilar:'Autoridade do Tata',tema:'Por que a consulta vem antes de tudo',obj:'Reforcar o metodo da casa e diferenciar de concorrentes',gancho:'Aqui voce nao compra trabalho. Voce recebe diagnostico.',vis:'Post escuro. Frase central em destaque, tipografia grande. Elemento sutil de oraculo ou buzios como decoracao.',leg:'A diferenca entre uma casa com fundamento e um servico espiritual sem raiz esta no processo. Aqui, ninguem sai daquela primeira conversa com um trabalho encomendado antes de abrir o oraculo. O oraculo e o que indica o que esta pesando, se ha permissao espiritual e qual e o caminho correto.',cta:'Manda "processo" no direct pra entender o passo a passo'},
+{id:18,wk:2,fmt:'car',pilar:'Desmistificacao',tema:'Entidades da Calunga: o que e a Calunga',obj:'Educar sobre elemento central da cosmologia da casa',gancho:'Calunga: a passagem entre o mundo dos vivos e o mundo dos mortos.',vis:'Fundo escuro. Tipografia em branco com elementos visuais que remetam a passagem (linhas, portais, simbolos discretos).',slides:['Slide 1: Calunga. Uma das palavras mais fortes da tradicao afro-brasileira.','Slide 2: Na origem Banto, Calunga significa o ponto de passagem entre o mundo dos vivos e o dos mortos.','Slide 3: E a fronteira, a linha da morte, o lugar onde as almas transitam e onde certas entidades tem dominio absoluto.','Slide 4: Dona Rosa Negra da Calunga e uma das senhoras desse territorio. Ela domina as passagens e as transformacoes.','Slide 5: Trabalhar com entidades da Calunga exige preparo, respeito e fundamento.','Slide 6: Aqui na casa, o oraculo indica quando e como esse trabalho e possivel.','Slide 7: Quer entender mais sobre a cosmologia da Quimbanda? Continua acompanhando.','Slide 8 (CTA): Manda "Calunga" no direct se quiser conversar sobre isso.'],leg:'A Calunga nao e so um nome. E um dos conceitos mais profundos da cosmologia afro-brasileira, que atravessa a Quimbanda, o Candomble Angola e outras tradicoes de matriz Banto. Trabalhar com as entidades da Calunga e trabalhar com a fronteira mais densa do campo espiritual.',cta:'Salva esse carrossel pra estudar a tradicao'},
+{id:19,wk:2,fmt:'reel',pilar:'Orientacao Espiritual',tema:'Quando o amor nao anda',obj:'Captar publico com bloqueio afetivo e criar identificacao',gancho:'O relacionamento para. Voce tenta. Nao sai do lugar.',vis:'Take unico de 7s: Tata sentado de costas para a camera, olhando para uma janela. Camera fixa, luz de vela ao lado. Texto na tela.',leg:'Tem situacao afetiva que nao resolve com conversa, com terapia, com paciencia e com esforco. Que para num ponto e fica, independente do que qualquer uma das partes faca. Quando o padrao de estagnacao se repete num relacionamento, pode haver algo pesando no campo espiritual que trava o movimento.',cta:'Manda "amor" no direct se voce esta nessa situacao'},
+{id:20,wk:2,fmt:'est',pilar:'Entidades da Casa',tema:'A malandragem de Exu como sabedoria',obj:'Criar identidade com o povo de rua e engajar seguidores',gancho:'A malandragem de Exu nao e trapaca. E ver o que outros nao veem.',vis:'Post escuro com citacao central estilizada. Tipografia em destaque, elemento da encruzilhada como decoracao discreta.',leg:'Exu opera nos becos, nas encruzilhadas, nos caminhos que a visao convencional nao enxerga. A malandragem que se atribui a ele dentro da tradicao nao e desonestidade. E a inteligencia espiritual de quem conhece as saidas que outros nao veem. Trabalhar com Exu, na tradicao da Quimbanda, e trabalhar com um aliado que nao mente pra quem o respeita.',cta:'Comenta uma frase de Exu que voce carrega'},
+{id:21,wk:2,fmt:'reel',pilar:'Transformacao e Resultado',tema:'A importancia do acompanhamento apos o trabalho',obj:'Diferenciar a casa por seriedade no processo pos-trabalho',gancho:'Trabalho espiritual sem acompanhamento e metade do caminho.',vis:'Take unico de 7s: Tata anotando em um caderno, em close nas maos. Camera fixa, sem fala. Texto na tela.',leg:'Um trabalho espiritual nao termina quando o ritual encerra. O que acontece depois, como o campo espiritual responde, quais movimentos surgem e quais obstaculos aparecem, tudo isso faz parte do processo. Na Casa da Dona Rosa Negra da Calunga, o acompanhamento apos o trabalho e parte do que oferecemos.',cta:'Manda "acompanhamento" no direct pra saber como funciona'},
+{id:22,wk:3,fmt:'car',pilar:'Desmistificacao',tema:'Por que a Quimbanda nao e satanismo',obj:'Desmistificar e atrair publico que tem curiosidade mas tem medo',gancho:'Quimbanda Luciferiana nao e satanismo. A diferenca importa.',vis:'Fundo escuro com tipografia em branco e dourado. Layout limpo.',slides:['Slide 1: Quimbanda Luciferiana e satanismo nao sao a mesma coisa.','Slide 2: O satanismo e uma filosofia ou religiao baseada na figura de Sata como arquetipo de autonomia humana. Suas origens sao europeias e modernas.','Slide 3: A Quimbanda tem raizes africanas, especificamente Banto, e trabalha com o povo de rua dentro de uma cosmologia afro-brasileira propria.','Slide 4: Na vertente Luciferiana da Quimbanda, Lucifer e entendido como um principio de iluminacao espiritual e autonomia.','Slide 5: As entidades da Quimbanda, incluindo Exu e as Marias, tem personalidade, hierarquia e etica proprias dentro da tradicao.','Slide 6: Misturar essas tradicoes cria confusao que prejudica quem busca ajuda espiritual de verdade.','Slide 7: Aqui, trabalhamos com fundamento afro-brasileiro e 14 anos de tradicao.','Slide 8 (CTA): Duvida? Manda no direct que a gente responde.'],leg:'A Quimbanda Luciferiana ocupa um lugar proprio no espectro das tradicoes espirituais: raizes africanas, cosmologia Banto, trabalho com o povo de rua, e um alinhamento com o principio luciferiano de autonomia espiritual e iluminacao. Confundir com satanismo afasta quem poderia se beneficiar dessa tradicao e atrai quem busca performance, nao fundamento.',cta:'Comenta uma duvida sobre a tradicao que voce sempre quis entender'},
+{id:23,wk:3,fmt:'reel',pilar:'Autoridade do Tata',tema:'O que 14 anos de Quimbanda ensinaram',obj:'Construir autoridade pessoal e confianca na figura do Tata',gancho:'14 anos de Quimbanda. O que o tempo ensina que nenhum curso ensina.',vis:'Take unico de 7s: Tata ajustando o traje ou a guia de Exu, em close, com atencao ao detalhe. Camera fixa, sem fala. Texto na tela.',leg:'Tempo na tradicao ensina o que nao esta escrito em nenhum lugar: a diferenca entre o que o cliente acredita que precisa e o que o oraculo indica. A paciencia de nao fazer o trabalho errado pra satisfazer uma expectativa. O respeito pelas entidades acima de qualquer interesse comercial. 14 anos na Quimbanda Luciferiana, na Casa da Dona Rosa Negra da Calunga.',cta:'Comenta quanto tempo voce acompanha a tradicao'},
+{id:24,wk:3,fmt:'est',pilar:'Orientacao Espiritual',tema:'Sinais de que um trabalho foi feito sem fundamento',obj:'Captar publico que ja tentou e nao teve resultado',gancho:'Fez um trabalho e nao mudou nada. Pode ter um motivo.',vis:'Post escuro. Tipografia central com lista de sinais. Visual seco, sem decoracao.',leg:'Quando um trabalho espiritual e feito sem diagnostico previo pelo oraculo, sem alinhamento com as entidades indicadas para aquele caso e sem acompanhamento apos o ritual, o resultado costuma ser ausencia de movimento ou retorno do mesmo problema. Se voce ja investiu em trabalho espiritual e nao sentiu diferenca, pode ser que o processo nao foi feito da forma correta.',cta:'Manda "sem resultado" no direct se passou por isso'},
+{id:25,wk:3,fmt:'car',pilar:'Transformacao e Resultado',tema:'Situacao parada que se moveu apos diagnostico correto',obj:'Prova social e reducao de desconfianca',gancho:'Uma situacao que estava parada ha dois anos se moveu em tres meses.',vis:'Fundo escuro. Tom de relato. Tipografia limpa. Sem identificacao de cliente.',slides:['Slide 1: Dois anos parado. Tres meses com diagnostico correto.','Slide 2: A pessoa chegou a casa com uma situacao financeira que nao movia independente do esforco.','Slide 3: Oraculo indicou bloqueio espiritual por interferencia externa, com indicacao de trabalho especifico.','Slide 4: Fizemos o trabalho, com acompanhamento apos o ritual.','Slide 5: Em tres meses, uma proposta de trabalho que havia sido recusada dois anos antes se reabriu.','Slide 6: Dois contratos novos em sequencia. Campo espiritual desbloqueado, acao humana com tracao.','Slide 7: Nao prometemos resultado. Prometemos diagnostico correto e processo com fundamento.','Slide 8 (CTA): Se voce esta num ciclo parecido, o agendamento esta na bio.'],leg:'Resultado espiritual nao e garantia. E o que acontece quando o diagnostico esta correto, o trabalho tem fundamento e o campo espiritual responde. Essa situacao, que envolve dois anos de bloqueio financeiro que nao respondia ao esforco humano, se moveu apos diagnostico pelo oraculo, trabalho indicado pelas entidades e acompanhamento de tres meses.',cta:'Manda "diagnostico" no direct pra comecar o seu processo'},
+{id:26,wk:3,fmt:'reel',pilar:'Entidades da Casa',tema:'A promessa de Exu',obj:'Educar sobre a relacao com Exu e reduzir medo',gancho:'Exu cobra o que voce prometeu. Entrega o que voce pediu com respeito.',vis:'Take unico de 7s: detalhe de ponto riscado de Exu no chao ou numa superficie escura. Camera fixa, sem mostrar processo ritual. Texto na tela.',leg:'A relacao com Exu dentro da Quimbanda e baseada em respeito mutuo e comprometimento. Ele nao e uma entidade que cobra alma, que prende quem pede trabalho ou que exige sacrificios absurdos. O que ele cobra e o que foi prometido: a homenagem, o despacho, o respeito a forma de trabalho da tradicao.',cta:'Manda "Exu" no direct se quiser entender mais sobre como trabalhar com ele'},
+{id:27,wk:3,fmt:'est',pilar:'Desmistificacao',tema:'Quimbanda para quem nunca entrou numa religiao afro',obj:'Baixar barreira de entrada e atrair publico com curiosidade',gancho:'Nunca entrou numa casa de Quimbanda. Por onde comeca?',vis:'Post escuro. Tipografia com pergunta central. Visual acolhedor.',leg:'Quem chega a Quimbanda sem nenhum contato anterior com religiao afro-brasileira costuma ter duas experiencias: ou sente que nao pertence, ou sente que finalmente encontrou o que procurava. A Casa da Dona Rosa Negra da Calunga recebe quem vem pela primeira vez com a mesma seriedade de quem ja esta na tradicao. O processo comeca por uma consulta. Nao e preciso ter conhecimento previo.',cta:'Manda "primeiro contato" no direct se voce quer comecar'},
+{id:28,wk:4,fmt:'reel',pilar:'Transformacao e Resultado',tema:'O antes e depois de um caminho espiritual desbloqueado',obj:'Criar identificacao com publico em qualquer estagio de bloqueio',gancho:'Antes: estagnacao. Depois: movimento. O que mudou foi o campo espiritual.',vis:'Take unico de 7s: Tata saindo por uma porta ou passagem, com luz suave do outro lado. Camera fixa. Texto na tela.',leg:'Desbloqueio espiritual nao e instantaneo e nao e garantido. E o que acontece quando o diagnostico pelo oraculo esta correto, o trabalho tem fundamento e o acompanhamento e feito com responsabilidade. Dois anos de esforco sem tracao podem se mover em alguns meses quando o bloqueio espiritual e removido.',cta:'Manda "movimento" no direct se voce quer entender o que esta pesando no seu caminho'},
+{id:29,wk:4,fmt:'car',pilar:'Educacao sobre Quimbanda',tema:'Como funciona uma frente espiritual coletiva',obj:'Apresentar produto de entrada e reduzir barreira financeira',gancho:'Frente espiritual coletiva: o que e, como funciona e pra quem e indicada.',vis:'Fundo escuro. Tipografia limpa. Cada slide com um elemento do processo.',slides:['Slide 1: Frente espiritual coletiva: o ponto de entrada da nossa casa.','Slide 2: Uma frente espiritual e um trabalho realizado para um grupo de pessoas com objetivo comum, como abertura de caminhos.','Slide 3: Por ser coletivo, o custo e distribuido, o que torna o acesso possivel para quem esta no inicio do processo espiritual.','Slide 4: Na nossa casa, a frente coletiva de abertura de caminhos e feita com fundamento, oraculo geral e acompanhamento do Tata.','Slide 5: Ela nao substitui o trabalho individual, mas pode ser o primeiro movimento pra quem esta em bloqueio.','Slide 6: Datas, vagas e valores sao informados no direct ou pelo link de agendamento.','Slide 7: Se voce tem interesse, o proximo passo e uma conversa.','Slide 8 (CTA): Manda "frente coletiva" no direct para saber a proxima data.'],leg:'A frente espiritual coletiva de abertura de caminhos e a forma de acesso mais acessivel ao trabalho da Casa da Dona Rosa Negra da Calunga. Feita com fundamento, dentro da tradicao da Quimbanda, ela e uma abertura espiritual para um grupo de pessoas com objetivo em comum. Para saber a proxima data e o processo de participacao, o direct e o caminho.',cta:'Manda "frente coletiva" no direct'},
+{id:30,wk:4,fmt:'reel',pilar:'Autoridade do Tata',tema:'O que faz desta casa diferente',obj:'Fechar o mes reforcando posicionamento e convidando pro proximo passo',gancho:'14 anos, oraculo antes de qualquer trabalho, acompanhamento real. Isso e o que esta casa entrega.',vis:'Take unico de 7s: Tata olhando diretamente para a camera por um breve momento, depois olhando para o conga. Camera fixa. Texto na tela.',leg:'A diferenca desta casa nao esta no preco nem no alcance nas redes. Esta no processo: oraculo antes de qualquer trabalho, diagnostico que respeita o que as entidades indicam acima do que o cliente pede, acompanhamento apos o ritual e 14 anos de Quimbanda Luciferiana com fundamento real. Se voce chegou ate aqui e ainda nao agendou uma consulta, esse e o proximo passo. O link esta na bio. O direct esta aberto. A casa recebe.',cta:'Manda "casa" no direct ou agenda pelo link na bio'}
+];
+var ACHS=[
+  {id:'start',ico:'&#x1F56F;',name:'Primeira Vela Acesa',desc:'Marcou o primeiro conteudo publicado.',cond:function(d){return d.length>=1}},
+  {id:'week1',ico:'&#x1F531;',name:'Semana 1 Completa',desc:'Completou todos os conteudos da Semana 1.',cond:function(d){return [1,2,3,4,5,6,7].every(function(x){return d.includes(x)})}},
+  {id:'week2',ico:'&#x1F311;',name:'Semana 2 Completa',desc:'Completou todos os conteudos da Semana 2.',cond:function(d){return [8,9,10,11,12,13,14].every(function(x){return d.includes(x)})}},
+  {id:'week3',ico:'&#x1F5DD;',name:'Semana 3 Completa',desc:'Completou todos os conteudos da Semana 3.',cond:function(d){return [15,16,17,18,19,20,21].every(function(x){return d.includes(x)})}},
+  {id:'week4',ico:'&#x2728;',name:'Semana 4 Completa',desc:'Completou todos os conteudos da Semana 4.',cond:function(d){return [22,23,24,25,26,27,28].every(function(x){return d.includes(x)})}},
+  {id:'half',ico:'&#x26A1;',name:'Meio Caminho',desc:'15 conteudos publicados.',cond:function(d){return d.length>=15}},
+  {id:'reel7',ico:'&#x1F3AC;',name:'Encruzilhada Aberta',desc:'Publicou 7 reels.',cond:function(d){var r=DAYS.filter(function(x){return x.fmt==='reel'&&d.includes(x.id)});return r.length>=7}},
+  {id:'full',ico:'&#x1F3C6;',name:'Calendario Completo',desc:'30/30. Um mes inteiro de fundamento nas redes.',cond:function(d){return d.length>=30}}
+];
+var done=[];
+try{var s=localStorage.getItem(LSKEY);if(s)done=JSON.parse(s);}catch(e){}
+function save(){try{localStorage.setItem(LSKEY,JSON.stringify(done));}catch(e){}}
+function goTab(id,btn){
+  document.querySelectorAll('.tpanel').forEach(function(p){p.classList.remove('on')});
+  document.querySelectorAll('.tbtn').forEach(function(b){b.classList.remove('on')});
+  document.getElementById(id).classList.add('on');
+  btn.classList.add('on');
+}
+function filt(type,btn){
+  document.querySelectorAll('.fbtn').forEach(function(b){b.classList.remove('on')});
+  btn.classList.add('on');
+  document.querySelectorAll('.dcard').forEach(function(c){
+    if(type==='all'||c.dataset.fmt===type)c.classList.remove('hidden');
+    else c.classList.add('hidden');
+  });
+}
+function togD(id,ev){
+  ev.stopPropagation();
+  var idx=done.indexOf(id);
+  if(idx===-1)done.push(id);else done.splice(idx,1);
+  save();
+  var card=document.querySelector('.dcard[data-id="'+id+'"]');
+  if(card)card.classList.toggle('done',done.includes(id));
+  upd();
+}
+function openD(id){
+  var body=document.getElementById('db-'+id);
+  if(body)body.classList.toggle('open');
+}
+function upd(){
+  var n=done.length;
+  var pct=Math.round(n/30*100);
+  document.getElementById('pbar').style.width=pct+'%';
+  document.getElementById('pnums').textContent=n+'/30';
+  document.getElementById('s-bro').classList.toggle('active',n>=7);
+  document.getElementById('s-sil').classList.toggle('active',n>=15);
+  document.getElementById('s-gol').classList.toggle('active',n>=25);
+  buildAch();
+}
+function buildAch(){
+  var el=document.getElementById('achl');
+  el.innerHTML='';
+  ACHS.forEach(function(a){
+    var ok=a.cond(done);
+    el.innerHTML+='<div class="ach'+(ok?' unlocked':'')+'"><div class="ach-ico">'+a.ico+'</div><div class="ach-name">'+a.name+'</div><div class="ach-desc">'+a.desc+'</div></div>';
+  });
+}
+function showT(msg){
+  var t=document.getElementById('toast');
+  t.textContent=msg;
+  t.classList.add('show');
+  setTimeout(function(){t.classList.remove('show')},2800);
+}
+function buildCal(){
+  var el=document.getElementById('cal');
+  el.innerHTML='';
+  var curWk=-1;
+  DAYS.forEach(function(d){
+    if(d.wk!==curWk){
+      curWk=d.wk;
+      el.innerHTML+='<div style="padding:.4rem 0 .2rem;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--txt3)">'+WK[d.wk]+'</div>';
+    }
+    var isDone=done.includes(d.id);
+    var fmtLabel=FL[d.fmt]||d.fmt;
+    var slidesHtml='';
+    if(d.slides&&d.slides.length){
+      slidesHtml='<div class="drow"><div class="drow-label">Slides prontos</div><div class="slides-box">';
+      d.slides.forEach(function(s){slidesHtml+='<p>'+s+'</p>';});
+      slidesHtml+='</div></div>';
+    }
+    el.innerHTML+='<div class="dcard'+(isDone?' done':'')+'" data-id="'+d.id+'" data-fmt="'+d.fmt+'">'+
+      '<div class="dcard-head" onclick="openD('+d.id+')">'+
+      '<div class="dnum">'+d.id+'</div>'+
+      '<div class="dcard-title"><h4>'+d.tema+'</h4><p>'+d.pilar+' · '+d.obj+'</p></div>'+
+      '<span class="dfmt '+d.fmt+'">'+fmtLabel+'</span>'+
+      '<input type="checkbox" class="dchk"'+(isDone?' checked':'')+' onclick="togD('+d.id+',event)">'+
+      '</div>'+
+      '<div class="dcard-body" id="db-'+d.id+'">'+
+      '<div class="drow"><div class="drow-label">Gancho</div><div class="drow-val"><strong>'+d.gancho+'</strong></div></div>'+
+      '<div class="drow"><div class="drow-label">Sugestao visual</div><div class="drow-val">'+d.vis+'</div></div>'+
+      slidesHtml+
+      '<div class="drow"><div class="drow-label">Legenda de alta conversao</div><div class="drow-val">'+d.leg+'</div></div>'+
+      '<div class="drow"><div class="drow-label">CTA</div><div class="drow-val"><strong>'+d.cta+'</strong></div></div>'+
+      '</div></div>';
+  });
+}
+buildCal();
+buildAch();
+upd();
+</script>
+</body>
+</html>
