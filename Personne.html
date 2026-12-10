@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Personne Pilates · Diagnóstico e Calendário de 30 dias · CF Performance Digital</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#09060F; --bg2:#100B19; --card:#160F22; --card2:#1D1430; --line:#2C2140;
+  --roxo:#8B3DFF; --roxo2:#B57BFF; --roxo3:#5B1FBF;
+  --ouro:#C9A23A; --txt:#F4EFFB; --muted:#A99CBD; --turq:#1FBFC0;
+  --ok:#3DDC97; --bronze:#C07A3E; --prata:#C9CFD8; --gold:#E7C25A;
+  --r:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--txt);font-family:Montserrat,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:15.5px;line-height:1.65;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(900px 500px at 85% -10%,rgba(139,61,255,.22),transparent 60%),radial-gradient(700px 400px at -10% 30%,rgba(91,31,191,.18),transparent 60%);z-index:0}
+a{color:var(--roxo2)}
+mark{background:rgba(31,191,192,.16);color:#7FE6E7;padding:0 4px;border-radius:4px}
+
+/* Header fixo */
+.topbar{position:fixed;top:0;left:0;right:0;height:64px;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:0 16px;background:rgba(9,6,15,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--txt)}
+.brand svg{width:54px;height:54px}
+.brand span{font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;line-height:1.2}
+.brand small{display:block;font-weight:500;color:var(--muted);letter-spacing:.06em;text-transform:none;font-size:11px}
+.mini{display:flex;align-items:center;gap:10px;font-weight:800;font-size:13px}
+.mini .bar{width:90px;height:8px;border-radius:9px;background:var(--line);overflow:hidden}
+.mini .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--roxo3),var(--roxo2));transition:width .4s}
+.mini .dot{width:22px;height:22px;border-radius:50%;background:var(--line);border:2px solid #3a2c52}
+
+/* Layout */
+main{position:relative;z-index:1;max-width:1040px;margin:0 auto;padding:88px 18px 40px}
+.hero{padding:28px 0 18px}
+.eyebrow{font-size:11.5px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--roxo2)}
+h1{font-size:clamp(30px,7vw,54px);line-height:1.04;font-weight:900;letter-spacing:-.02em;margin:10px 0 14px}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--roxo2),#E3D2FF);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);max-width:720px;font-size:16px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 6px}
+.chips a,.chip{font-size:12.5px;font-weight:700;padding:8px 13px;border-radius:99px;border:1px solid var(--line);background:var(--bg2);color:var(--txt);text-decoration:none;cursor:pointer}
+.chips a:hover,.chip:hover{border-color:var(--roxo)}
+.chip.on{background:var(--roxo);border-color:var(--roxo)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:22px 0 6px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.stat b{display:block;font-size:24px;font-weight:900}
+.stat span{font-size:12px;color:var(--muted)}
+
+section.part{margin-top:56px}
+.part-head{display:flex;align-items:baseline;gap:14px;margin-bottom:18px;border-bottom:1px solid var(--line);padding-bottom:14px}
+.part-head .n{white-space:nowrap;font-size:13px;font-weight:900;color:var(--roxo2);letter-spacing:.12em}
+h2{font-size:clamp(24px,5vw,34px);font-weight:900;letter-spacing:-.01em;line-height:1.15}
+h3{font-size:18px;font-weight:800;margin:28px 0 10px;display:flex;gap:10px;align-items:center}
+h3 .k{display:inline-grid;place-items:center;min-width:28px;height:28px;border-radius:8px;background:rgba(139,61,255,.18);color:var(--roxo2);font-size:13px;font-weight:900}
+h4{font-size:15px;font-weight:800;margin:0 0 6px}
+p+p{margin-top:10px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px 18px}
+.box+.box{margin-top:12px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+ul.clean{list-style:none}
+ul.clean li{position:relative;padding-left:20px;margin:8px 0}
+ul.clean li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:2px;background:var(--roxo)}
+.flag{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;border-radius:6px;margin-bottom:8px}
+.flag.r{background:rgba(255,92,122,.15);color:#FF8AA1}
+.flag.g{background:rgba(61,220,151,.13);color:var(--ok)}
+.flag.y{background:rgba(231,194,90,.14);color:var(--gold)}
+.crit{display:grid;gap:10px}
+.crit .box{border-left:3px solid #FF5C7A}
+.crit .box.ok{border-left-color:var(--ok)}
+.quote{font-size:clamp(20px,4.4vw,28px);font-weight:800;line-height:1.3;padding:22px;border-radius:var(--r);background:linear-gradient(135deg,rgba(139,61,255,.25),rgba(91,31,191,.08));border:1px solid rgba(181,123,255,.35)}
+.bio{font-size:15px;background:#000;border:1px solid var(--line);border-radius:14px;padding:16px;white-space:pre-line;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.bio b{font-size:16px}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}
+.tbl th,.tbl td{text-align:left;padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl th{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+.obj{counter-reset:o}
+.obj .box{position:relative;padding-left:56px}
+.obj .box::before{counter-increment:o;content:counter(o);position:absolute;left:16px;top:16px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--roxo);font-weight:900;font-size:13px}
+.funil{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.funil .box h4{color:var(--roxo2)}
+.pill{display:inline-block;font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:99px;background:var(--card2);border:1px solid var(--line);margin:3px 4px 0 0}
+
+/* Calendário */
+.prog{background:linear-gradient(135deg,#1A1029,#120B1D);border:1px solid var(--line);border-radius:20px;padding:20px;display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center}
+.seal{width:104px;height:104px;border-radius:50%;display:grid;place-items:center;text-align:center;font-weight:900;font-size:11px;letter-spacing:.1em;text-transform:uppercase;position:relative;background:conic-gradient(#2c2140,#3a2c52,#2c2140);border:3px solid #3a2c52;color:var(--muted);transition:all .5s}
+.seal .ico{font-size:30px;display:block;line-height:1;margin-bottom:4px}
+.seal.bronze{background:radial-gradient(circle at 35% 30%,#F0B27A,#C07A3E 55%,#7A4516);border-color:#E3A066;color:#2A1404;box-shadow:0 0 30px rgba(192,122,62,.45)}
+.seal.prata{background:radial-gradient(circle at 35% 30%,#FFFFFF,#C9CFD8 55%,#7F8896);border-color:#E6EAF0;color:#1E222A;box-shadow:0 0 30px rgba(201,207,216,.45)}
+.seal.ouro{background:radial-gradient(circle at 35% 30%,#FFF1B8,#E7C25A 55%,#9B7412);border-color:#FFE28A;color:#2A1F00;box-shadow:0 0 40px rgba(231,194,90,.6)}
+.prog h4{font-size:13px;color:var(--muted);font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.prog .count{font-size:40px;font-weight:900;line-height:1.1}
+.prog .count small{font-size:18px;color:var(--muted)}
+.bigbar{height:14px;border-radius:99px;background:var(--line);overflow:hidden;margin:10px 0 8px;position:relative}
+.bigbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--roxo3),var(--roxo),var(--roxo2));transition:width .5s}
+.marks{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);font-weight:700}
+.next{font-size:13.5px;color:var(--txt);margin-top:6px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 14px;align-items:center}
+.filters .sp{flex:1}
+.week{margin:26px 0 10px;font-size:12px;font-weight:900;letter-spacing:.18em;text-transform:uppercase;color:var(--roxo2)}
+.day{background:var(--card);border:1px solid var(--line);border-radius:var(--r);margin-bottom:10px;overflow:hidden;transition:border-color .2s,background .2s}
+.day.done{border-color:rgba(61,220,151,.45);background:linear-gradient(135deg,rgba(61,220,151,.07),var(--card) 40%)}
+.dh{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:14px 14px;cursor:pointer;user-select:none}
+.dn{width:50px;height:50px;border-radius:12px;background:var(--card2);display:grid;place-items:center;text-align:center;line-height:1}
+.dn small{display:block;font-size:9px;font-weight:800;letter-spacing:.12em;color:var(--muted)}
+.dn b{font-size:20px;font-weight:900}
+.day.done .dn{background:rgba(61,220,151,.18)}
+.dt .fmt{display:inline-block;font-size:10.5px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;padding:2px 8px;border-radius:6px;margin-right:6px}
+.fmt.Reel{background:rgba(139,61,255,.22);color:var(--roxo2)}
+.fmt.Carrossel{background:rgba(31,191,192,.16);color:#6FE3E4}
+.fmt.Estático{background:rgba(231,194,90,.15);color:var(--gold)}
+.dt .pl{font-size:11.5px;color:var(--muted);font-weight:600}
+.dt h5{font-size:14.5px;font-weight:800;line-height:1.35;margin-top:4px}
+.ck{display:flex;align-items:center;gap:6px;font-size:11px;font-weight:800;color:var(--muted);cursor:pointer;padding:6px}
+.ck input{appearance:none;-webkit-appearance:none;width:28px;height:28px;border-radius:9px;border:2px solid #4a3a66;background:var(--bg2);display:grid;place-items:center;cursor:pointer;transition:all .2s}
+.ck input:checked{background:var(--ok);border-color:var(--ok)}
+.ck input:checked::after{content:"";width:8px;height:14px;border:solid #06240F;border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-2px)}
+.db{display:none;padding:4px 16px 18px;border-top:1px solid var(--line)}
+.day.open .db{display:block}
+.chev{transition:transform .25s;color:var(--muted);font-size:12px;margin-left:6px}
+.day.open .chev{transform:rotate(180deg)}
+.f{margin-top:14px}
+.f .lb{font-size:10.5px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--roxo2);margin-bottom:4px}
+.f .tx{white-space:pre-line}
+.hook{font-size:17px;font-weight:800;padding:14px;border-radius:12px;background:#000;border:1px dashed #4a3a66}
+.slides{display:grid;gap:8px;counter-reset:s}
+.slide{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.slide::before{counter-increment:s;content:counter(s);font-size:11px;font-weight:900;color:#6FE3E4;background:rgba(31,191,192,.14);border-radius:6px;padding:2px 7px;margin-top:2px}
+.cap{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:14px;white-space:pre-line}
+.copy{float:right;font-size:11px;font-weight:800;border:1px solid var(--line);background:var(--card2);color:var(--txt);border-radius:8px;padding:5px 10px;cursor:pointer;font-family:inherit}
+.copy:hover{border-color:var(--roxo)}
+ol.st{padding-left:20px}
+ol.st li{margin:5px 0}
+.cta{background:rgba(139,61,255,.14);border:1px solid rgba(139,61,255,.4);border-radius:12px;padding:12px 14px;font-weight:700}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(140%);background:var(--card2);border:1px solid var(--roxo);padding:12px 18px;border-radius:14px;font-weight:800;z-index:80;transition:transform .35s;box-shadow:0 10px 40px rgba(0,0,0,.5);max-width:90vw;text-align:center}
+.toast.show{transform:translateX(-50%) translateY(0)}
+.reset{background:none;border:none;color:var(--muted);font-size:12px;text-decoration:underline;cursor:pointer;font-family:inherit}
+
+/* Meta */
+.meta{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.meta .box b{display:block;font-size:26px;font-weight:900;color:var(--roxo2);line-height:1.15}
+.meta .box span{font-size:13px;color:var(--muted)}
+
+footer{position:relative;z-index:1;border-top:1px solid var(--line);margin-top:70px;padding:40px 18px 50px;text-align:center}
+footer svg{width:120px;height:120px;display:block;margin:0 auto 12px}
+footer p{color:var(--muted);font-size:13.5px}
+footer a{color:var(--ouro);font-weight:800;text-decoration:none}
+
+@media (max-width:760px){
+  body{font-size:15px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid2,.grid3,.funil,.meta{grid-template-columns:1fr}
+  .prog{grid-template-columns:1fr;justify-items:center;text-align:center}
+  .prog .wrapbar{width:100%}
+  .brand span{display:none}
+  .mini .bar{width:60px}
+  .dh{gap:10px;padding:12px}
+  .dn{width:44px;height:44px}
+  .ck span{display:none}
+}
+@media print{.topbar,.filters,.copy{display:none}.db{display:block}}
+</style>
+</head>
+<body>
+
+<!-- Logo CF Performance Digital (recriado em SVG a partir do logo oficial). Para usar a imagem original, preencha LOGO_URL no script ao final. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="cf-logo" viewBox="0 0 200 200">
+    <defs><path id="cf-arc" d="M30,92 A72,72 0 0 1 166,132"/></defs>
+    <text font-family="Montserrat,Arial,sans-serif" font-size="11.5" font-weight="500" letter-spacing="5.2" fill="currentColor"><textPath href="#cf-arc">PERFORMANCE DIGITAL</textPath></text>
+    <text x="22" y="152" font-family="'Cormorant Garamond',Didot,Georgia,serif" font-size="124" font-weight="500" fill="currentColor">C</text>
+    <text x="74" y="170" font-family="'Cormorant Garamond',Didot,Georgia,serif" font-size="124" font-weight="500" fill="currentColor">F</text>
+  </symbol>
+</svg>
+
+<header class="topbar">
+  <a class="brand" href="#topo" aria-label="CF Performance Digital">
+    <span class="cf-logo" style="color:var(--ouro);display:inline-flex"><svg><use href="#cf-logo"/></svg></span>
+    <span>CF Performance<small>Plano Personne Pilates</small></span>
+  </a>
+  <div class="mini" title="Progresso do calendário">
+    <a href="#calendario" style="color:inherit;text-decoration:none;display:flex;align-items:center;gap:10px">
+      <span class="bar"><i id="miniBar"></i></span><span id="miniTxt">0/30</span><span class="dot" id="miniSeal"></span>
+    </a>
+  </div>
+</header>
+
+<main id="topo">
+
+<!-- HERO -->
+<div class="hero">
+  <div class="eyebrow">Diagnóstico estratégico + calendário de 30 dias · 2026</div>
+  <h1>Personne Pilates:<br><em>de vitrine de exercício a estúdio desejado em Barueri.</em></h1>
+  <p class="lead">Este documento mostra o raciocínio antes da execução. Primeiro o diagnóstico do perfil, depois o posicionamento, a linha editorial e, por fim, o calendário de 30 dias com cada roteiro pronto. Marque cada dia concluído: o progresso fica salvo neste aparelho e o selo evolui de bronze para prata e ouro.</p>
+  <div class="stats">
+    <div class="stat"><b>769</b><span>seguidores</span></div>
+    <div class="stat"><b>1.309</b><span>seguindo</span></div>
+    <div class="stat"><b>86</b><span>publicações</span></div>
+    <div class="stat"><b>10 sem.</b><span>sem publicar</span></div>
+  </div>
+  <nav class="chips">
+    <a href="#diagnostico">1 · Diagnóstico</a>
+    <a href="#posicionamento">2 · Posicionamento</a>
+    <a href="#editorial">3 · Linha editorial</a>
+    <a href="#calendario">4 · Calendário</a>
+    <a href="#meta">Meta do mês</a>
+  </nav>
+</div>
+
+<!-- PARTE 1 -->
+<section class="part" id="diagnostico">
+  <div class="part-head"><span class="n">PARTE 1</span><h2>Diagnóstico brutal do perfil</h2></div>
+
+  <h3><span class="k">1</span>Posicionamento atual</h3>
+  <div class="box">
+    <p>Hoje o @personnepilates comunica três coisas: que é um estúdio de Pilates, que só atende com agendamento e onde fica. Tudo é informação operacional. Nenhuma linha diz para quem é o estúdio, o que muda na vida de quem treina ali ou por que escolher a Personne em vez de outro estúdio de Barueri.</p>
+    <p>O grid reforça essa leitura. São 86 publicações, quase todas reels de alunos executando exercícios em aparelhos: cadillac, chair, barrel, reformer. Muitos movimentos são avançados (suspensões, invertidas, pranchas longas). Isso prova competência técnica e diversidade de alunos, mas o perfil funciona como um diário de treino. Quem nunca fez Pilates rola o feed e pensa que aquilo exige um corpo que ainda não tem.</p>
+    <p><strong>A distância entre briefing e Instagram:</strong> o briefing descreve um negócio de saúde, movimento e qualidade de vida, com planos de um a seis meses, ou seja, uma relação longa com cada aluno. O Instagram mostra exercício e logística. Falta o lado humano (quem dá a aula, como é o cuidado, o que o aluno sente) e falta o caminho de entrada para quem está começando.</p>
+    <p>Outro ponto: o briefing alterna entre "Personne" e "Personae". O perfil, o logo e a marca na parede do estúdio usam <strong>Personne</strong>. A grafia "Personae" sai de qualquer material daqui pra frente.</p>
+  </div>
+
+  <h3><span class="k">2</span>Pontos críticos de bloqueio</h3>
+  <div class="crit">
+    <div class="box"><span class="flag r">Crítico</span><h4>10 semanas sem publicar</h4><p>Quem encontra o perfil pela busca "pilates Barueri" vê a última postagem de dois meses e meio atrás e pode concluir que o estúdio parou. O algoritmo também reduz a entrega para contas que somem. A retomada precisa ser constante desde a primeira semana.</p></div>
+    <div class="box"><span class="flag r">Crítico</span><h4>Categoria da conta: "Empreendedor(a)"</h4><p>Essa categoria coloca a Personne ao lado de qualquer pessoa vendendo qualquer coisa. Troque para <strong>Estúdio de Pilates</strong> (ou "Academia de Pilates", conforme o Instagram oferecer). Ajuda na busca local e passa credibilidade em três segundos.</p></div>
+    <div class="box"><span class="flag r">Crítico</span><h4>Seguindo 1.309, seguidores 769</h4><p>Seguir quase o dobro de quem segue passa a impressão de perfil que cresceu na base do "sigo de volta" e enfraquece a autoridade. Também enche o feed do estúdio de contas sem relação com o negócio. Recomendação: deixar de seguir, aos poucos (no máximo 40 a 50 por dia), perfis sem ligação com saúde, Barueri, alunos ou parceiros.</p></div>
+    <div class="box"><span class="flag r">Crítico</span><h4>Bio sem transformação e com palavra de barreira</h4><p>"Atendimento <em>apenas</em> com agendamento" soa como restrição. O mesmo fato, dito de outro jeito, vira o maior diferencial do estúdio: atenção para cada aluno. O endereço completo com CEP e "Brazil" gasta espaço que deveria vender. O endereço pode ficar no botão de localização.</p></div>
+    <div class="box"><span class="flag r">Crítico</span><h4>Dois links ("wa.link e mais 1")</h4><p>Quando há mais de um link, o Instagram abre uma lista e a pessoa precisa escolher. Cada clique a mais perde gente. Deixe um único link, direto para o WhatsApp, com mensagem pronta: "Olá, quero agendar uma aula experimental na Personne".</p></div>
+    <div class="box"><span class="flag r">Crítico</span><h4>Serviço de entrada invisível</h4><p>Em nenhum lugar o perfil diz qual é o primeiro passo para quem nunca fez Pilates. Sem uma oferta de entrada clara (aula experimental), o seguidor curte o vídeo e vai embora.</p></div>
+    <div class="box"><span class="flag y">Atenção</span><h4>Feed que intimida o iniciante</h4><p>Os vídeos mais impressionantes do grid atraem admiração, e admiração raramente vira matrícula. A pessoa que mais compra plano mensal é a que está com o corpo rígido e insegura. Ela precisa se ver no feed: alunos comuns, movimentos possíveis, primeiras aulas.</p></div>
+    <div class="box"><span class="flag y">Atenção</span><h4>Humor com cara de outra marca</h4><p>Os reels de "POV" (professor confundindo Pilates com treino militar, vídeo fora do enquadramento) humanizam e funcionam. O texto amarelo padrão do aplicativo, porém, quebra a identidade turquesa da marca. Mantenha o humor e padronize fonte e cor.</p></div>
+    <div class="box"><span class="flag y">Atenção</span><h4>Ninguém sabe quem dá a aula</h4><p>Em um estúdio de atendimento agendado, o aluno compra a pessoa que cuida dele. A professora quase não aparece como referência. Os reels deste plano são sem fala, então ela aparece nas cenas, nas legendas e nos stories.</p></div>
+    <div class="box ok"><span class="flag g">Ponto forte</span><h4>Destaques organizados e com identidade</h4><p>Horários, Valores, Alunos, Dúvidas, Em aula e O estúdio, com capas turquesa padronizadas. É a parte mais madura do perfil. Ajuste sugerido: criar um destaque <strong>"Comece aqui"</strong> na primeira posição, explicando a aula experimental, e revisar se "Valores" e "Horários" estão atualizados.</p></div>
+    <div class="box ok"><span class="flag g">Ponto forte</span><h4>Marca consistente no nome e no espaço</h4><p>Nome do perfil "Personne Pilates | Barueri" já traz a palavra-chave local, o logo é claro e a marca "Personne" aparece na parede em vários vídeos. A base de identidade existe. Falta usá-la com intenção.</p></div>
+    <div class="box ok"><span class="flag g">Ponto forte</span><h4>Acervo de alunos reais e variados</h4><p>Homens, mulheres, pessoas mais velhas, diferentes níveis. Esse acervo é prova social pronta, hoje usada só como demonstração de exercício. Com contexto na legenda, cada vídeo vira história.</p></div>
+  </div>
+
+  <h3><span class="k">3</span>Dores visíveis do público</h3>
+  <div class="box"><ul class="clean">
+    <li>Dor ou rigidez nas costas, principalmente lombar, ao acordar ou no fim do expediente.</li>
+    <li>Pescoço e ombros tensos de quem passa o dia no computador, em Alphaville, no escritório ou em casa.</li>
+    <li>"Não tenho tempo": rotina de trabalho, trânsito e família apertando a agenda.</li>
+    <li>"Academia não é pra mim": já tentou, se sentiu sozinho no meio de aparelhos e desistiu.</li>
+    <li>Recomendação médica ou do fisioterapeuta para fazer Pilates, depois de uma lesão ou crise de dor.</li>
+    <li>Perguntas práticas: quanto custa, tem horário cedo ou à noite, precisa de atestado, quantos alunos por horário.</li>
+  </ul></div>
+
+  <h3><span class="k">4</span>Dores ocultas do público</h3>
+  <div class="box"><ul class="clean">
+    <li><strong>Medo de passar vergonha:</strong> não ter flexibilidade, não conseguir fazer o exercício, ficar ofegante na frente de alguém.</li>
+    <li><strong>Medo de se machucar:</strong> especialmente quem já tem dor ou histórico de lesão.</li>
+    <li><strong>Culpa por ter se deixado de lado:</strong> cuidou do trabalho e da família por anos e só agora percebe o preço no corpo.</li>
+    <li><strong>Sensação de envelhecer antes da hora:</strong> sentar no chão e levantar ficou difícil, e isso assusta.</li>
+    <li><strong>Medo de desistir de novo:</strong> histórico de matrículas abandonadas que alimenta a ideia de que "comigo não funciona".</li>
+    <li><strong>Desconforto com o próprio corpo:</strong> roupa justa, espelho, comparação com outros alunos.</li>
+  </ul></div>
+
+  <div class="grid2" style="margin-top:12px">
+    <div>
+      <h3><span class="k">5</span>Desejos emocionais</h3>
+      <div class="box"><ul class="clean">
+        <li>Sentir que alguém olha para o seu corpo com atenção e cuidado.</li>
+        <li>Orgulho de manter um compromisso consigo mesmo.</li>
+        <li>Leveza e sensação de controle sobre o próprio corpo.</li>
+        <li>Pertencer a um lugar tranquilo, bonito e acolhedor.</li>
+        <li>Ser visto como alguém que se cuida.</li>
+      </ul></div>
+    </div>
+    <div>
+      <h3><span class="k">6</span>Desejos práticos</h3>
+      <div class="box"><ul class="clean">
+        <li>Acordar com menos rigidez e chegar ao fim do dia menos travado.</li>
+        <li>Postura melhor no trabalho e mais força no centro do corpo.</li>
+        <li>Mais disposição para a rotina, para os filhos, para viajar.</li>
+        <li>Voltar a atividades que parou (correr, dançar, jogar bola) com segurança.</li>
+        <li>Um horário fixo que caiba na agenda, perto de casa ou do trabalho.</li>
+      </ul></div>
+    </div>
+  </div>
+
+  <h3><span class="k">7</span>As 5 objeções que seguram a decisão</h3>
+  <div class="obj">
+    <div class="box"><h4>"Não tenho tempo."</h4><p>Lógica: a pessoa olha para as horas que o Pilates ocupa e esquece a disposição que ele devolve. Resposta de conteúdo: mostrar que uma ou duas horas por semana, perto de casa, com horário marcado, cabem na rotina e ainda devolvem energia para o resto da semana.</p></div>
+    <div class="box"><h4>"É caro perto da academia."</h4><p>Lógica: o preço é comparado com uma mensalidade de academia de rede, em que o aluno treina sozinho. Resposta: tornar visível o que está incluído (aula acompanhada, aparelho regulado para o corpo dela, ficha de evolução) e mostrar a lógica dos planos mais longos.</p></div>
+    <div class="box"><h4>"Não sou flexível, não tenho condicionamento."</h4><p>Lógica: a pessoa acha que precisa chegar pronta. Os vídeos avançados do próprio perfil reforçam essa crença. Resposta: mostrar o ponto de partida real dos alunos e explicar que os aparelhos dão suporte no início.</p></div>
+    <div class="box"><h4>"Já comecei outras coisas e parei."</h4><p>Lógica: medo de gastar dinheiro com mais uma desistência. Resposta: mostrar como o agendamento e o acompanhamento criam compromisso, e que a evolução aparece com constância, no ritmo de cada um.</p></div>
+    <div class="box"><h4>"Será que serve para o meu caso?"</h4><p>Lógica: dor, hérnia, idade, peso, gestação. A pessoa não sabe se pode. Resposta: conteúdo de perguntas frequentes, deixar claro quando é preciso liberação médica e convidar para uma conversa antes da primeira aula.</p></div>
+  </div>
+
+  <h3><span class="k">8</span>Oportunidade de mercado</h3>
+  <div class="box">
+    <p>Barueri e Alphaville concentram muita gente que trabalha sentada e tem renda para investir em saúde. Esse público costuma encontrar duas opções: redes de Pilates com turmas cheias e comunicação genérica, ou estúdios que mostram só o exercício bonito.</p>
+    <p>A Personne tem três coisas que poucos concorrentes conseguem juntar: <strong>um nome que já significa "pessoa"</strong>, <strong>atendimento com agendamento</strong> (atenção individual de verdade) e <strong>um acervo de alunos reais de várias idades</strong>. Com 769 seguidores, o perfil não precisa viralizar. Precisa conquistar as pessoas certas do bairro. Poucas matrículas novas por mês já mudam o faturamento.</p>
+  </div>
+</section>
+
+<!-- PARTE 2 -->
+<section class="part" id="posicionamento">
+  <div class="part-head"><span class="n">PARTE 2</span><h2>Posicionamento de marca</h2></div>
+
+  <h3><span class="k">1</span>Território de marca</h3>
+  <div class="box">
+    <p><strong>Nome comercial único: Personne Pilates.</strong> Mesmo nome no @, no nome do perfil, no WhatsApp Business, no Google Meu Negócio, na parede e na marca d'água dos vídeos. A forma "Personae" deixa de existir.</p>
+    <p><strong>Território: o Pilates na medida da pessoa, em Barueri.</strong> O estúdio onde cada aula é pensada para quem está no aparelho naquele dia: o corpo, a rotina, o histórico. A Personne ocupa o lugar do cuidado próximo e técnico, longe da academia lotada e longe do Pilates de acrobacia.</p>
+    <p>Identidade visual do cliente: manter o <span style="color:var(--turq);font-weight:800">turquesa</span> da marca com branco e um tom escuro (grafite ou preto) nas artes. Turquesa nos destaques, fundos em grafite ou branco.</p>
+  </div>
+
+  <h3><span class="k">2</span>Nova bio estratégica</h3>
+  <div class="grid2">
+    <div class="bio"><b>Personne Pilates | Barueri</b>
+<span style="color:#A8A8A8">Estúdio de Pilates</span>
+Pilates com atenção individual, no ritmo do seu corpo
+Força, postura e disposição pra rotina real
+📍 Jardim Paulista · Barueri
+👇 Agende sua aula experimental
+<span style="color:#9fc3ff">wa.link/…</span></div>
+    <div class="box">
+      <h4>Por que funciona</h4>
+      <ul class="clean">
+        <li>Nome com "Barueri": mantém a palavra-chave da busca local.</li>
+        <li>Primeira linha traduz o agendamento em benefício: atenção individual.</li>
+        <li>Segunda linha mostra transformação concreta, sem prometer cura.</li>
+        <li>Bairro no lugar do endereço completo, que vai para o botão de localização.</li>
+        <li>CTA único, com um único link direto para o WhatsApp.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3><span class="k">3</span>Esteira de oferta (viável hoje, escalável depois)</h3>
+  <div class="tblwrap"><table class="tbl">
+    <tr><th>Degrau</th><th>Oferta</th><th>Papel</th></tr>
+    <tr><td><b>Entrada</b></td><td>Aula experimental (gratuita ou com valor simbólico abatido na matrícula, a critério do estúdio)</td><td>Tirar o medo do desconhecido e gerar a conversa no WhatsApp</td></tr>
+    <tr><td><b>Principal</b></td><td>Plano mensal 1x ou 2x por semana (ticket médio atual R$ 240)</td><td>Primeiro compromisso, baixo risco para o aluno</td></tr>
+    <tr><td><b>Fidelização</b></td><td>Planos quadrimestral e semestral com condição melhor por aula</td><td>Previsibilidade de caixa e constância de resultado</td></tr>
+    <tr><td><b>Expansão</b></td><td>Programa de indicação (aluno indica, os dois ganham um benefício), aula em dupla, vale-presente</td><td>Crescer com quem já confia na marca, sem depender de anúncio</td></tr>
+  </table></div>
+
+  <h3><span class="k">4</span>Arquétipos</h3>
+  <div class="grid2">
+    <div class="box"><span class="flag g">Principal</span><h4>Cuidador</h4><p>Acolhe, protege e dá segurança. Na prática: linguagem calma, foco nos detalhes do cuidado (mola regulada, ficha do aluno, toalha dobrada), convite sem pressão, respeito ao tempo de cada pessoa.</p></div>
+    <div class="box"><span class="flag y">Secundário</span><h4>Sábio</h4><p>Explica o porquê das coisas com clareza. Na prática: carrosséis que ensinam o método, respostas honestas sobre o que o Pilates faz e o que depende de outros fatores, nada de jargão sem tradução.</p></div>
+  </div>
+
+  <h3><span class="k">5</span>Frase de posicionamento</h3>
+  <div class="quote">Personne Pilates: cada aula começa pela pessoa.</div>
+</section>
+
+<!-- PARTE 3 -->
+<section class="part" id="editorial">
+  <div class="part-head"><span class="n">PARTE 3</span><h2>Linha editorial e comunicação</h2></div>
+
+  <h3><span class="k">1</span>Pilares de conteúdo</h3>
+  <div class="tblwrap"><table class="tbl">
+    <tr><th>Pilar</th><th>Funil</th><th>O que entra</th></tr>
+    <tr><td><b>Corpo no dia a dia</b></td><td>Topo</td><td>Postura no trabalho, rigidez ao acordar, dores de rotina, testes simples, pequenos hábitos.</td></tr>
+    <tr><td><b>Primeiros passos</b></td><td>Topo e meio</td><td>Mitos, "Pilates é pra mim?", como é a primeira aula, o que levar, perguntas frequentes.</td></tr>
+    <tr><td><b>Método Personne</b></td><td>Meio</td><td>Respiração, molas e aparelhos, centro do corpo, ficha de evolução, o porquê de cada escolha.</td></tr>
+    <tr><td><b>Bastidores</b></td><td>Meio</td><td>Preparação do estúdio, cuidado com higiene, a professora, a rotina do espaço, o bairro.</td></tr>
+    <tr><td><b>Alunos reais</b></td><td>Fundo</td><td>Depoimentos autorizados, evolução possível, constância, aulas em andamento.</td></tr>
+    <tr><td><b>Decisão</b></td><td>Fundo</td><td>Planos, frequência, aula experimental, horários, como agendar.</td></tr>
+  </table></div>
+
+  <h3><span class="k">2</span>Tom por formato</h3>
+  <div class="grid2">
+    <div class="box"><h4>Reels</h4><p>Cena real de 7 segundos, um take, sem fala, música suave. O texto na tela é uma frase curta que provoca reconhecimento. A legenda faz o trabalho de convencer, com profundidade.</p></div>
+    <div class="box"><h4>Carrossel</h4><p>Professor que explica bem. Frases curtas, um raciocínio por slide, primeiro slide que gera identificação, último slide com pedido claro.</p></div>
+    <div class="box"><h4>Estático</h4><p>Uma ideia forte, quase um cartaz. Tipografia grande, turquesa como destaque, foto real do estúdio quando houver.</p></div>
+    <div class="box"><h4>Stories</h4><p>Conversa de bastidor. Mais leve e próximo, com enquetes, caixinhas e o link do WhatsApp todos os dias.</p></div>
+  </div>
+
+  <h3><span class="k">3</span>Regras de comunicação</h3>
+  <div class="grid2">
+    <div class="box"><span class="flag g">Sempre</span><ul class="clean">
+      <li>Falar com "você", de forma calma e próxima.</li>
+      <li>Usar "pode ajudar", "costuma", "muitos alunos percebem" ao falar de benefícios.</li>
+      <li>Indicar liberação médica para quem tem condição clínica, dor forte ou gestação.</li>
+      <li>Citar Barueri, Jardim Paulista e Alphaville quando fizer sentido.</li>
+      <li>Pedir autorização por escrito antes de mostrar aluno ou usar depoimento.</li>
+      <li>Usar a mesma fonte e o turquesa da marca nos textos de vídeo.</li>
+      <li>Terminar todo post com uma ação clara.</li>
+    </ul></div>
+    <div class="box"><span class="flag r">Nunca</span><ul class="clean">
+      <li>Prometer cura de dor, emagrecimento ou resultado com prazo.</li>
+      <li>Usar foto de antes e depois do corpo.</li>
+      <li>Abrir a comunicação com o exercício mais avançado do acervo.</li>
+      <li>Criar urgência falsa ("últimas vagas" sem ser verdade).</li>
+      <li>Usar jargão técnico sem explicar.</li>
+      <li>Comparar ou criticar outros estúdios.</li>
+      <li>Escrever "Personae".</li>
+    </ul></div>
+  </div>
+
+  <h3><span class="k">4</span>Paleta de sentimentos</h3>
+  <div class="funil">
+    <div class="box"><h4>Topo</h4><p>Reconhecimento ("isso sou eu"), alívio por entender o próprio corpo, curiosidade.</p></div>
+    <div class="box"><h4>Meio</h4><p>Confiança na técnica, segurança para começar, sensação de ser cuidado antes mesmo de chegar.</p></div>
+    <div class="box"><h4>Fundo</h4><p>Pertencimento, coragem para mandar a primeira mensagem, tranquilidade na escolha do plano.</p></div>
+  </div>
+
+  <h3><span class="k">5</span>Rotina de produção para quem não tem tempo</h3>
+  <div class="box"><ul class="clean">
+    <li><strong>Segunda, 40 minutos:</strong> gravar os 3 reels da semana (são takes de 7 segundos) e tirar as fotos dos estáticos. Celular no tripé, luz natural.</li>
+    <li><strong>Uma hora por semana:</strong> montar carrosséis e estáticos no Canva copiando os textos deste documento. Deixar tudo agendado pelo Meta Business Suite.</li>
+    <li><strong>Stories em três janelas fixas:</strong> chegada ao estúdio, intervalo entre aulas e fechamento. Dois minutos em cada.</li>
+    <li><strong>Respostas:</strong> duas janelas de 10 minutos por dia para comentários e directs.</li>
+    <li><strong>Acervo:</strong> os 86 vídeos antigos servem de material para stories e para o destaque "Em aula".</li>
+    <li>Trechos <mark>[entre colchetes]</mark> no calendário devem ser preenchidos com a informação real do estúdio.</li>
+  </ul></div>
+</section>
+
+<!-- PARTE 4 -->
+<section class="part" id="calendario">
+  <div class="part-head"><span class="n">PARTE 4</span><h2>Calendário de 30 dias</h2></div>
+  <p class="lead" style="margin-bottom:16px">Por semana: 3 reels, 2 carrosséis, 2 estáticos e 5 stories por dia. Comece numa segunda-feira. Toque em cada dia para abrir o roteiro completo e marque quando publicar.</p>
+
+  <div class="prog">
+    <div class="seal" id="seal"><div><span class="ico" id="sealIco">◎</span><span id="sealTxt">Sem selo</span></div></div>
+    <div class="wrapbar">
+      <h4>Seu progresso</h4>
+      <div class="count"><span id="cnt">0</span><small>/30 dias</small></div>
+      <div class="bigbar"><i id="bigBar"></i></div>
+      <div class="marks"><span>0</span><span>Bronze 10</span><span>Prata 20</span><span>Ouro 30</span></div>
+      <div class="next" id="nextTxt">Faltam 10 dias para o selo bronze.</div>
+    </div>
+  </div>
+
+  <div class="filters" id="filters">
+    <button class="chip on" data-f="all">Todos</button>
+    <button class="chip" data-f="Reel">Reels</button>
+    <button class="chip" data-f="Carrossel">Carrosséis</button>
+    <button class="chip" data-f="Estático">Estáticos</button>
+    <button class="chip" data-f="pend">Pendentes</button>
+    <span class="sp"></span>
+    <button class="reset" id="resetBtn">Zerar progresso</button>
+  </div>
+
+  <div id="cal"></div>
+</section>
+
+<!-- META -->
+<section class="part" id="meta">
+  <div class="part-head"><span class="n">META</span><h2>Meta para os próximos 30 dias</h2></div>
+  <div class="box" style="margin-bottom:12px">
+    <p>Ponto de partida real: 769 seguidores, 86 posts, 10 semanas parado e seguindo 1.309 perfis. Não recebemos os números de alcance do painel profissional, então a primeira tarefa é anotar, no dia 1, o alcance e as contas engajadas dos últimos 30 dias. As metas abaixo consideram um perfil local em retomada, que costuma crescer devagar no início e acelerar a partir da terceira semana de constância.</p>
+    <p>Pelo histórico do grid, o reel é o formato que mais alcança gente nova. O carrossel gera salvamento e confiança. O estático ajuda a decidir. Por isso a meta de alcance mira nos reels e a meta de conversa mira nos carrosséis e estáticos de decisão.</p>
+  </div>
+  <div class="meta">
+    <div class="box"><b>30 de 30</b><span>publicações no feed, mais stories em pelo menos 25 dias</span></div>
+    <div class="box"><b>830 a 860</b><span>seguidores (crescimento de 8% a 12%)</span></div>
+    <div class="box"><b>Abaixo de 1.100</b><span>perfis seguidos, com limpeza gradual</span></div>
+    <div class="box"><b>3x</b><span>o alcance dos 30 dias anteriores, com pelo menos 40% de não seguidores nos reels</span></div>
+    <div class="box"><b>10 a 15</b><span>conversas no WhatsApp vindas do Instagram</span></div>
+    <div class="box"><b>4 a 6</b><span>aulas experimentais agendadas</span></div>
+    <div class="box"><b>2 a 3</b><span>novas matrículas</span></div>
+    <div class="box"><b>+R$ 480 a 720</b><span>de receita recorrente por mês, com base no ticket médio de R$ 240</span></div>
+    <div class="box"><b>15+</b><span>salvamentos médios por carrossel</span></div>
+  </div>
+  <div class="box" style="margin-top:12px">
+    <h4>Como medir</h4>
+    <p>Toda conversa no WhatsApp recebe a pergunta "Como você conheceu a Personne?". Anote numa planilha simples: data, origem, se agendou experimental, se matriculou. No dia 30, compare com a meta e com o alcance anotado no dia 1.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <span class="cf-logo" style="color:var(--ouro);display:block"><svg><use href="#cf-logo"/></svg></span>
+  <p>Produzido por CF Performance Digital · <a href="https://www.instagram.com/carolfilippeof" target="_blank" rel="noopener">@carolfilippeof</a></p>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/* Para usar o logo oficial em imagem, cole aqui a URL ou o base64 (data:image/png;base64,...). Vazio usa o logo em SVG. */
+const LOGO_URL = "";
+
+const DIAS = [
+{d:1,f:"Reel",p:"Bastidores",t:"Retomada do perfil",o:"Reativar a entrega do algoritmo e mostrar que o estúdio segue ativo.",
+g:`Ficamos um tempo sem aparecer aqui. O estúdio seguiu aberto todos os dias.`,
+v:`Take único de 7 segundos: a professora abre a cortina ou a janela do estúdio pela manhã e a luz entra sobre os aparelhos. Câmera fixa no tripé, no fundo da sala. Sem fala. Gancho em texto na tela (fonte da marca, branco com destaque turquesa). Música instrumental calma.`,
+l:`Ficamos algumas semanas sem postar. Enquanto isso, a rotina por aqui continuou: aula acontecendo, aluno evoluindo, corpo sendo cuidado com calma.
+
+A Personne nasceu de uma ideia simples. Cada pessoa chega com um corpo, uma história e uma rotina diferentes. Por isso o atendimento é com agendamento: para que a aula tenha atenção de verdade para quem está no aparelho.
+
+A partir de hoje você vai ver mais do que acontece aqui dentro. Como uma aula é montada, o que costuma mudar no corpo de quem pratica com constância e respostas honestas para as dúvidas que chegam no nosso WhatsApp.
+
+Se você mora ou trabalha perto do Jardim Paulista, em Barueri, e já pensou em começar, segue o perfil e acompanha.
+
+Conta aqui nos comentários: o que faria você começar Pilates agora?`,
+c:`Comentar o que faria a pessoa começar Pilates.`,
+st:["Foto do estúdio vazio pela manhã com o texto: 'Bom dia. Voltamos a aparecer por aqui.'","Enquete: 'Você já fez Pilates?' Faço / Já fiz e parei / Nunca fiz","Caixinha de perguntas: 'Qual sua maior dúvida sobre Pilates?'","Compartilhar o reel do dia com 'Post novo no feed'","Arte com os horários livres da semana e figurinha de link para o WhatsApp"]},
+
+{d:2,f:"Carrossel",p:"Corpo no dia a dia",t:"Sinais de que o corpo pede movimento",o:"Gerar identificação e salvamento no topo do funil.",
+g:`6 sinais que o seu corpo dá antes da dor aparecer`,
+v:`Capa com foto real de alguém sentado ao computador, levando a mão à lombar, com o título em branco e o número 6 em turquesa. Slides internos em fundo grafite, uma frase por slide, ícone simples no canto.`,
+s:["6 sinais que o seu corpo dá antes da dor aparecer","Você acorda e precisa de alguns minutos para 'destravar' as costas.","No fim do dia, pescoço e ombros parecem um bloco só.","Ficar muito tempo sentado incomoda. Levantar da cadeira também.","Você pensa duas vezes antes de se abaixar para pegar algo no chão.","A respiração fica curta quando o dia aperta.","Subir um lance de escada cansa mais do que deveria.","Esses sinais são avisos do corpo. E aviso se responde com movimento bem orientado.","O Pilates trabalha força, mobilidade e respiração juntos, no ritmo de cada corpo.","Quantos desses você marcou? Comenta o número."],
+l:`O corpo costuma avisar bem antes de doer de verdade. O problema é que a gente se acostuma com os avisos.
+
+Acordar travado vira normal. O pescoço duro no fim do expediente vira parte da rotina. Pensar duas vezes antes de se abaixar vira detalhe.
+
+Quem passa boa parte do dia sentado, no carro, no escritório ou no home office, conhece bem essa lista. E ela tende a crescer quando o corpo fica muito tempo sem um estímulo bem feito.
+
+Na aula de Pilates, força do centro do corpo, mobilidade da coluna e respiração são trabalhadas ao mesmo tempo. Tudo ajustado ao que o seu corpo consegue fazer hoje, para evoluir com segurança.
+
+Um cuidado importante: se a dor já é frequente ou forte, procure um médico ou fisioterapeuta antes de começar qualquer atividade. Com essa orientação em mãos, a aula é montada a partir dela.
+
+Salva este post para refazer o teste daqui a um mês.`,
+c:`Comentar quantos sinais marcou, salvar e enviar para alguém que vive reclamando das costas.`,
+st:["Vídeo curto da professora preparando o primeiro aparelho do dia, com texto 'Primeira aula do dia'","Quiz: 'Qual destes você sente mais?' Costas travadas / Pescoço duro / Cansaço","Compartilhar o carrossel com 'Quantos você marcou?'","Responder em texto uma pergunta da caixinha de ontem","Lembrete com link: 'Aula experimental: chama no WhatsApp'"]},
+
+{d:3,f:"Estático",p:"Primeiros passos",t:"Mito da flexibilidade",o:"Quebrar a objeção mais comum de quem nunca fez Pilates.",
+g:`Flexibilidade vem com a prática. Ninguém precisa chegar com ela.`,
+v:`Foto real de um aluno ou aluna iniciante em alongamento leve no reformer, enquadrada de lado, luz natural. Faixa escura na parte de cima com a frase em branco, a palavra "prática" em turquesa. Logo Personne pequeno no canto inferior.`,
+l:`Uma das frases que mais escutamos no WhatsApp: "quero fazer, mas eu não alongo nada".
+
+Faz sentido ter esse receio. A internet está cheia de vídeos de corpos que dobram para todos os lados, inclusive aqui no nosso perfil.
+
+Na prática, boa parte de quem começa na Personne chega com o corpo rígido, pouca mobilidade no quadril e nos ombros e algum incômodo de rotina. A primeira aula parte exatamente desse ponto.
+
+Os aparelhos ajudam nisso. As molas dão suporte no começo e vão sendo ajustadas conforme o corpo ganha amplitude e controle. A evolução acontece aos poucos e, por isso mesmo, permanece.
+
+Se a falta de flexibilidade era o que segurava você, pode riscar esse item da lista.`,
+c:`Marcar nos comentários alguém que sempre diz "eu não alongo nada".`,
+st:["Foto de detalhe do estúdio (plantas, luz, aparelho) com 'Bom dia'","Enquete: 'Você se considera flexível?' Sim / Nem um pouco","Compartilhar o post do dia","Vídeo de 5 segundos de um alongamento simples no reformer, com texto 'nível iniciante'","Figurinha de link: 'Agende sua primeira aula'"]},
+
+{d:4,f:"Reel",p:"Método Personne",t:"Regulagem individual dos aparelhos",o:"Mostrar o cuidado técnico que justifica o valor do plano.",
+g:`Cada mola é ajustada para o corpo que vai subir no aparelho.`,
+v:`Take único de 7 segundos: close nas mãos da professora trocando a mola do reformer, as cores das molas bem visíveis. Câmera parada, na altura do aparelho. Sem fala. Gancho em texto na tela no terço superior. Música instrumental suave.`,
+l:`O reformer tem molas de tensões diferentes, e trocar uma pela outra muda completamente o exercício.
+
+Mais tensão pode significar mais apoio em um movimento e mais desafio em outro. Por isso a regulagem é pensada para quem vai fazer a aula naquele dia: o histórico, o momento do corpo, o objetivo.
+
+É um detalhe de poucos segundos que faz diferença na segurança e na evolução ao longo dos meses.
+
+Na Personne, o atendimento é com agendamento justamente para que esse cuidado aconteça com calma, sem correria entre um aluno e outro.
+
+Ficou curioso para saber como seria a regulagem para o seu corpo? Chama no WhatsApp e agenda uma aula experimental.`,
+c:`Enviar "quero minha aula experimental" no WhatsApp (link na bio).`,
+st:["Close das molas coloridas com a pergunta: 'Sabe para que servem as cores?'","Resposta em texto: cada cor corresponde a uma tensão diferente","Compartilhar o reel do dia","Controle deslizante: 'O quanto você se sente seguro para começar Pilates?'","Horários livres de amanhã e link do WhatsApp"]},
+
+{d:5,f:"Carrossel",p:"Primeiros passos",t:"Como é a primeira aula",o:"Tirar o medo do desconhecido e preparar para o agendamento.",
+g:`Como é a sua primeira aula na Personne`,
+v:`Capa com foto da recepção ou do estúdio vazio e arrumado. Slides com numeração grande em turquesa (1, 2, 3) e frases curtas, como uma linha do tempo. Último slide com o ícone do WhatsApp.`,
+s:["Como é a sua primeira aula na Personne. Passo a passo, sem surpresa.","Antes de tudo: você agenda pelo WhatsApp e escolhe o horário que cabe na sua semana.","Chegando aqui, a primeira parte é conversa. Rotina, histórico de dor ou lesão, o que você quer melhorar.","Depois, você conhece os aparelhos e entende para que serve cada um antes de subir.","A aula começa pela respiração. Parece simples e muda a forma como o corpo se move.","Os exercícios são ajustados ao seu nível de hoje. Ninguém espera que você já saiba fazer.","Pode perguntar, pausar e avisar se algo incomodar. A aula se adapta.","No final, conversamos sobre o que você sentiu e qual frequência faz sentido para a sua rotina.","O que trazer: roupa confortável, meia (de preferência antiderrapante) e uma garrafinha de água.","Quer marcar a sua? Manda 'primeira aula' no WhatsApp. Link na bio."],
+l:`Começar algo novo dá frio na barriga, principalmente quando envolve o próprio corpo.
+
+Quem nunca fez Pilates costuma imaginar a primeira aula como uma prova. Aqui ela funciona como um encontro: entender a sua rotina, o que trouxe você até a Personne e o que o seu corpo precisa agora.
+
+Esse primeiro contato define o caminho das aulas seguintes. A partir dele a professora escolhe os exercícios, a regulagem dos aparelhos e o ritmo de evolução.
+
+Se você tem alguma condição de saúde, como hérnia, gestação, cirurgia recente ou pressão alta, avise no agendamento. Em alguns casos pedimos a liberação do seu médico antes de começar.
+
+Salva este post para consultar antes de vir.`,
+c:`Salvar o post e mandar "primeira aula" no WhatsApp.`,
+st:["Foto da recepção pronta para receber aluno novo","Enquete: 'O que mais deixa você inseguro para começar?' Não acompanhar / Me machucar / Falta de tempo","Compartilhar o carrossel com 'Salva para a sua primeira aula'","Print de uma mensagem de agendamento, com nome e número apagados: 'É assim que começa'","Link do WhatsApp: 'Manda: primeira aula'"]},
+
+{d:6,f:"Reel",p:"Corpo no dia a dia",t:"Rotina sentada",o:"Atrair quem trabalha em escritório ou home office na região.",
+g:`Oito horas por dia na cadeira. Quanto tempo por semana para a coluna que aguenta isso?`,
+v:`Take único de 7 segundos: café sendo servido numa xícara na bancada da recepção, agenda aberta ao lado, luz da manhã. Câmera fixa, de lado. Sem fala. Gancho em texto na tela. Música lo-fi suave.`,
+l:`Quem trabalha em Alphaville, no Tamboré ou em home office conhece a conta: reunião, computador, trânsito, sofá. O corpo passa grande parte do dia na mesma posição.
+
+A coluna se adapta a isso. Os músculos que sustentam a postura trabalham menos, o quadril encurta, os ombros vão para frente. Com o tempo aparecem a rigidez de manhã e o cansaço no fim da tarde.
+
+O Pilates entra nessa rotina como contraponto. Uma ou duas horas por semana para fortalecer o centro do corpo, mobilizar a coluna e respirar com atenção.
+
+O efeito costuma aparecer primeiro nas pequenas coisas: levantar da cadeira com mais facilidade, perceber a postura no meio de uma reunião, chegar ao fim do dia menos travado.
+
+Quantas horas você passa sentado por dia? Responde aqui embaixo.`,
+c:`Comentar quantas horas passa sentado por dia.`,
+st:["Bom dia com o café na recepção","Pergunta: 'Quantas horas você fica sentado por dia?'","Compartilhar o reel do dia","Dica rápida em texto: levante a cada 50 minutos, nem que seja para beber água","Repost de uma resposta (com permissão) ou figurinha de link do WhatsApp"]},
+
+{d:7,f:"Estático",p:"Alunos reais",t:"Depoimento sobre o medo de começar",o:"Prova social que responde à insegurança do iniciante.",
+g:`"[Frase real de um aluno sobre o medo de começar]"
+Exemplo do tipo de frase a buscar: "Eu achava que não ia conseguir acompanhar."`,
+v:`Card em fundo grafite com aspas grandes em turquesa, a frase em branco, inicial ou primeiro nome do aluno e "aluno(a) há [tempo]". Se o aluno autorizar, foto dele no aparelho ao lado do texto. Use apenas depoimento real, com autorização por escrito (um print do WhatsApp serve).`,
+l:`Quando perguntamos aos alunos o que quase os impediu de começar, a palavra que mais aparece é medo. Medo de não acompanhar, de estar fora de forma, de se sentir deslocado.
+
+Esse depoimento é de [nome ou inicial], aluno(a) da Personne há [tempo]. Ele mostra uma coisa que vemos acontecer com frequência: a insegurança dura pouco quando a aula respeita o ponto de partida de cada pessoa.
+
+A referência aqui é você mesmo na aula anterior.
+
+Se você também adia o começo por esse motivo, a aula experimental existe exatamente para isso: conhecer o espaço, a professora e o método antes de decidir qualquer coisa.`,
+c:`Comentar "eu também" ou chamar no WhatsApp para agendar a experimental.`,
+st:["Bastidor: professora organizando a agenda da semana","Compartilhar o depoimento do dia","Enquete: 'Você já desistiu de começar algo por insegurança?' Sim / Não","Texto: 'Na aula experimental você conhece tudo antes de decidir'","Link do WhatsApp"]},
+
+{d:8,f:"Reel",p:"Bastidores",t:"Localização e conveniência",o:"Reforçar o público local e reduzir a objeção da distância.",
+g:`Avenida Batatais, 67. Jardim Paulista, Barueri. Tem uma aula marcada esperando por você aqui dentro.`,
+v:`Take único de 7 segundos: câmera na altura do peito, caminhando pela calçada até a porta do estúdio, mão abrindo o portão ou a porta. Sem fala. Gancho em texto na tela. Música leve, ritmo de caminhada.`,
+l:`Um dos motivos que mais fazem alguém abandonar uma atividade física é a distância. Quando o trajeto é longo, qualquer imprevisto vira motivo para faltar.
+
+A Personne fica na Avenida Batatais, 67, no Jardim Paulista, em Barueri. Perto de quem mora no bairro e a poucos minutos de quem trabalha em Alphaville. [Inclua aqui um ponto de referência conhecido da região.]
+
+Como o atendimento é com agendamento, você chega no seu horário e encontra o aparelho preparado para você. A aula começa na hora marcada e termina a tempo de você seguir o dia.
+
+Salva o endereço e manda para quem vive dizendo que quer começar Pilates perto de casa.`,
+c:`Compartilhar com alguém que mora ou trabalha na região.`,
+st:["Vídeo da fachada do estúdio pela manhã","Figurinha de localização: Personne Pilates, Barueri","Compartilhar o reel do dia com 'Fica perto de você?'","Enquete: 'Você mora ou trabalha em Barueri?' Moro / Trabalho / Nenhum dos dois","Link do WhatsApp com 'Venha conhecer'"]},
+
+{d:9,f:"Carrossel",p:"Método Personne",t:"Respiração no Pilates",o:"Gerar autoridade e salvamento com um exercício que a pessoa testa na hora.",
+g:`Por que a aula de Pilates começa pela respiração`,
+v:`Capa com close de mãos apoiadas nas costelas, fundo claro do estúdio. Slides em grafite com frases curtas. Nos slides 7 e 8, ilustração simples de setas mostrando costelas abrindo e fechando.`,
+s:["Por que a aula de Pilates começa pela respiração","A maioria das pessoas respira curto e alto, usando mais o peito e os ombros.","Em dias de estresse isso piora. O corpo entra em modo de alerta e pescoço e ombros ficam tensos.","No Pilates, a respiração acompanha o movimento. Solta o ar no esforço, puxa o ar na preparação.","Esse padrão ajuda a ativar a musculatura profunda do abdômen, que dá suporte à coluna.","Também ajuda na concentração. Durante a aula, a cabeça fica no corpo e o resto do dia espera lá fora.","Teste agora: mãos nas costelas, puxe o ar pelo nariz sentindo elas abrirem para os lados.","Solte o ar devagar pela boca, como se fosse embaçar um vidro, e sinta o abdômen se recolher.","Repita cinco vezes. Percebeu o corpo mais presente?","Salva para fazer no meio do expediente e conta aqui como foi."],
+l:`A respiração é o primeiro princípio que ensinamos para quem chega à Personne, e muita gente estranha: "vim fazer exercício e estou aprendendo a respirar?".
+
+Faz sentido estranhar. Respirar é automático, mas o jeito como respiramos muda com a rotina. Horas sentado, prazos e preocupação deixam a respiração curta e alta, e o corpo inteiro acompanha essa tensão.
+
+No Pilates, cada movimento tem um tempo de respiração. Isso ajuda a ativar a musculatura profunda do abdômen, dá mais controle ao exercício e, de quebra, desacelera a cabeça.
+
+Muitos alunos contam que levam esse aprendizado para fora da aula: numa reunião difícil, no trânsito, antes de dormir.
+
+Faz o teste dos slides 7 e 8 agora e conta nos comentários o que sentiu.`,
+c:`Fazer o teste, comentar o que sentiu e salvar.`,
+st:["Vídeo de 5 segundos de um aluno respirando no reformer, de costas","Compartilhar o carrossel com 'Faz o teste agora'","Controle deslizante: 'Seu nível de estresse hoje'","Texto: 'Respirar bem também se treina'","Caixinha: 'Sobre o que você quer o próximo post?'"]},
+
+{d:10,f:"Estático",p:"Decisão",t:"1x ou 2x por semana",o:"Ajudar na escolha da frequência e abrir conversa sobre planos.",
+g:`1 ou 2 aulas por semana? A resposta está na sua agenda e no seu objetivo.`,
+v:`Arte dividida em duas colunas: "1x por semana" e "2x por semana", fundo grafite, títulos em turquesa. Embaixo de cada uma, três palavras-chave: 1x: manutenção, primeiro contato, agenda cheia. 2x: evolução mais perceptível, dores de rotina, força e postura.`,
+l:`Essa é uma das perguntas mais comuns antes da matrícula, e a resposta depende de duas coisas: quanto tempo você tem e o que quer alcançar.
+
+Uma aula por semana funciona bem para quem quer manter o corpo em movimento, conhecer o método ou tem uma rotina muito apertada. É uma forma realista de começar.
+
+Duas aulas por semana costumam trazer uma evolução mais perceptível em força, postura e mobilidade, porque o corpo recebe o estímulo com mais frequência e memoriza os movimentos mais rápido.
+
+Os dois formatos estão disponíveis nos planos mensal, quadrimestral e semestral. Na aula experimental, a professora ajuda você a escolher depois de conhecer o seu corpo e a sua rotina.
+
+Quer saber valores e horários? Manda "planos" no WhatsApp.`,
+c:`Comentar "1x" ou "2x" e pedir os valores pelo WhatsApp.`,
+st:["Bom dia com foto da agenda da semana","Enquete: '1x ou 2x por semana?'","Compartilhar o post do dia","Texto com a diferença entre os planos, uma linha para cada","Link do WhatsApp: 'Peça os valores'"]},
+
+{d:11,f:"Reel",p:"Corpo no dia a dia",t:"Dor do fim do expediente",o:"Gerar reconhecimento e compartilhamento entre quem trabalha sentado.",
+g:`A dor que aparece às 18h começou a se formar às 8h.`,
+v:`Take único de 7 segundos: vista de cima, a professora desenrola e alinha os tapetes no chão do estúdio. Sem fala. Gancho em texto na tela. Música calma.`,
+l:`Aquele incômodo nas costas no fim do dia raramente tem a ver com um único movimento. Ele vai se formando ao longo das horas: na posição em que você senta, na tela baixa demais, nos ombros que sobem sem você perceber.
+
+Quando a dor aparece às 18h, ela está mostrando o acumulado do dia inteiro.
+
+Por isso cuidar da coluna vai além de alongar quando dói. O corpo precisa de força para sustentar a postura por horas e de mobilidade para sair dela com facilidade. É esse equilíbrio que o Pilates trabalha.
+
+Se a dor é forte, frequente ou vem com formigamento, procure um médico antes de qualquer atividade.
+
+Manda este vídeo para aquela pessoa do trabalho que reclama das costas todo fim de tarde.`,
+c:`Compartilhar com um colega de trabalho.`,
+st:["Professora alinhando os tapetes, vídeo de 5 segundos","Pergunta: 'Em que horário a dor costuma aparecer para você?'","Compartilhar o reel do dia","Vídeo curto de mobilidade de coluna sentado, 3 repetições, com texto na tela","Link do WhatsApp"]},
+
+{d:12,f:"Carrossel",p:"Primeiros passos",t:"Pilates é para mim?",o:"Ampliar o público e responder às objeções de perfil.",
+g:`"Pilates é pra mim?" Leia até o fim antes de responder.`,
+v:`Capa com montagem de três fotos reais do acervo (um homem, uma aluna mais velha, uma aluna iniciante), com o título por cima. Slides internos com o perfil em destaque turquesa e a resposta em branco.`,
+s:["'Pilates é pra mim?' Leia até o fim antes de responder.","Se você nunca fez atividade física: a aula começa do zero.","Se você é homem e acha que Pilates é coisa de mulher: atletas de várias modalidades usam o método para força e prevenção de lesões.","Se você tem 50, 60, 70 anos ou mais: o método se adapta a cada fase da vida, com foco em força, equilíbrio e autonomia.","Se você está acima do peso: a aula é ajustada ao seu corpo, com o apoio dos aparelhos.","Se você já desistiu da academia: aqui a aula é agendada e acompanhada. Fica bem mais difícil se perder.","Se você tem dor nas costas: com liberação médica, o Pilates pode fazer parte do seu cuidado.","Se você treina musculação ou corre: o Pilates complementa com mobilidade, controle e respiração.","Resumo: Pilates é para quem quer se mover melhor. O ponto de partida é o seu.","Se identificou com algum? Comenta o número do slide."],
+l:`O nosso feed mostra alunos muito diferentes entre si, e isso é proposital. Homens, mulheres, pessoas de várias idades e níveis de condicionamento passam pelos aparelhos da Personne toda semana.
+
+Mesmo assim, a pergunta "isso é para mim?" continua aparecendo nas mensagens. Ela costuma vir de quem nunca treinou, de quem acha que já passou da idade ou de quem teve uma experiência ruim em academia.
+
+O Pilates é um método de movimento que se ajusta à pessoa. A carga, a amplitude e o ritmo partem de onde você está hoje. É isso que permite que alunos tão diferentes treinem no mesmo estúdio, cada um com a sua evolução.
+
+Se você se viu em algum dos slides, comenta o número. E se conhece alguém que precisa ler isso, manda para essa pessoa.`,
+c:`Comentar o número do slide em que se identificou e compartilhar.`,
+st:["Bom dia com foto do reformer","Quiz: 'Pilates é para homens?' Sim / Não (resposta: sim)","Compartilhar o carrossel","Enquete: 'Qual é o seu perfil?' Iniciante / Já treino / Tenho dor","Link da aula experimental"]},
+
+{d:13,f:"Reel",p:"Alunos reais",t:"Constância",o:"Mostrar evolução real e possível, sem caso extraordinário.",
+g:`Constância tem essa cara: voltar na semana seguinte.`,
+v:`Take único de 7 segundos: um aluno (com autorização) executando um exercício simples no reformer, filmado de costas ou de lado, câmera fixa no tripé no fundo da sala. Escolha um movimento de nível intermediário, possível para a maioria. Sem fala. Gancho em texto na tela. Música suave.`,
+l:`Nenhum aluno da Personne evoluiu numa aula só. Quem evolui é quem volta.
+
+[Nome ou inicial, com autorização] treina com a gente há [tempo], [1 ou 2] vezes por semana. No começo, [descrever de forma simples como era: ex. sentia a lombar ao final do dia, tinha dificuldade de controlar o abdômen]. Hoje faz este exercício com controle e conta que [benefício real relatado pelo próprio aluno].
+
+Não tem segredo nem atalho nesse processo. Tem aula bem orientada, repetida semana após semana, com ajustes conforme o corpo responde.
+
+Cada pessoa tem o seu ritmo, e o resultado depende de frequência, histórico e rotina. O que vale para todos: a constância ensina mais ao corpo do que qualquer aula isolada.
+
+Qual hábito você conseguiu manter por mais tempo na vida? Conta aqui.`,
+c:`Comentar qual hábito conseguiu manter por mais tempo.`,
+st:["Bastidor de uma aula em andamento (com autorização, de costas)","Compartilhar o reel do dia","Pergunta: 'O que ajuda você a manter constância?'","Texto: 'Cada evolução é comemorada por aqui'","Horários livres e link do WhatsApp"]},
+
+{d:14,f:"Estático",p:"Método Personne",t:"O centro do corpo",o:"Explicar um princípio do método de forma simples e memorável.",
+g:`O seu abdômen trabalha o dia inteiro. Até agora, enquanto você lê isto sentado.`,
+v:`Foto em close do tronco de um aluno em exercício de abdômen no reformer, sem mostrar o rosto. Texto em duas linhas na parte de baixo, com "o dia inteiro" em turquesa.`,
+l:`No Pilates, a região do abdômen, da lombar, do quadril e do assoalho pélvico é chamada de centro de força. É ela que sustenta a coluna quando você senta, levanta, carrega uma sacola ou pega uma criança no colo.
+
+Quando esse centro está fraco, outras partes do corpo compensam. Lombar, pescoço e ombros passam a compensar esse trabalho, e o cansaço aparece mais cedo.
+
+Por isso boa parte dos exercícios da aula envolve o centro do corpo, mesmo quando o movimento parece ser de braço ou de perna. É esse trabalho que costuma trazer mais estabilidade para a rotina.
+
+Salva este post para lembrar de ajeitar a postura da próxima vez que estiver sentado.`,
+c:`Salvar o post.`,
+st:["Bom dia com detalhe do estúdio","Quiz: 'Qual músculo dá suporte à sua coluna?' Abdômen profundo / Bíceps","Compartilhar o post do dia","Vídeo curto de um exercício de abdômen no mat, sem fala, com texto","Link do WhatsApp"]},
+
+{d:15,f:"Reel",p:"Bastidores",t:"Cuidado antes da aula",o:"Construir percepção premium e de higiene.",
+g:`Toalha dobrada, aparelho limpo, ficha separada. A sua aula começa antes de você chegar.`,
+v:`Take único de 7 segundos: mãos dobrando uma toalha e colocando sobre o reformer já higienizado. Câmera fixa, de cima ou em diagonal. Sem fala. Gancho em texto na tela. Música calma.`,
+l:`Tem uma parte da aula que o aluno não vê. Ela acontece minutos antes de ele chegar.
+
+O aparelho é higienizado, as molas são deixadas na regulagem certa, a toalha fica separada e a ficha do aluno é revisada para lembrar o que foi feito na aula anterior.
+
+Parece pouco, mas é esse cuidado que faz alguém chegar, respirar fundo e se sentir em casa. E é ele que permite que cada aula continue de onde a última parou.
+
+Na Personne, o atendimento é com agendamento justamente para que exista tempo para esses detalhes entre um aluno e outro.
+
+O que faz você se sentir bem cuidado num lugar? Conta nos comentários.`,
+c:`Comentar o que faz a pessoa se sentir bem cuidada.`,
+st:["Toalhas dobradas e aparelhos prontos, vídeo de 5 segundos","Compartilhar o reel do dia","Enquete: 'O que pesa mais na escolha de um estúdio?' Atenção / Localização / Preço","Texto curto explicando a higienização entre aulas","Link do WhatsApp"]},
+
+{d:16,f:"Carrossel",p:"Corpo no dia a dia",t:"Postura no home office",o:"Conteúdo útil para salvar e compartilhar.",
+g:`5 ajustes no seu home office que a sua coluna agradece`,
+v:`Capa com foto de uma mesa de trabalho organizada, notebook e café. Slides com o número do ajuste em turquesa grande e a explicação em duas linhas. Ícones simples (tela, pé, cotovelo, relógio, pulmão).`,
+s:["5 ajustes no seu home office que a sua coluna agradece","1. Tela na altura dos olhos. Olhando para baixo o dia todo, o pescoço sustenta muito mais peso.","2. Pés apoiados no chão. Se a cadeira é alta, use um apoio. Pé pendurado tira a estabilidade do quadril.","3. Cotovelos perto do corpo e apoiados. Ombro levantado por horas vira tensão no fim do dia.","4. Levante a cada 50 minutos. Vá até a cozinha, beba água, alongue. Dois minutos bastam.","5. Respire. Três respirações profundas entre uma reunião e outra soltam ombro e mandíbula.","Esses ajustes ajudam no dia a dia. Para a boa postura se sustentar sozinha, o corpo precisa de força e mobilidade.","É isso que o Pilates trabalha: força no centro do corpo e controle do movimento.","Salva e aplica amanhã. Depois conta qual ajuste fez mais diferença."],
+l:`A maior parte das dores de quem trabalha sentado vem da soma de pequenas posições mantidas por muitas horas.
+
+A boa notícia: alguns ajustes simples já aliviam bastante a carga do dia. Tela, cadeira, pés, cotovelos e pausas fazem diferença real no fim da tarde.
+
+O outro lado dessa conta é o corpo. Uma postura boa só se mantém sem esforço quando os músculos que sustentam a coluna estão fortes e as articulações têm mobilidade. É aí que o Pilates entra, complementando a ergonomia.
+
+Aplica os cinco ajustes amanhã e volta aqui para contar qual fez mais diferença. E manda para aquele colega que trabalha encurvado na frente do notebook.`,
+c:`Salvar, compartilhar com um colega e comentar qual ajuste fez mais diferença.`,
+st:["Foto de uma mesa de home office organizada","Compartilhar o carrossel com 'Aplica amanhã'","Pergunta: 'Você trabalha em casa ou no escritório?'","Lembrete: 'Levanta agora e bebe um copo de água'","Link do WhatsApp"]},
+
+{d:17,f:"Estático",p:"Decisão",t:"Objeção do tempo",o:"Desmontar a objeção mais citada pelo público.",
+g:`Sua semana tem 168 horas. O Pilates pede 2.`,
+v:`Fundo preto. "168h" enorme em branco, "2h" logo abaixo em turquesa, frase de apoio pequena. Arte limpa, sem foto.`,
+l:`"Não tenho tempo" é a frase que mais escutamos de quem quer começar. E ela é verdadeira: a rotina aperta mesmo.
+
+Só que a conta costuma ser feita do jeito errado. Olhamos para as duas horas que o Pilates pede e esquecemos o que essas duas horas devolvem: disposição para o resto da semana, menos dor para atrapalhar o trabalho, um sono que costuma melhorar.
+
+Na Personne, a aula é agendada no horário que você escolhe, perto de casa, sem fila e sem espera por aparelho. Você chega, faz a aula e segue o dia.
+
+Olha a sua semana e responde: em qual horário caberia uma aula? Comenta aqui que a gente verifica se ele está livre.`,
+c:`Comentar o melhor horário ou chamar no WhatsApp para ver disponibilidade.`,
+st:["Bom dia com o horário do primeiro aluno do dia","Compartilhar o post do dia","Enquete: 'Falta de tempo é sua maior desculpa?' Sim / Às vezes","Arte com os horários livres da semana","Link do WhatsApp: 'Escolha o seu'"]},
+
+{d:18,f:"Reel",p:"Método Personne",t:"Ficha de evolução",o:"Mostrar acompanhamento individual como diferencial.",
+g:`Toda aula fica registrada. É assim que dá para ver o quanto você evoluiu.`,
+v:`Take único de 7 segundos: mão escrevendo na ficha do aluno sobre uma prancheta apoiada no reformer, sem dados legíveis. Câmera fixa em close. Sem fala. Gancho em texto na tela. Música suave.`,
+l:`Na Personne, cada aluno tem uma ficha. Nela ficam os exercícios feitos, a regulagem usada, o que foi fácil, o que ainda precisa de atenção e qualquer observação sobre dor ou cansaço.
+
+Esse registro tem dois papéis. O primeiro é dar continuidade: a aula de hoje começa de onde a anterior parou. O segundo é mostrar a evolução, porque no dia a dia a gente quase nunca percebe o quanto avançou.
+
+De tempos em tempos, vale comparar a ficha atual com a do primeiro mês. Muitos alunos se surpreendem com o que já conseguem fazer.
+
+Você costuma perceber a sua própria evolução nas coisas que faz? Conta aqui.`,
+c:`Comentar se costuma perceber a própria evolução.`,
+st:["Ficha sobre a prancheta, sem dados legíveis","Compartilhar o reel do dia","Pergunta: 'Você costuma perceber a sua evolução?'","Texto: o que é anotado em cada aula","Link do WhatsApp"]},
+
+{d:19,f:"Carrossel",p:"Alunos reais",t:"Primeiros 3 meses",o:"Criar expectativa realista e reforçar a importância dos planos longos.",
+g:`O que costuma mudar nos primeiros 3 meses de Pilates. Sem exagero.`,
+v:`Capa com foto de aula em andamento e o título. Slides em formato de linha do tempo: "Semanas 1 a 4", "Mês 2", "Mês 3" em turquesa. Último slide com enquete escrita.`,
+s:["O que costuma mudar nos primeiros 3 meses de Pilates. Sem exagero e sem milagre.","Primeiras semanas: você aprende a respirar no movimento e descobre músculos que nem sabia que usava.","É normal sentir o corpo trabalhado no dia seguinte. Sinal de estímulo novo.","Primeiro mês: os exercícios ficam familiares, a aula flui melhor e você presta mais atenção na postura fora dela.","Segundo mês: muita gente nota menos rigidez ao acordar e mais facilidade em movimentos simples, como se abaixar.","Terceiro mês: força e controle aparecem. Exercícios que eram difíceis passam a sair com mais qualidade.","Cada corpo tem o seu ritmo. Frequência, histórico e rotina influenciam tudo isso.","O que acelera: constância. Três meses seguidos ensinam mais ao corpo do que um ano de idas e vindas.","O que atrasa: começar, parar e recomeçar.","Em que fase você está? Nunca comecei, primeiras semanas ou já passei dos 3 meses?"],
+l:`Prometer resultado em 30 dias seria fácil e desonesto. O corpo responde ao estímulo no tempo dele.
+
+O que podemos mostrar é o caminho que costumamos ver nos alunos que mantêm a frequência. Primeiro vem o aprendizado: respiração, consciência, os músculos certos trabalhando. Depois vem a percepção no dia a dia. A força aparece com o tempo, como consequência.
+
+É por isso que os planos quadrimestral e semestral existem. Eles dão ao corpo o tempo de que ele precisa para responder e tiram de você a decisão de renovar a cada mês.
+
+Lembrando: se você tem alguma condição de saúde, a orientação do seu médico vem antes de tudo.
+
+Em que fase você está? Responde nos comentários.`,
+c:`Comentar a fase em que está e salvar.`,
+st:["Bom dia com aula em andamento","Compartilhar o carrossel","Enquete: 'Em que fase você está?' Nunca comecei / Primeiras semanas / Mais de 3 meses","Repost de comentário de aluno sobre evolução (com permissão)","Link do WhatsApp"]},
+
+{d:20,f:"Reel",p:"Primeiros passos",t:"O que levar para a primeira aula",o:"Reduzir a barreira prática de começar.",
+g:`Roupa confortável, meia e vontade de começar. O resto a gente ensina.`,
+v:`Take único de 7 segundos: close em pés descalços sobre o tapete do estúdio calçando uma meia antiderrapante. Câmera baixa, fixa. Sem fala. Gancho em texto na tela. Música leve.`,
+l:`Muita gente adia a primeira aula por detalhes práticos: que roupa usar, se precisa de tênis, se tem que levar alguma coisa.
+
+A lista é curta. Roupa confortável que permita se mexer sem preocupação, como legging, bermuda ou calça de moletom com camiseta. Meia, de preferência antiderrapante, porque a aula é feita sem tênis. Uma garrafinha de água.
+
+Não precisa de roupa nova, de equipamento nem de preparo físico prévio. A professora conduz cada passo, explica os aparelhos e ajusta tudo ao seu corpo.
+
+Se você estava esperando "estar pronto" para começar, este é o sinal de que já está. Manda "primeira aula" no WhatsApp.`,
+c:`Mandar "primeira aula" no WhatsApp.`,
+st:["Close de meias antiderrapantes","Compartilhar o reel do dia","Checklist em texto: o que levar para a primeira aula","Caixinha: 'Alguma dúvida antes de começar?'","Link do WhatsApp"]},
+
+{d:21,f:"Estático",p:"Bastidores",t:"Significado da marca",o:"Fixar o posicionamento e criar conexão com o nome.",
+g:`Personne, em francês, quer dizer pessoa. É na pessoa que cada aula começa.`,
+v:`Arte tipográfica: "Personne" em destaque grande, em branco, sobre fundo grafite. Abaixo, menor, "(francês) · pessoa" em turquesa. Opção: foto do logo na parede do estúdio com a frase sobreposta.`,
+l:`Quem acompanha o perfil talvez nunca tenha parado para pensar no nome. Personne, em francês, significa pessoa.
+
+É exatamente esse o jeito de dar aula aqui. Antes do exercício, vem quem está no aparelho: a rotina, o histórico, o momento do corpo, o que essa pessoa quer conquistar.
+
+O atendimento com agendamento, a ficha de cada aluno, a regulagem dos aparelhos para cada corpo: tudo isso existe para que cada aula seja feita para alguém em particular.
+
+Se você procura um lugar em Barueri para cuidar do corpo com essa atenção, a porta está aberta. Comenta "pessoa" que a gente manda as informações no direct.`,
+c:`Comentar "pessoa" para receber informações no direct.`,
+st:["Foto do estúdio com a luz da tarde","Compartilhar o post do dia","Texto: 'Por que agendamento? Para cada aula ter atenção de verdade'","Enquete: 'Você prefere aula com mais atenção ou turma maior?'","Link do WhatsApp"]},
+
+{d:22,f:"Reel",p:"Corpo no dia a dia",t:"Cuidado que se repete",o:"Reforçar a ideia de hábito com uma imagem simples.",
+g:`Cuidado que funciona é o que se repete. Vale para planta, vale para coluna.`,
+v:`Take único de 7 segundos: regador molhando uma planta no canto do estúdio, luz natural entrando pela janela. Câmera fixa. Sem fala. Gancho em texto na tela. Música acústica suave.`,
+l:`Ninguém espera que uma planta fique bonita com um único dia de rega. Com o corpo, a gente às vezes espera.
+
+Uma aula isolada faz bem, solta o corpo, melhora o humor. O que transforma, porém, é a repetição: o mesmo cuidado, semana após semana, com pequenos ajustes ao longo do caminho.
+
+Por isso a pergunta mais importante na hora de começar é qual rotina você consegue sustentar. Uma aula por semana mantida por meses costuma render mais do que três aulas por semana durante um mês só.
+
+Qual cuidado com você mesmo está precisando de rega? Conta aqui.`,
+c:`Comentar qual cuidado pessoal anda esquecido.`,
+st:["Plantas do estúdio sendo regadas","Compartilhar o reel do dia","Pergunta: 'Qual hábito você mantém há mais tempo?'","Texto: 'Constância começa pequena'","Link do WhatsApp"]},
+
+{d:23,f:"Carrossel",p:"Decisão",t:"Escolha do plano",o:"Levar o seguidor aquecido para a conversa de matrícula.",
+g:`Mensal, quadrimestral ou semestral. Qual plano combina com você?`,
+v:`Capa com foto da recepção ou do reformer e o título. Slides com cada plano em um card turquesa, descrição curta em branco. Sem valores na arte: os valores ficam no WhatsApp e no destaque "Valores".`,
+s:["Mensal, quadrimestral ou semestral. Qual plano combina com você?","Na Personne você escolhe duas coisas: a frequência (1x ou 2x por semana) e a duração do plano.","Plano mensal: para quem quer começar e sentir o método antes de um compromisso maior.","Plano quadrimestral: quatro meses é um bom tempo para o corpo responder com consistência.","Plano semestral: para quem quer o Pilates como parte fixa da rotina, com a melhor condição por aula.","1x por semana: manutenção, rotina apertada, primeiro contato.","2x por semana: evolução mais perceptível em força, postura e mobilidade.","Na dúvida, comece pela aula experimental. A professora ajuda você a escolher depois de conhecer seu corpo.","Valores e horários: manda 'planos' no WhatsApp. Link na bio."],
+l:`Escolher um plano costuma travar mais gente do que escolher o estúdio. A pessoa fica em dúvida entre começar pequeno e se comprometer de uma vez.
+
+A lógica é simples. O plano mensal dá liberdade para conhecer o método. Os planos mais longos dão ao corpo tempo para responder e deixam o valor por aula mais leve. A frequência depende da sua agenda e do seu objetivo.
+
+Não existe escolha errada para começar. Existe a escolha que você consegue manter.
+
+Os valores atualizados estão no destaque "Valores" e no nosso WhatsApp. Se quiser ajuda para decidir, manda "planos" que a gente conversa sobre a sua rotina antes de qualquer coisa.`,
+c:`Mandar "planos" no WhatsApp.`,
+st:["Bom dia com a agenda da semana","Compartilhar o carrossel","Enquete: 'Qual plano faz sentido para você?' Mensal / Quadrimestral / Semestral","Texto: 'Peça os valores pelo WhatsApp'","Link do WhatsApp"]},
+
+{d:24,f:"Estático",p:"Alunos reais",t:"Depoimento sobre rotina e disposição",o:"Prova social focada em benefício do dia a dia.",
+g:`"[Frase real de um aluno sobre uma mudança concreta na rotina]"
+Exemplo do tipo de frase a buscar: "Hoje eu chego no fim do dia com energia para brincar com meus filhos."`,
+v:`Mesmo modelo do depoimento do dia 7, para criar série: fundo grafite, aspas turquesa, frase em branco, inicial e tempo de estúdio. Foto do aluno no aparelho, se autorizar. Só depoimento real, com autorização por escrito.`,
+l:`Quando um aluno conta o que mudou, quase nunca fala de exercício. Fala da vida: dormir melhor, aguentar o dia de trabalho, voltar a fazer algo que tinha deixado de lado.
+
+[Nome ou inicial] está na Personne há [tempo], [frequência] por semana. Começou por causa de [motivo real] e hoje percebe [benefício real, nas palavras do aluno].
+
+Cada história tem o seu tempo e o seu caminho. O que elas costumam ter em comum é a constância e uma aula que respeita o corpo de quem está ali.
+
+Se você é aluno da Personne, conta aqui embaixo o que mudou para você. E se ainda não é, a aula experimental está a uma mensagem de distância.`,
+c:`Alunos: comentar o que mudou. Seguidores: agendar experimental pelo WhatsApp.`,
+st:["Aula em andamento (com autorização)","Compartilhar o depoimento","Caixinha: 'Alunos, contem o que mudou para vocês'","Repost de uma resposta de aluno (com permissão)","Link do WhatsApp"]},
+
+{d:25,f:"Reel",p:"Método Personne",t:"O aparelho que ajuda e desafia",o:"Explicar por que o Pilates serve para iniciantes e avançados.",
+g:`O aparelho ajuda quando falta força. E desafia quando a força chega.`,
+v:`Take único de 7 segundos: mãos ajustando a alça (strap) do reformer ou a barra do cadillac. Câmera fixa em close. Sem fala. Gancho em texto na tela. Música instrumental.`,
+l:`Uma das grandes vantagens do Pilates com aparelhos é essa: o mesmo equipamento serve para quem está começando e para quem já treina há anos.
+
+As molas e alças podem dar suporte, tirando parte do peso do corpo para que o iniciante faça o movimento com segurança. E podem dificultar, pedindo mais controle e força de quem já evoluiu.
+
+É por isso que você vê no nosso feed alunos fazendo exercícios muito diferentes nos mesmos aparelhos. Cada um está na sua etapa.
+
+Se os vídeos mais avançados do perfil fizeram você pensar que "isso não é para mim", lembra: todo mundo que faz aqueles movimentos começou com o aparelho ajudando.
+
+Salva para lembrar disso quando bater a insegurança.`,
+c:`Salvar e mandar para alguém que acha que Pilates é só para quem já é forte.`,
+st:["Close da alça do reformer","Compartilhar o reel do dia","Quiz: 'A mola ajuda ou dificulta?' Ajuda / Dificulta / As duas coisas (resposta: as duas)","Vídeo curto do mesmo exercício em versão iniciante e versão avançada","Link do WhatsApp"]},
+
+{d:26,f:"Carrossel",p:"Primeiros passos",t:"Perguntas frequentes",o:"Responder objeções finais e gerar comentários.",
+g:`8 perguntas que chegam no nosso WhatsApp antes da primeira aula`,
+v:`Capa com print estilizado de conversa (sem dados reais) e o título. Slides com a pergunta em turquesa entre aspas e a resposta em branco logo abaixo.`,
+s:["8 perguntas que chegam no nosso WhatsApp antes da primeira aula","'Preciso de atestado?' Se você tem alguma condição de saúde, pedimos liberação médica. Na dúvida, pergunte no agendamento.","'Tenho hérnia de disco, posso fazer?' Muitas pessoas com hérnia praticam Pilates, com liberação médica e aula ajustada.","'Quantos alunos por horário?' O atendimento é com agendamento e com até [nº] alunos por horário.","'E se eu faltar?' [Política real de reposição do estúdio.]","'Pilates emagrece?' Pilates fortalece e melhora postura e condicionamento. O peso depende também de alimentação, sono e outras atividades.","'Tem idade mínima ou máxima?' O método se adapta de adolescentes a idosos.","'Tem horário cedo e à noite?' [Horários reais de funcionamento.]","'Posso fazer uma aula antes de fechar plano?' Pode. É a aula experimental.","Ficou alguma dúvida fora da lista? Deixa nos comentários que a gente responde."],
+l:`Reunimos aqui as perguntas que mais aparecem antes da primeira aula. Se você estava com alguma delas guardada, pode ser que a resposta já esteja nos slides.
+
+Duas observações importantes. Sempre que existir dor forte, lesão recente, gestação ou alguma condição clínica, a orientação do seu médico vem primeiro. E sobre emagrecimento: o Pilates contribui para o condicionamento e a composição do corpo, mas não prometemos número na balança, porque ele depende de muitos outros fatores.
+
+O restante se resolve numa conversa. Cada caso é único e a professora prefere entender o seu antes de indicar qualquer coisa.
+
+Deixa a sua pergunta nos comentários. A gente responde todas.`,
+c:`Deixar uma pergunta nos comentários e salvar.`,
+st:["Bom dia","Compartilhar o carrossel","Caixinha: 'Manda a sua pergunta que a gente responde'","Responder duas perguntas em texto","Link do WhatsApp"]},
+
+{d:27,f:"Reel",p:"Decisão",t:"A primeira mensagem",o:"Converter seguidores aquecidos em conversa no WhatsApp.",
+g:`A primeira mensagem é a parte mais difícil. Depois, é só escolher o horário.`,
+v:`Take único de 7 segundos: mão segurando o celular e digitando uma mensagem, tela desfocada, xícara de café ao lado sobre a mesa. Câmera fixa, de lado. Sem fala. Gancho em texto na tela. Música leve.`,
+l:`Muita gente acompanha um perfil por meses antes de mandar a primeira mensagem. Salva post, mostra para alguém, pensa "um dia eu começo".
+
+Esse "um dia" costuma ficar para depois por um motivo simples: mandar a mensagem parece um compromisso grande. Na prática, ela é só uma conversa.
+
+Você conta um pouco da sua rotina e do que está sentindo no corpo, tira as dúvidas e, se fizer sentido, escolhe um horário para a aula experimental. Sem pressão para fechar plano.
+
+Se você acompanhou os nossos posts nas últimas semanas e se reconheceu em algum, talvez seja a hora. O link do WhatsApp está na bio. Pode mandar só "quero começar".`,
+c:`Mandar "quero começar" no WhatsApp.`,
+st:["Celular sobre a bancada da recepção","Compartilhar o reel do dia","Texto: 'Responder leva menos de 1 minuto'","Figurinha de link: 'Manda: quero começar'","Horários livres da semana e link do WhatsApp"]},
+
+{d:28,f:"Estático",p:"Corpo no dia a dia",t:"Teste de sentar e levantar do chão",o:"Engajamento alto com autoconhecimento corporal.",
+g:`Teste de hoje: sentar no chão e levantar sem apoiar as mãos. Como foi?`,
+v:`Foto de uma pessoa sentada de pernas cruzadas no tapete do estúdio, prestes a levantar. Pergunta em branco no topo, "Como foi?" em turquesa.`,
+l:`Sentar no chão e levantar sem usar as mãos parece simples. Para muita gente, deixou de ser.
+
+Esse movimento envolve força de pernas e do centro do corpo, mobilidade de quadril e tornozelo e equilíbrio. É um jeito prático de perceber como o seu corpo está hoje, sem aparelho nenhum.
+
+Faça com cuidado: perto de uma parede ou de um móvel firme, em um piso que não escorregue. Se você tem dor no joelho, no quadril ou na coluna, pule o teste.
+
+Se foi difícil, tudo bem. Esse é exatamente o tipo de movimento que se recupera com treino bem orientado.
+
+Conta nos comentários: conseguiu, quase ou nem perto?`,
+c:`Comentar o resultado do teste.`,
+st:["Bom dia","Compartilhar o post do dia","Enquete: 'Conseguiu levantar sem as mãos?' Sim / Quase / Nem perto","Vídeo curto da professora fazendo o movimento devagar","Link do WhatsApp"]},
+
+{d:29,f:"Reel",p:"Bastidores",t:"Fim do dia no estúdio",o:"Conexão emocional e convite sutil para começar.",
+g:`Última aula do dia. Amanhã cedo alguém começa do zero aqui.`,
+v:`Take único de 7 segundos: a professora apaga as luzes do estúdio e fecha a porta, os aparelhos ficando na penumbra. Câmera fixa no fundo da sala. Sem fala. Gancho em texto na tela. Música calma.`,
+l:`Todo dia termina do mesmo jeito: aparelhos limpos, molas no lugar, fichas atualizadas, luz apagada.
+
+E todo dia começa com alguma novidade. Um aluno que conseguiu fazer um exercício pela primeira vez. Alguém que voltou depois de semanas parado. Uma pessoa que chegou insegura para a primeira aula e saiu dizendo que devia ter vindo antes.
+
+Esse é o ritmo de um estúdio de bairro: discreto, constante, feito de muitas pequenas evoluções.
+
+Se você quer ser a pessoa que começa do zero na próxima semana, tem horário esperando por você. Chama no WhatsApp.`,
+c:`Chamar no WhatsApp para agendar a experimental.`,
+st:["Fim do dia, estúdio com a luz baixa","Compartilhar o reel do dia","Pergunta: 'Quando você vai começar?'","Texto: 'Amanhã tem post especial'","Link do WhatsApp"]},
+
+{d:30,f:"Carrossel",p:"Decisão",t:"Fechamento dos 30 dias",o:"Converter: recapitular a jornada e convidar para a aula experimental.",
+g:`Se você acompanhou a Personne nos últimos 30 dias, já sabe muito sobre Pilates.`,
+v:`Capa com foto do estúdio iluminado e o título. Slides curtos, cada um retomando um aprendizado do mês com um ícone. Último slide com fundo turquesa e o CTA em branco.`,
+s:["Se você acompanhou a Personne nos últimos 30 dias, já sabe muito sobre Pilates.","Você viu que flexibilidade vem com a prática.","Que a aula começa pela conversa e pela respiração.","Que cada mola é ajustada para o corpo de quem está no aparelho.","Que duas horas por semana cabem numa agenda cheia.","Que a evolução real vem da constância, no seu ritmo.","Falta só uma coisa: sentir isso no seu corpo.","A aula experimental é o primeiro passo, sem compromisso de fechar plano.","Manda 'quero começar' no WhatsApp. Link na bio. A gente encontra o melhor horário para você."],
+l:`Nas últimas semanas, mostramos um pouco de tudo que acontece aqui dentro: o cuidado antes da aula, o jeito de ensinar, as dúvidas mais comuns, a evolução de quem treina com a gente.
+
+A intenção sempre foi uma: que você conhecesse a Personne antes de entrar. Que soubesse como é a primeira aula, o que esperar dos primeiros meses e que existe espaço aqui para o corpo que você tem hoje.
+
+Se alguma coisa desse caminho fez sentido para você, o próximo passo é simples. Uma mensagem, uma conversa sobre a sua rotina e um horário para a aula experimental.
+
+Obrigado a quem acompanhou, comentou e compartilhou. Conta aqui qual post desse mês mais marcou você.`,
+c:`Mandar "quero começar" no WhatsApp e comentar o post favorito do mês.`,
+st:["Bom dia com agradecimento a quem acompanhou o mês","Compartilhar o carrossel","Enquete: 'Qual tipo de conteúdo você mais gostou?' Dicas / Bastidores / Alunos","Texto explicando como agendar a aula experimental","Link do WhatsApp"]}
+];
+
+const KEY = "cfpd_personne_calendario_2026";
+let estado = {};
+try{ estado = JSON.parse(localStorage.getItem(KEY)) || {}; }catch(e){ estado = {}; }
+const salvar = () => { try{ localStorage.setItem(KEY, JSON.stringify(estado)); }catch(e){} };
+
+const esc = s => s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+const fmt = s => esc(s).replace(/\[([^\]]+)\]/g,'<mark>[$1]</mark>');
+
+function card(x){
+  const done = !!estado[x.d];
+  const slides = x.s ? `<div class="f"><div class="lb">Texto dos slides</div><div class="slides">${x.s.map(t=>`<div class="slide"><div>${fmt(t)}</div></div>`).join("")}</div></div>` : "";
+  const ganchoLb = x.f==="Carrossel" ? "Título do carrossel" : "Gancho na tela";
+  return `<article class="day${done?" done":""}" data-d="${x.d}" data-f="${x.f}">
+    <div class="dh">
+      <div class="dn"><div><small>DIA</small><b>${String(x.d).padStart(2,"0")}</b></div></div>
+      <div class="dt"><span class="fmt ${x.f}">${x.f}</span><span class="pl">${x.p}</span><h5>${esc(x.t)}<span class="chev">▼</span></h5></div>
+      <label class="ck" onclick="event.stopPropagation()"><span>Feito</span><input type="checkbox" ${done?"checked":""} aria-label="Marcar dia ${x.d} como feito"></label>
+    </div>
+    <div class="db">
+      <div class="f"><div class="lb">Objetivo estratégico</div><div class="tx">${fmt(x.o)}</div></div>
+      <div class="f"><div class="lb">${ganchoLb}</div><div class="hook tx">${fmt(x.g)}</div></div>
+      <div class="f"><div class="lb">Sugestão visual</div><div class="tx">${fmt(x.v)}</div></div>
+      ${slides}
+      <div class="f"><div class="lb">Legenda <button class="copy" data-copy="${x.d}">Copiar</button></div><div class="cap">${fmt(x.l)}</div></div>
+      <div class="f"><div class="lb">CTA</div><div class="cta">${fmt(x.c)}</div></div>
+      <div class="f"><div class="lb">Stories do dia (5)</div><ol class="st">${x.st.map(t=>`<li>${fmt(t)}</li>`).join("")}</ol></div>
+    </div>
+  </article>`;
+}
+
+function render(){
+  let html = "";
+  DIAS.forEach((x,i)=>{
+    if(i%7===0){ const w = Math.floor(i/7)+1; html += `<div class="week">${w<=4?"Semana "+w:"Fechamento"} </div>`; }
+    html += card(x);
+  });
+  document.getElementById("cal").innerHTML = html;
+}
+
+let ultimoNivel = null;
+function atualizar(silencioso){
+  const n = Object.values(estado).filter(Boolean).length;
+  const pct = n/30*100;
+  document.getElementById("cnt").textContent = n;
+  document.getElementById("bigBar").style.width = pct+"%";
+  document.getElementById("miniBar").style.width = pct+"%";
+  document.getElementById("miniTxt").textContent = n+"/30";
+  const seal = document.getElementById("seal"), ico = document.getElementById("sealIco"), txt = document.getElementById("sealTxt"), nx = document.getElementById("nextTxt"), mini = document.getElementById("miniSeal");
+  let nivel = "nenhum";
+  if(n>=30) nivel="ouro"; else if(n>=20) nivel="prata"; else if(n>=10) nivel="bronze";
+  seal.className = "seal" + (nivel!=="nenhum" ? " "+nivel : "");
+  const cores = {nenhum:"var(--line)",bronze:"var(--bronze)",prata:"var(--prata)",ouro:"var(--gold)"};
+  mini.style.background = cores[nivel];
+  if(nivel==="ouro"){ ico.textContent="★"; txt.textContent="Ouro"; nx.textContent="Calendário completo. 30 de 30 dias publicados."; }
+  else if(nivel==="prata"){ ico.textContent="✦"; txt.textContent="Prata"; nx.textContent=`Faltam ${30-n} dias para o selo ouro.`; }
+  else if(nivel==="bronze"){ ico.textContent="◆"; txt.textContent="Bronze"; nx.textContent=`Faltam ${20-n} dias para o selo prata.`; }
+  else { ico.textContent="◎"; txt.textContent="Sem selo"; nx.textContent=`Faltam ${10-n} dias para o selo bronze.`; }
+  if(!silencioso && ultimoNivel!==null && nivel!==ultimoNivel && nivel!=="nenhum" && ["nenhum","bronze","prata","ouro"].indexOf(nivel) > ["nenhum","bronze","prata","ouro"].indexOf(ultimoNivel)){
+    toast(nivel==="ouro" ? "Selo OURO desbloqueado. Mês completo." : `Selo ${nivel.toUpperCase()} desbloqueado.`);
+  }
+  ultimoNivel = nivel;
+}
+
+function toast(m){ const t=document.getElementById("toast"); t.textContent=m; t.classList.add("show"); clearTimeout(t._h); t._h=setTimeout(()=>t.classList.remove("show"),2800); }
+
+let filtro = "all";
+function aplicarFiltro(){
+  document.querySelectorAll(".day").forEach(el=>{
+    const d = el.dataset.d, f = el.dataset.f;
+    let ok = filtro==="all" || f===filtro || (filtro==="pend" && !estado[d]);
+    el.style.display = ok ? "" : "none";
+  });
+  document.querySelectorAll(".week").forEach(w=>{
+    let el = w.nextElementSibling, vis=false;
+    while(el && !el.classList.contains("week")){ if(el.style.display!=="none") vis=true; el=el.nextElementSibling; }
+    w.style.display = vis ? "" : "none";
+  });
+}
+
+document.addEventListener("click", e=>{
+  const cp = e.target.closest(".copy");
+  if(cp){ e.stopPropagation(); const x = DIAS.find(d=>d.d==cp.dataset.copy); const txt = x.l;
+    (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(()=>toast("Legenda copiada")).catch(()=>{
+      const ta=document.createElement("textarea"); ta.value=txt; document.body.appendChild(ta); ta.select(); try{document.execCommand("copy"); toast("Legenda copiada");}catch(_){} ta.remove(); });
+    return; }
+  const h = e.target.closest(".dh");
+  if(h){ h.parentElement.classList.toggle("open"); return; }
+  const ch = e.target.closest("#filters .chip");
+  if(ch){ document.querySelectorAll("#filters .chip").forEach(c=>c.classList.remove("on")); ch.classList.add("on"); filtro = ch.dataset.f; aplicarFiltro(); }
+});
+document.addEventListener("change", e=>{
+  if(e.target.matches(".ck input")){
+    const art = e.target.closest(".day"); const d = art.dataset.d;
+    estado[d] = e.target.checked; if(!e.target.checked) delete estado[d];
+    art.classList.toggle("done", e.target.checked);
+    salvar(); atualizar(false); if(filtro==="pend") aplicarFiltro();
+  }
+});
+document.getElementById("resetBtn").addEventListener("click", ()=>{
+  if(confirm("Zerar todo o progresso marcado no calendário?")){ estado={}; salvar(); render(); atualizar(true); aplicarFiltro(); toast("Progresso zerado"); }
+});
+
+if(LOGO_URL){ document.querySelectorAll(".cf-logo").forEach(el=>{ el.innerHTML = `<img src="${LOGO_URL}" alt="CF Performance Digital" style="height:${el.closest('footer')?120:46}px;width:auto;display:block;margin:0 auto">`; }); }
+
+render(); atualizar(true);
+</script>
+</body>
+</html>
