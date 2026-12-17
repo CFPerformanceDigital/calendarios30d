@@ -1,0 +1,1064 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Andreza Montenaro · Diagnóstico e Calendário de 30 dias · CF Performance Digital</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#09060F; --bg2:#100B19; --card:#160F22; --card2:#1D1430; --line:#2C2140;
+  --roxo:#8B3DFF; --roxo2:#B57BFF; --roxo3:#5B1FBF;
+  --ouro:#C9A23A; --txt:#F4EFFB; --muted:#A99CBD; --turq:#1FBFC0;
+  --ok:#3DDC97; --bronze:#C07A3E; --prata:#C9CFD8; --gold:#E7C25A;
+  --r:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--txt);font-family:Montserrat,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:15.5px;line-height:1.65;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(900px 500px at 85% -10%,rgba(139,61,255,.22),transparent 60%),radial-gradient(700px 400px at -10% 30%,rgba(91,31,191,.18),transparent 60%);z-index:0}
+a{color:var(--roxo2)}
+mark{background:rgba(231,194,90,.16);color:var(--gold);padding:0 4px;border-radius:4px}
+.topbar{position:fixed;top:0;left:0;right:0;height:64px;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:0 16px;background:rgba(9,6,15,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--txt)}
+.brand svg{width:54px;height:54px}
+.brand span{font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;line-height:1.2}
+.brand small{display:block;font-weight:500;color:var(--muted);letter-spacing:.06em;text-transform:none;font-size:11px}
+.mini{display:flex;align-items:center;gap:10px;font-weight:800;font-size:13px}
+.mini .bar{width:90px;height:8px;border-radius:9px;background:var(--line);overflow:hidden}
+.mini .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--roxo3),var(--roxo2));transition:width .4s}
+.mini .dot{width:22px;height:22px;border-radius:50%;background:var(--line);border:2px solid #3a2c52}
+main{position:relative;z-index:1;max-width:1040px;margin:0 auto;padding:88px 18px 40px}
+.hero{padding:28px 0 18px}
+.eyebrow{font-size:11.5px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--roxo2)}
+h1{font-size:clamp(30px,7vw,54px);line-height:1.04;font-weight:900;letter-spacing:-.02em;margin:10px 0 14px}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--roxo2),#E3D2FF);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);max-width:720px;font-size:16px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 6px}
+.chips a,.chip{font-size:12.5px;font-weight:700;padding:8px 13px;border-radius:99px;border:1px solid var(--line);background:var(--bg2);color:var(--txt);text-decoration:none;cursor:pointer;font-family:inherit}
+.chips a:hover,.chip:hover{border-color:var(--roxo)}
+.chip.on{background:var(--roxo);border-color:var(--roxo)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:22px 0 6px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.stat b{display:block;font-size:24px;font-weight:900}
+.stat span{font-size:12px;color:var(--muted)}
+section.part{margin-top:56px}
+.part-head{display:flex;align-items:baseline;gap:14px;margin-bottom:18px;border-bottom:1px solid var(--line);padding-bottom:14px}
+.part-head .n{white-space:nowrap;font-size:13px;font-weight:900;color:var(--roxo2);letter-spacing:.12em}
+h2{font-size:clamp(24px,5vw,34px);font-weight:900;letter-spacing:-.01em;line-height:1.15}
+h3{font-size:18px;font-weight:800;margin:28px 0 10px;display:flex;gap:10px;align-items:center}
+h3 .k{display:inline-grid;place-items:center;min-width:28px;height:28px;border-radius:8px;background:rgba(139,61,255,.18);color:var(--roxo2);font-size:13px;font-weight:900}
+h4{font-size:15px;font-weight:800;margin:0 0 6px}
+p+p{margin-top:10px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px}
+.box+.box{margin-top:12px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.grid2 .box+.box{margin-top:0}
+ul.clean{list-style:none}
+ul.clean li{position:relative;padding-left:20px;margin:8px 0}
+ul.clean li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:2px;background:var(--roxo)}
+.flag{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;border-radius:6px;margin-bottom:8px}
+.flag.r{background:rgba(255,92,122,.15);color:#FF8AA1}
+.flag.g{background:rgba(61,220,151,.13);color:var(--ok)}
+.flag.y{background:rgba(231,194,90,.14);color:var(--gold)}
+.crit{display:grid;gap:10px}
+.crit .box{border-left:3px solid #FF5C7A;margin-top:0}
+.crit .box.ok{border-left-color:var(--ok)}
+.quote{font-size:clamp(20px,4.4vw,28px);font-weight:800;line-height:1.3;padding:22px;border-radius:var(--r);background:linear-gradient(135deg,rgba(139,61,255,.25),rgba(91,31,191,.08));border:1px solid rgba(181,123,255,.35)}
+.bio{font-size:15px;background:#000;border:1px solid var(--line);border-radius:14px;padding:16px;white-space:pre-line;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.bio b{font-size:16px}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}
+.tbl th,.tbl td{text-align:left;padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl th{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+.obj{counter-reset:o}
+.obj .box{position:relative;padding-left:56px}
+.obj .box::before{counter-increment:o;content:counter(o);position:absolute;left:16px;top:16px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--roxo);font-weight:900;font-size:13px}
+.funil{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.funil .box{margin-top:0}
+.funil .box h4{color:var(--roxo2)}
+.prog{background:linear-gradient(135deg,#1A1029,#120B1D);border:1px solid var(--line);border-radius:20px;padding:20px;display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center}
+.seal{width:104px;height:104px;border-radius:50%;display:grid;place-items:center;text-align:center;font-weight:900;font-size:11px;letter-spacing:.1em;text-transform:uppercase;background:conic-gradient(#2c2140,#3a2c52,#2c2140);border:3px solid #3a2c52;color:var(--muted);transition:all .5s}
+.seal .ico{font-size:30px;display:block;line-height:1;margin-bottom:4px}
+.seal.bronze{background:radial-gradient(circle at 35% 30%,#F0B27A,#C07A3E 55%,#7A4516);border-color:#E3A066;color:#2A1404;box-shadow:0 0 30px rgba(192,122,62,.45)}
+.seal.prata{background:radial-gradient(circle at 35% 30%,#FFFFFF,#C9CFD8 55%,#7F8896);border-color:#E6EAF0;color:#1E222A;box-shadow:0 0 30px rgba(201,207,216,.45)}
+.seal.ouro{background:radial-gradient(circle at 35% 30%,#FFF1B8,#E7C25A 55%,#9B7412);border-color:#FFE28A;color:#2A1F00;box-shadow:0 0 40px rgba(231,194,90,.6)}
+.prog h4{font-size:13px;color:var(--muted);font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.prog .count{font-size:40px;font-weight:900;line-height:1.1}
+.prog .count small{font-size:18px;color:var(--muted)}
+.bigbar{height:14px;border-radius:99px;background:var(--line);overflow:hidden;margin:10px 0 8px}
+.bigbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--roxo3),var(--roxo),var(--roxo2));transition:width .5s}
+.marks{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);font-weight:700}
+.next{font-size:13.5px;margin-top:6px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 14px;align-items:center}
+.filters .sp{flex:1}
+.week{margin:26px 0 10px;font-size:12px;font-weight:900;letter-spacing:.18em;text-transform:uppercase;color:var(--roxo2)}
+.day{background:var(--card);border:1px solid var(--line);border-radius:var(--r);margin-bottom:10px;overflow:hidden;transition:border-color .2s,background .2s}
+.day.done{border-color:rgba(61,220,151,.45);background:linear-gradient(135deg,rgba(61,220,151,.07),var(--card) 40%)}
+.dh{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:14px;cursor:pointer;user-select:none}
+.dn{width:50px;height:50px;border-radius:12px;background:var(--card2);display:grid;place-items:center;text-align:center;line-height:1}
+.dn small{display:block;font-size:9px;font-weight:800;letter-spacing:.12em;color:var(--muted)}
+.dn b{font-size:20px;font-weight:900}
+.day.done .dn{background:rgba(61,220,151,.18)}
+.dt .fmt{display:inline-block;font-size:10.5px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;padding:2px 8px;border-radius:6px;margin-right:6px}
+.fmt.Reel{background:rgba(139,61,255,.22);color:var(--roxo2)}
+.fmt.Carrossel{background:rgba(231,194,90,.15);color:var(--gold)}
+.fmt.Estático{background:rgba(255,138,161,.14);color:#FF9DB0}
+.dt .pl{font-size:11.5px;color:var(--muted);font-weight:600}
+.dt h5{font-size:14.5px;font-weight:800;line-height:1.35;margin-top:4px}
+.ck{display:flex;align-items:center;gap:6px;font-size:11px;font-weight:800;color:var(--muted);cursor:pointer;padding:6px}
+.ck input{appearance:none;-webkit-appearance:none;width:28px;height:28px;border-radius:9px;border:2px solid #4a3a66;background:var(--bg2);display:grid;place-items:center;cursor:pointer;transition:all .2s}
+.ck input:checked{background:var(--ok);border-color:var(--ok)}
+.ck input:checked::after{content:"";width:8px;height:14px;border:solid #06240F;border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-2px)}
+.db{display:none;padding:4px 16px 18px;border-top:1px solid var(--line)}
+.day.open .db{display:block}
+.chev{transition:transform .25s;color:var(--muted);font-size:12px;margin-left:6px;display:inline-block}
+.day.open .chev{transform:rotate(180deg)}
+.f{margin-top:14px}
+.f .lb{font-size:10.5px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--roxo2);margin-bottom:4px}
+.f .tx{white-space:pre-line}
+.hook{font-size:17px;font-weight:800;padding:14px;border-radius:12px;background:#000;border:1px dashed #4a3a66}
+.slides{display:grid;gap:8px;counter-reset:s}
+.slide{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.slide::before{counter-increment:s;content:counter(s);font-size:11px;font-weight:900;color:var(--gold);background:rgba(231,194,90,.14);border-radius:6px;padding:2px 7px;margin-top:2px}
+.cap{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:14px;white-space:pre-line}
+.copy{float:right;font-size:11px;font-weight:800;border:1px solid var(--line);background:var(--card2);color:var(--txt);border-radius:8px;padding:5px 10px;cursor:pointer;font-family:inherit}
+.copy:hover{border-color:var(--roxo)}
+ol.st{padding-left:20px}
+ol.st li{margin:5px 0}
+.cta{background:rgba(139,61,255,.14);border:1px solid rgba(139,61,255,.4);border-radius:12px;padding:12px 14px;font-weight:700}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(160%);background:var(--card2);border:1px solid var(--roxo);padding:12px 18px;border-radius:14px;font-weight:800;z-index:80;transition:transform .35s;box-shadow:0 10px 40px rgba(0,0,0,.5);max-width:90vw;text-align:center}
+.toast.show{transform:translateX(-50%) translateY(0)}
+.reset{background:none;border:none;color:var(--muted);font-size:12px;text-decoration:underline;cursor:pointer;font-family:inherit}
+.meta{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.meta .box{margin-top:0}
+.meta .box b{display:block;font-size:26px;font-weight:900;color:var(--roxo2);line-height:1.15}
+.meta .box span{font-size:13px;color:var(--muted)}
+footer{position:relative;z-index:1;border-top:1px solid var(--line);margin-top:70px;padding:40px 18px 50px;text-align:center}
+footer svg{width:120px;height:120px;display:block;margin:0 auto 12px}
+footer p{color:var(--muted);font-size:13.5px}
+footer a{color:var(--ouro);font-weight:800;text-decoration:none}
+@media (max-width:760px){
+  body{font-size:15px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid2,.funil,.meta{grid-template-columns:1fr}
+  .prog{grid-template-columns:1fr;justify-items:center;text-align:center}
+  .prog .wrapbar{width:100%}
+  .brand span{display:none}
+  .mini .bar{width:60px}
+  .dh{gap:10px;padding:12px}
+  .dn{width:44px;height:44px}
+  .ck span{display:none}
+}
+@media print{.topbar,.filters,.copy{display:none}.db{display:block}}
+.logo-badge{background:#F6F0E2;border-radius:12px;padding:5px;display:inline-flex!important;align-items:center;justify-content:center;box-shadow:0 0 0 1px rgba(201,162,58,.4)}
+footer .logo-badge{border-radius:50%;width:160px;height:160px;padding:0;margin:0 auto 14px}
+</style>
+</head>
+<body>
+
+<!-- Logo CF Performance Digital (recriado em SVG a partir do logo oficial). Para usar a imagem original, preencha LOGO_URL no script ao final. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="cf-logo" viewBox="0 0 200 200">
+    <defs><path id="cf-arc" d="M30,92 A72,72 0 0 1 166,132"/></defs>
+    <text font-family="Montserrat,Arial,sans-serif" font-size="11.5" font-weight="500" letter-spacing="5.2" fill="currentColor"><textPath href="#cf-arc">PERFORMANCE DIGITAL</textPath></text>
+    <text x="22" y="152" font-family="'Cormorant Garamond',Didot,Georgia,serif" font-size="124" font-weight="500" fill="currentColor">C</text>
+    <text x="74" y="170" font-family="'Cormorant Garamond',Didot,Georgia,serif" font-size="124" font-weight="500" fill="currentColor">F</text>
+  </symbol>
+</svg>
+
+<header class="topbar">
+  <a class="brand" href="#topo" aria-label="CF Performance Digital">
+    <span class="cf-logo" style="color:var(--ouro);display:inline-flex"><svg><use href="#cf-logo"/></svg></span>
+    <span>CF Performance<small>Plano Andreza Montenaro</small></span>
+  </a>
+  <div class="mini" title="Progresso do calendário">
+    <a href="#calendario" style="color:inherit;text-decoration:none;display:flex;align-items:center;gap:10px">
+      <span class="bar"><i id="miniBar"></i></span><span id="miniTxt">0/30</span><span class="dot" id="miniSeal"></span>
+    </a>
+  </div>
+</header>
+
+<main id="topo">
+
+<div class="hero">
+  <div class="eyebrow">Diagnóstico estratégico + calendário de 30 dias · 2026</div>
+  <h1>Andreza Montenaro:<br><em>a cartomante que mostra o processo antes de cobrar por ele.</em></h1>
+  <p class="lead">Perfil novo, nicho sensível e um histórico de contas derrubadas. Este plano foi escrito com duas metas ao mesmo tempo: construir autoridade do zero e manter a conta viva. Leia o diagnóstico e o protocolo de segurança antes de publicar o primeiro post. Marque cada dia concluído: o progresso fica salvo neste aparelho e o selo evolui de bronze para prata e ouro.</p>
+  <div class="stats">
+    <div class="stat"><b>14</b><span>seguidores</span></div>
+    <div class="stat"><b>21</b><span>seguindo</span></div>
+    <div class="stat"><b>0</b><span>publicações</span></div>
+    <div class="stat"><b>R$ 87</b><span>ticket médio</span></div>
+  </div>
+  <nav class="chips">
+    <a href="#diagnostico">1 · Diagnóstico</a>
+    <a href="#posicionamento">2 · Posicionamento</a>
+    <a href="#editorial">3 · Linha editorial</a>
+    <a href="#seguranca">Segurança da conta</a>
+    <a href="#calendario">4 · Calendário</a>
+    <a href="#meta">Meta do mês</a>
+  </nav>
+</div>
+
+<!-- PARTE 1 -->
+<section class="part" id="diagnostico">
+  <div class="part-head"><span class="n">PARTE 1</span><h2>Diagnóstico brutal do perfil</h2></div>
+
+  <h3><span class="k">1</span>Posicionamento atual</h3>
+  <div class="box">
+    <p>Hoje o @andreza_montenaro3 é um perfil pessoal de alguém espiritualizado. A bio fala da vida da Andreza: mãe de pet, mística, contra energia ruim, casada com o Ricardo, movida pela energia cigana. Nenhuma linha diz o que ela faz, para quem atende, quanto custa ou como agendar.</p>
+    <p><strong>A distância entre briefing e Instagram é total.</strong> O briefing descreve uma profissional que vende leituras de tarô (ticket de R$ 87) e trabalhos espirituais, com tom técnico e forte e transparência como diferencial. O perfil mostra uma pessoa comum com interesse em misticismo, com uma selfie casual na foto e zero publicações. Quem chega não encontra motivo para confiar, nem caminho para comprar.</p>
+    <p>O número "3" no final do @ também comunica. Para quem já era cliente, é sinal de continuidade. Para quem nunca ouviu falar da Andreza, levanta a pergunta: por que essa é a terceira conta? Num nicho em que o público já chega desconfiado, esse detalhe pesa.</p>
+  </div>
+
+  <h3><span class="k">2</span>Pontos críticos de bloqueio</h3>
+  <div class="crit">
+    <div class="box"><span class="flag r">Crítico</span><h4>Histórico de contas derrubadas</h4><p>É o maior risco do negócio, maior que a falta de seguidores. Não sabemos o motivo exato de cada queda. Neste nicho, os gatilhos mais comuns são: denúncias em volume (de pessoas contrárias à prática e, às vezes, do próprio "alvo" de um trabalho), promessa de resultado com prazo, termos associados a golpe nas legendas e hashtags, contato insistente por direct e número de telefone espalhado em comentários. O protocolo de segurança deste documento ataca cada um desses pontos.</p></div>
+    <div class="box"><span class="flag r">Crítico</span><h4>Serviço principal invisível</h4><p>Nada no perfil indica tarô, leitura, consulta ou trabalho espiritual. O algoritmo também não sabe para quem mostrar o conteúdo, porque não existe conteúdo.</p></div>
+    <div class="box"><span class="flag r">Crítico</span><h4>Bio pessoal ocupando o espaço de venda</h4><p>Pet, casamento e energia cigana são boas histórias para os stories. Na bio, ocupam as cinco linhas que deveriam explicar o serviço, o diferencial e o próximo passo.</p></div>
+    <div class="box"><span class="flag r">Crítico</span><h4>Sem link e sem categoria visível</h4><p>Sem link, o interessado precisa pedir o contato, e cada etapa extra perde gente. Sem categoria aparente, o perfil parece pessoal, sem botão de contato e sem acesso às estatísticas. A conta precisa ser profissional (criador de conteúdo) para medir o que funciona.</p></div>
+    <div class="box"><span class="flag r">Crítico</span><h4>Nomes de serviço que atraem denúncia</h4><p>"Amarração amorosa" e "afastamento de rival" são os serviços que mais geram denúncia e associação com golpe nas plataformas da Meta. Expostos no feed, nos destaques ou em hashtags, colocam a conta em risco toda semana. A estratégia é vender esses serviços somente no atendimento privado, depois da leitura.</p></div>
+    <div class="box"><span class="flag y">Atenção</span><h4>Foto de perfil casual</h4><p>A foto atual é uma selfie em ambiente doméstico. Para quem vai confiar a vida amorosa a alguém, a primeira imagem precisa transmitir seriedade: rosto bem iluminado, fundo neutro ou a mesa de leitura ao fundo, olhar direto.</p></div>
+    <div class="box"><span class="flag y">Atenção</span><h4>Público desconfiado por padrão</h4><p>O nicho é cheio de promessas do tipo "trago seu amor em 3 dias" e cobranças que crescem a cada conversa. O cliente chega com o pé atrás, e o conteúdo precisa responder a essa desconfiança antes de vender.</p></div>
+    <div class="box ok"><span class="flag g">Ponto forte</span><h4>Começar do zero, sem vícios</h4><p>Conta limpa, seguindo só 21 perfis, sem histórico de seguir e deixar de seguir em massa. Dá para construir certo desde o primeiro post, sem nada para desfazer.</p></div>
+    <div class="box ok"><span class="flag g">Ponto forte</span><h4>Transparência como diferencial</h4><p>No nicho espiritual, transparência é rara. Valor fechado antes, leitura antes de qualquer trabalho e a coragem de dizer quando não há indicação de trabalho: isso, publicado com consistência, vira o posicionamento inteiro da marca.</p></div>
+    <div class="box ok"><span class="flag g">Ponto forte</span><h4>Base de clientes das contas anteriores</h4><p>Se existem conversas antigas no WhatsApp, existe um público que já confia na Andreza. Avisar essa base sobre a conta nova é o atalho mais rápido para os primeiros seguidores e as primeiras leituras do mês.</p></div>
+  </div>
+
+  <h3><span class="k">3</span>Dores visíveis do público</h3>
+  <div class="box"><ul class="clean">
+    <li>"Ele sumiu, visualiza e não responde. Será que volta?"</li>
+    <li>"Sinto que tem outra pessoa no meio."</li>
+    <li>"A relação esfriou e eu não sei o que fazer."</li>
+    <li>"Nada dá certo na minha vida: trabalho, dinheiro, amor, tudo travado."</li>
+    <li>"Sinto um peso, uma energia ruim, e não sei de onde vem."</li>
+    <li>"Já paguei outra cartomante e não aconteceu nada."</li>
+  </ul></div>
+
+  <h3><span class="k">4</span>Dores ocultas do público</h3>
+  <div class="box"><ul class="clean">
+    <li><strong>Vergonha de procurar uma cartomante:</strong> medo do julgamento da família, da igreja, dos amigos. Por isso o sigilo vale tanto quanto a leitura.</li>
+    <li><strong>Medo de ser enganado de novo:</strong> muita gente já perdeu dinheiro no nicho e carrega essa ferida.</li>
+    <li><strong>Medo da resposta:</strong> ouvir que acabou, que a outra pessoa seguiu em frente.</li>
+    <li><strong>Sensação de perder o controle:</strong> a vida anda e a pessoa sente que só assiste.</li>
+    <li><strong>Culpa:</strong> pelo fim do relacionamento, pelas escolhas, pelo tempo perdido.</li>
+    <li><strong>Medo de mexer com o que não conhece:</strong> receio de consequências espirituais de um trabalho.</li>
+  </ul></div>
+
+  <div class="grid2" style="margin-top:12px">
+    <div>
+      <h3><span class="k">5</span>Desejos emocionais</h3>
+      <div class="box"><ul class="clean">
+        <li>Ter paz no lugar da ansiedade da espera.</li>
+        <li>Ser ouvido sem julgamento.</li>
+        <li>Sentir que voltou a ter alguma direção.</li>
+        <li>Ter esperança com base, longe da ilusão.</li>
+        <li>Sentir-se protegido.</li>
+      </ul></div>
+    </div>
+    <div>
+      <h3><span class="k">6</span>Desejos práticos</h3>
+      <div class="box"><ul class="clean">
+        <li>Uma resposta objetiva sobre a situação atual.</li>
+        <li>Saber o que fazer agora: procurar, esperar ou seguir em frente.</li>
+        <li>Entender o momento do relacionamento e da vida financeira.</li>
+        <li>Preço claro antes de começar.</li>
+        <li>Atendimento rápido, discreto e pelo WhatsApp.</li>
+      </ul></div>
+    </div>
+  </div>
+
+  <h3><span class="k">7</span>As 5 objeções que seguram a decisão</h3>
+  <div class="obj">
+    <div class="box"><h4>"Isso é golpe?"</h4><p>Lógica: o nicho tem muitos golpes conhecidos e a pessoa não tem como avaliar a profissional antes de pagar. Resposta de conteúdo: mostrar o processo, o preço e as regras do atendimento em público, e ensinar a reconhecer sinais de alerta.</p></div>
+    <div class="box"><h4>"Depois vai aparecer outra cobrança."</h4><p>Lógica: a experiência mais comum no nicho é a cobrança que cresce ("o trabalho precisa de mais material", "o caso é mais grave"). Resposta: valor fechado por escrito antes de começar, e isso dito em todos os formatos.</p></div>
+    <div class="box"><h4>"Já paguei e não funcionou."</h4><p>Lógica: a pessoa comprou uma promessa de resultado e se frustrou. Resposta: explicar o que um trabalho espiritual pode e não pode fazer, sem prometer prazo nem resultado.</p></div>
+    <div class="box"><h4>"Funciona online?"</h4><p>Lógica: a pessoa imagina que precisa estar presente. Resposta: mostrar como a leitura acontece à distância, com a tiragem real enviada em foto ou vídeo.</p></div>
+    <div class="box"><h4>"Tenho medo de mexer com isso."</h4><p>Lógica: receio de consequências espirituais. Resposta: explicar com calma e técnica como a Andreza conduz cada caso e deixar claro que ela não indica trabalho em toda situação.</p></div>
+  </div>
+
+  <h3><span class="k">8</span>Oportunidade de mercado</h3>
+  <div class="box">
+    <p>A regra no nicho é a promessa: prazo em dias, resultado garantido, preço revelado só no privado. A Andreza pode ocupar o lugar oposto: a profissional que publica como trabalha, quanto custa a leitura e quando um trabalho não é indicado.</p>
+    <p>Essa escolha resolve dois problemas de uma vez. Atrai o cliente cansado de ser enganado, que é o cliente mais fiel do nicho. E reduz o risco da conta, porque conteúdo sem promessa e sem termos sensíveis gera menos denúncia. Com tom técnico e forte, a transparência ganha autoridade em vez de soar frágil.</p>
+  </div>
+</section>
+
+<!-- PARTE 2 -->
+<section class="part" id="posicionamento">
+  <div class="part-head"><span class="n">PARTE 2</span><h2>Posicionamento de marca</h2></div>
+
+  <h3><span class="k">1</span>Território de marca</h3>
+  <div class="box">
+    <p><strong>Nome comercial único: Andreza Montenaro.</strong> A marca é a própria pessoa. Mesmo nome no perfil, no WhatsApp Business, no Canal do WhatsApp e na marca d'água dos vídeos.</p>
+    <p><strong>@ sem número:</strong> trocar @andreza_montenaro3 por uma versão limpa, como @andrezamontenaro.oraculo ou @andreza.montenaro.taro (conferir disponibilidade). Faça a troca uma única vez, ainda nesta semana, antes de divulgar o perfil.</p>
+    <p><strong>Território: o oráculo técnico e transparente.</strong> Leitura direta, preço fechado, processo explicado e honestidade sobre o que as cartas mostram. A Andreza ocupa o lugar de quem fala a verdade, inclusive quando a verdade frustra.</p>
+    <p>Identidade visual sugerida para as artes da cliente: preto, vinho profundo e dourado envelhecido, com fotos reais da mesa de leitura. Fica longe do roxo neon e das imagens prontas de banco de imagem que dominam o nicho.</p>
+  </div>
+
+  <h3><span class="k">2</span>Nova bio estratégica</h3>
+  <div class="grid2">
+    <div class="bio"><b>Andreza Montenaro | Tarô e Magia</b>
+<span style="color:#A8A8A8">Criador(a) de conteúdo digital</span>
+Taróloga e magista · leitura técnica e direta
+Valor fechado antes, sem cobrança surpresa
+Online para todo o Brasil · Campos/RJ
+👇 Agende sua leitura de tarô
+<span style="color:#9fc3ff">wa.me/…</span></div>
+    <div class="box">
+      <h4>Por que funciona</h4>
+      <ul class="clean">
+        <li>"Tarô e Magia" no nome do perfil entra na busca do Instagram.</li>
+        <li>"Técnica e direta" traduz o tom de voz definido no briefing.</li>
+        <li>A segunda linha responde à maior objeção do nicho antes da primeira conversa.</li>
+        <li>O CTA vende a leitura, a porta de entrada. Os trabalhos são oferecidos depois, no privado.</li>
+        <li>Sem palavras sensíveis: nada de amarração, garantia ou prazo.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3><span class="k">3</span>Esteira de oferta (viável hoje, escalável depois)</h3>
+  <div class="tblwrap"><table class="tbl">
+    <tr><th>Degrau</th><th>Oferta</th><th>Papel</th></tr>
+    <tr><td><b>Gratuito</b></td><td>Canal no WhatsApp com a energia da semana e uma carta do dia</td><td>Guardar o público fora do Instagram. Se a conta tiver problema, a audiência continua com a Andreza.</td></tr>
+    <tr><td><b>Entrada</b></td><td>Leitura de tarô (ticket atual R$ 87)</td><td>Produto principal. Dá clareza ao cliente e mostra se existe indicação de trabalho.</td></tr>
+    <tr><td><b>Aprofundamento</b></td><td>Leitura completa ou leitura com retorno em 30 dias</td><td>Aumentar o ticket com mais tempo e acompanhamento.</td></tr>
+    <tr><td><b>Trabalhos</b></td><td>Abertura de caminhos, adoçamento e trabalhos para o amor</td><td>Oferecidos somente após a leitura, com valor fechado por escrito e prazo de execução do ritual (nunca prazo de resultado).</td></tr>
+    <tr><td><b>Recorrência</b></td><td>Acompanhamento mensal: uma leitura por mês com orientação</td><td>Previsibilidade de caixa e relação longa com o cliente.</td></tr>
+  </table></div>
+  <div class="box" style="margin-top:12px"><span class="flag y">Regra da esteira</span><p>Amarração amorosa e afastamento de rival seguem no catálogo, apresentados só na conversa privada, depois da leitura e quando houver indicação. Eles nunca aparecem no feed, nos destaques, nas hashtags ou nos stories. Nenhum trabalho é vendido sem leitura antes.</p></div>
+
+  <h3><span class="k">4</span>Arquétipos</h3>
+  <div class="grid2">
+    <div class="box"><span class="flag g">Principal</span><h4>Sábio</h4><p>Busca a verdade e explica o método. Na prática: conteúdo que mostra o que o tarô responde e o que não responde, frases afirmativas, vocabulário do oráculo traduzido para quem nunca consultou, honestidade sobre limites.</p></div>
+    <div class="box"><span class="flag y">Secundário</span><h4>Mago</h4><p>Conduz o ritual e a transformação. Na prática: a estética dos bastidores (vela, ervas, baralho, toalha de leitura), o cuidado com cada etapa e a sensação de que existe método por trás de cada gesto.</p></div>
+  </div>
+
+  <h3><span class="k">5</span>Frase de posicionamento</h3>
+  <div class="quote">Andreza Montenaro: a verdade das cartas antes de qualquer trabalho.</div>
+</section>
+
+<!-- PARTE 3 -->
+<section class="part" id="editorial">
+  <div class="part-head"><span class="n">PARTE 3</span><h2>Linha editorial e comunicação</h2></div>
+
+  <h3><span class="k">1</span>Pilares de conteúdo</h3>
+  <div class="tblwrap"><table class="tbl">
+    <tr><th>Pilar</th><th>Funil</th><th>O que entra</th></tr>
+    <tr><td><b>Sinais e ciclos</b></td><td>Topo</td><td>Padrões que se repetem, sensação de caminhos travados, energia da semana, interação com cartas.</td></tr>
+    <tr><td><b>Amor com os pés no chão</b></td><td>Topo e meio</td><td>Ansiedade da espera, como perguntar ao tarô sobre relacionamento, decisões no amor.</td></tr>
+    <tr><td><b>Verdade sobre o oráculo</b></td><td>Meio</td><td>O que o tarô responde e o que não responde, livre-arbítrio, tendência, método de leitura.</td></tr>
+    <tr><td><b>Bastidores e ritual</b></td><td>Meio</td><td>Preparo da mesa, limpeza do baralho, ervas, velas, sigilo, a rotina da Andreza (e do pet).</td></tr>
+    <tr><td><b>Transparência</b></td><td>Meio e fundo</td><td>Preço fechado, como funciona o atendimento, quando não indicar trabalho, sinais de alerta no nicho.</td></tr>
+    <tr><td><b>Consultas reais e decisão</b></td><td>Fundo</td><td>Depoimentos autorizados sobre clareza e atendimento, perguntas frequentes, como agendar.</td></tr>
+  </table></div>
+
+  <h3><span class="k">2</span>Tom por formato</h3>
+  <div class="grid2">
+    <div class="box"><h4>Reels</h4><p>Cena real de 7 segundos, um take, sem fala, música instrumental. O texto na tela é uma frase firme e curta. A legenda explica com profundidade e conduz ao direct.</p></div>
+    <div class="box"><h4>Carrossel</h4><p>Aula curta de quem domina o assunto. Frase objetiva por slide, sem rodeio, primeiro slide que gera reconhecimento, último com uma ação clara.</p></div>
+    <div class="box"><h4>Estático</h4><p>Uma afirmação forte, quase uma regra da casa. Tipografia grande, dourado sobre preto ou vinho, foto real da mesa quando houver.</p></div>
+    <div class="box"><h4>Stories</h4><p>Bastidor e proximidade. É aqui que cabem o pet, o café, a rotina e as caixinhas de pergunta. Link do WhatsApp em pelo menos um story por dia.</p></div>
+  </div>
+
+  <h3><span class="k">3</span>Regras de comunicação</h3>
+  <div class="grid2">
+    <div class="box"><span class="flag g">Sempre</span><ul class="clean">
+      <li>Tom técnico e forte: frases afirmativas, curtas, sem exclamação.</li>
+      <li>Falar em tendência, energia e caminho, sempre lembrando que a decisão é do consulente.</li>
+      <li>Repetir as regras da casa: leitura antes de trabalho, valor fechado antes, sigilo.</li>
+      <li>Atender somente maiores de 18 anos e dizer isso nos destaques.</li>
+      <li>Usar depoimento apenas com autorização por escrito, sem nome nem foto de terceiros.</li>
+      <li>Incluir, de tempos em tempos: "Atendimento espiritual baseado em fé e tradição oracular. Não substitui acompanhamento médico, psicológico ou jurídico."</li>
+    </ul></div>
+    <div class="box"><span class="flag r">Nunca</span><ul class="clean">
+      <li>Prometer resultado, prazo ou retorno de pessoa amada.</li>
+      <li>Usar no feed, nos stories ou nas hashtags: amarração, trago a pessoa amada, afastar rival, garantido, 100%, em 24h, em 3 dias, desfazer macumba, vingança.</li>
+      <li>Gerar medo para vender ("tem um trabalho feito contra você").</li>
+      <li>Mostrar sangue, animais em ritual, bonecos com alfinetes ou fotos e nomes de terceiros.</li>
+      <li>Publicar número de telefone em comentários ou responder comentários com o contato.</li>
+      <li>Atacar outras cartomantes pelo nome.</li>
+      <li>Prometer cura de doença (configura charlatanismo, art. 283 do Código Penal).</li>
+    </ul></div>
+  </div>
+
+  <h3><span class="k">4</span>Paleta de sentimentos</h3>
+  <div class="funil">
+    <div class="box"><h4>Topo</h4><p>Reconhecimento ("ela descreveu o que eu sinto"), curiosidade pelo oráculo, alívio de não ser julgado.</p></div>
+    <div class="box"><h4>Meio</h4><p>Respeito pela técnica, confiança no processo, segurança de que ninguém vai enganar.</p></div>
+    <div class="box"><h4>Fundo</h4><p>Clareza para decidir, coragem para mandar a primeira mensagem, tranquilidade com o valor combinado.</p></div>
+  </div>
+</section>
+
+<!-- SEGURANÇA -->
+<section class="part" id="seguranca">
+  <div class="part-head"><span class="n">PROTOCOLO</span><h2>Segurança da conta</h2></div>
+  <div class="box" style="margin-bottom:12px"><p>Nenhum protocolo garante que uma conta nunca seja derrubada. O que dá para fazer é retirar os gatilhos mais comuns e proteger o público fora do Instagram. Este checklist vale antes, durante e depois dos 30 dias.</p></div>
+  <div class="grid2">
+    <div class="box"><h4>Antes do primeiro post</h4><ul class="clean">
+      <li>Ativar a autenticação de dois fatores por aplicativo autenticador.</li>
+      <li>Conferir que o e-mail e o telefone da conta são da Andreza e estão ativos.</li>
+      <li>Converter para conta profissional, categoria "Criador(a) de conteúdo digital".</li>
+      <li>Trocar o @ para a versão sem número, uma única vez.</li>
+      <li>Trocar a foto de perfil, a bio e o nome do perfil.</li>
+      <li>Criar os destaques: Comece aqui, Como funciona, Regras da casa, Leituras, Dúvidas.</li>
+    </ul></div>
+    <div class="box"><h4>Durante o mês</h4><ul class="clean">
+      <li>Adicionar o link do WhatsApp na bio só depois dos três primeiros posts.</li>
+      <li>Seguir no máximo 20 perfis por dia, todos com relação ao nicho ou à cidade.</li>
+      <li>Zero aplicativos de seguidores, curtidas ou automação fora dos oficiais.</li>
+      <li>Mensagens de direct sempre em resposta a quem chamou primeiro, sem disparos em massa.</li>
+      <li>Usar de 3 a 5 hashtags por post, todas neutras (#tarot, #taro, #cartomancia, #espiritualidade, #camposdosgoytacazes).</li>
+      <li>Gravar conteúdo novo, sem repostar arquivos idênticos das contas antigas.</li>
+      <li>Abrir "Configurações › Status da conta" toda segunda-feira e corrigir qualquer aviso no mesmo dia.</li>
+    </ul></div>
+    <div class="box"><h4>Proteção do público</h4><ul class="clean">
+      <li>Criar o Canal do WhatsApp na primeira semana e divulgar nos stories.</li>
+      <li>Salvar o contato de cada cliente com etiqueta no WhatsApp Business.</li>
+      <li>Baixar uma cópia dos dados do Instagram uma vez por mês (Central de Contas › Suas informações › Baixar informações).</li>
+    </ul></div>
+    <div class="box"><h4>Base antiga de clientes</h4><ul class="clean">
+      <li>Enviar uma mensagem individual (lista de transmissão) para quem já foi cliente, avisando o novo perfil.</li>
+      <li>Pedir que sigam e salvem um post. Nada de pedir para denunciarem ou "ajudarem" de forma combinada.</li>
+      <li>Espalhar o aviso ao longo da primeira semana, evitando um pico artificial de seguidores em um único dia.</li>
+    </ul></div>
+  </div>
+
+  <h3><span class="k">✓</span>Rotina de produção enxuta</h3>
+  <div class="box"><ul class="clean">
+    <li><strong>Um bloco de 40 minutos por semana:</strong> gravar os 3 reels (takes de 7 segundos) e fotografar a mesa para os estáticos. Luz de janela, celular apoiado.</li>
+    <li><strong>Uma hora por semana:</strong> montar carrosséis e estáticos no Canva copiando os textos deste documento e agendar pelo Meta Business Suite.</li>
+    <li><strong>Stories em três momentos:</strong> preparo da mesa pela manhã, um bastidor à tarde e o fechamento à noite.</li>
+    <li>Trechos <mark>[entre colchetes]</mark> no calendário precisam da informação real da Andreza.</li>
+  </ul></div>
+</section>
+
+<!-- PARTE 4 -->
+<section class="part" id="calendario">
+  <div class="part-head"><span class="n">PARTE 4</span><h2>Calendário de 30 dias</h2></div>
+  <p class="lead" style="margin-bottom:16px">Por semana: 3 reels, 2 carrosséis, 2 estáticos e 5 stories por dia. Comece numa segunda-feira, depois de cumprir o checklist "Antes do primeiro post". Toque em cada dia para abrir o roteiro e marque quando publicar.</p>
+
+  <div class="prog">
+    <div class="seal" id="seal"><div><span class="ico" id="sealIco">◎</span><span id="sealTxt">Sem selo</span></div></div>
+    <div class="wrapbar">
+      <h4>Seu progresso</h4>
+      <div class="count"><span id="cnt">0</span><small>/30 dias</small></div>
+      <div class="bigbar"><i id="bigBar"></i></div>
+      <div class="marks"><span>0</span><span>Bronze 10</span><span>Prata 20</span><span>Ouro 30</span></div>
+      <div class="next" id="nextTxt">Faltam 10 dias para o selo bronze.</div>
+    </div>
+  </div>
+
+  <div class="filters" id="filters">
+    <button class="chip on" data-f="all">Todos</button>
+    <button class="chip" data-f="Reel">Reels</button>
+    <button class="chip" data-f="Carrossel">Carrosséis</button>
+    <button class="chip" data-f="Estático">Estáticos</button>
+    <button class="chip" data-f="pend">Pendentes</button>
+    <span class="sp"></span>
+    <button class="reset" id="resetBtn">Zerar progresso</button>
+  </div>
+
+  <div id="cal"></div>
+</section>
+
+<!-- META -->
+<section class="part" id="meta">
+  <div class="part-head"><span class="n">META</span><h2>Meta para os próximos 30 dias</h2></div>
+  <div class="box" style="margin-bottom:12px">
+    <p>Ponto de partida: 14 seguidores, nenhuma publicação e nenhum dado de alcance, porque a conta é nova. Por isso, a meta número um deste mês é a conta continuar ativa e sem avisos. Crescimento vem em segundo lugar.</p>
+    <p>Em contas novas, o reel é o formato que mais leva o perfil a quem ainda não segue. O carrossel gera salvamento e confiança, essencial num nicho desconfiado. O estático firma as regras da casa. O maior acelerador do mês é a base antiga de clientes: se ela for avisada na primeira semana, a meta de seguidores fica no topo da faixa.</p>
+  </div>
+  <div class="meta">
+    <div class="box"><b>0 avisos</b><span>em Status da conta durante os 30 dias</span></div>
+    <div class="box"><b>30 de 30</b><span>publicações no feed, mais stories em pelo menos 25 dias</span></div>
+    <div class="box"><b>150 a 300</b><span>seguidores (a faixa alta depende do aviso à base antiga)</span></div>
+    <div class="box"><b>50+</b><span>pessoas no Canal do WhatsApp</span></div>
+    <div class="box"><b>25 a 40</b><span>conversas iniciadas pelo cliente no direct ou no WhatsApp</span></div>
+    <div class="box"><b>10 a 15</b><span>leituras de tarô vendidas</span></div>
+    <div class="box"><b>R$ 870 a 1.305</b><span>em leituras, com base no ticket de R$ 87</span></div>
+    <div class="box"><b>2 a 4</b><span>trabalhos fechados depois da leitura, com valor fechado por escrito</span></div>
+    <div class="box"><b>10+</b><span>salvamentos médios por carrossel</span></div>
+  </div>
+  <div class="box" style="margin-top:12px">
+    <h4>Como medir</h4>
+    <p>Anote numa planilha cada conversa: data, origem (post, story, indicação, cliente antigo), se comprou leitura e se fechou trabalho. A partir do dia 7, registre o alcance semanal no painel profissional. No dia 30, compare tudo com esta meta.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <span class="cf-logo" style="color:var(--ouro);display:block"><svg><use href="#cf-logo"/></svg></span>
+  <p>Produzido por CF Performance Digital · <a href="https://www.instagram.com/carolfilippeof" target="_blank" rel="noopener">@carolfilippeof</a></p>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/* Para usar o logo oficial em imagem, cole aqui a URL ou o base64 (data:image/png;base64,...). Vazio usa o logo em SVG. */
+const LOGO_URL = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAV0AAAFQCAYAAAAcFq1pAAA4z0lEQVR42u2deXyU5dW/r/NMFlYV3FfApe6v4lY31Orbaqu1bmndTQbMaxdrbRUygdqxhUygWutrf6+WwkwAq7V00dbaWrVVcW1dcKm1iuK+VLEiQcgyz/n9kQECBAzkmWQm870+HzTLZJZz38/3Ofe5z30OCCGEEEIIIYQQQgghhBBCCCGEEEIIIYQQQgghoiYmE4hCZVKc3Q/bh8EPPs1HsoboL5hMIDaECdXsGxi1BpsBm2Js6k67wcvu3F+5lFuSc2mN4rXq49wHHIUzvSHD/8j6QqIrSo76sZyIc/u6fu/O44vKOWz6dNoiEN1XgBEOixeVseX6njNRw/+Z8VV3/pLKcJxGShQqgUwgNgQPeX/F16FzZgifdaca5zYAMw7cop26SF7L2SHnGWy6RTunrtP7voC9gdrcYxdrlEQhUyYT9E8S57M5xh5BwGtTMrwemegGLDLP3bED/tEwk2dzv5pVX8PDGIc6fB74QU9eZ9I4RoXhansO5wO/7OqxsYAZWO6xxhKNvpDoil4hOZbhrc733fm8GTsDOFBfw4uh8Y3GNH/u8YssYxEDWBGbGr6aIBvPGBwKKx6x8YTe8f47eb0n1J3NsMab+M9qIYhq4hiHdvqRPF2h8ILIP/U1HNAS8jzw9RWCy6rI/W4B3Fkf5+Kevk7jTXwIhABhli1W/LyumhNy3ijmzI0gtLDiprHA4S0zYjaAmtVuMuewCQFTc49ry/1d5KJ72XkMTtRwU6KG8cmxq99ohJDolqiH68ZtZmyJ8yEwvqKMwRUhwwxOAx7LPfTHE6rZt+d62CFsFvDr+jheH8eDgD8aVLrzl4oRHULYQ0bm/v8y8ItOIYaVtFaSArbAeQLn+VxM+cOo7Vtezo1mnGXG1NYsJ2jGCYluidPi1Brs4M7SwDi0Ic0Pk9P5ONnEh1PS/NadLwDvAkHMmNLjF/TVl/g5PiCkblE5JySTHZ5wTzDPia6zMMySzoUz9sttmjHhAvZ253/c8TBgHLBp7vGRxnQTcb5tcEqnK2Y3zTgh0S11nDNyonTb5DT/WvPXqQzvOfw4tww/KVHDlj18xf/knqvBbWVWwXBs/WldG/SRjFE58V04dRb/cHgSIIgxDjo2z6xj82x640yexBiaC6VE5ukmLuAIY6XXfn/uM++iCSckuiWOGXvmBOHRdQ60cXPusebG6ChEF2fz1ExudecnOcH7TiLOyRF9rBE58X0p9/3s3I3l3PoaxmEc6s6iylbGr0gry72nSGK6yVq2sBhzgTJ3rg+d/8v9alfNOIGyF4qPZJKg7VW+GMKxqQyX9OR5Wl/ryBYwp3ldjyvfkddbXyPsyPRiux6K/Ae5/w8HqFzIpa2jOBzjAIOb62qIYywCaExz94Y+f20t5dbONrnPtACAduZQxg+BLYD/lxPauuTP+eiy8xi8woGwoMvQx8bY9LfAtjhPLCrnki2zjHYHY41NSiHk6RY2iWr2qK/hxy2v8rYbt5rxzZ5sbiWThDhv5nJo917nA/9B2Yrx9rCHtQx85RJ+OEDyXtpDo4qOuPGgwPhFAHcFHd7pBp963Hw5o1a812VLO8IlqdkscudPOY+6AueJhgwzACqNzVb8bZjteZ2GlldJAUc6LDY4Zfp02spjvJz79daXVjFQM1lIdAvZq61ms0QNlyVqeMwC/olxiRlbAR8Dsy3Gsh4e5n64c2y3K1qH8JmVmhnj6R7GWz/Ivd6wFT9rTPNyCIcDD7iz1B0H5l12HoM24gBGq8NM4NfXzF3NNrM6fX3hyo9fwSYrvm6nZzHdidV80awjZAHcl3W2ASw5nfdz40XFUD5FdKl+E+vjVNfWUq4rReEFEREtAXGDH3byFB9xaGpr58ar5rCUnh/NvcUCvmzGTok430qlOzbNVlB3NsMcfpxzOR9onJlbsm8sWW4nxhuh84/OP25M8zIwpqefp7GJV6Bjw6wzi8q5bXg7n40ZH01J88TqzjcPAgzugejWxdk5hDm2qjDJyRZwcn0NHwLzgOXAIAv5FPBUJKcG4QqgYot2ds59LVDBGxHNSbF3c5syl6cyXBV52KKGx8w4MCdAM8OQa0N4ryzgbJx6MzZ3Z5llObRhds883X66GhnQEvCIwX4OT+Fcb3A88Bk6hS9y9p2YStMQQUGfJPC93HP+OZXmeI2Ewgsiigt6Jh+487vc5tMX1lrSjmVEXQ3H9jDOeq477+TupGNjAU+XB7xtcLUZm+N86M5pEtx1hF8Crs8J7hKH01IZftqQ4bSKEWxuMAZnCrAwt7nX47Sx5DGUua9WrvLgdewBnJY8RitSebpiYzzRk8z4vTuejbHTwsW8/amhnBI6F5lxrDuvpDI9u5jrz2VbL+dq4EwzDAjdedyMO6ydn02Z3bHhJtYWwNaRfB3jIDNunZLm1+uIvyYwGty5N5VZFSPfqFBGDWcFxk2sDEVT5u3snprNC3SqXRwLeBp4O4Qjc+EbgWK6ohukMvwhEectM7aLZblp1yHs5rCNddz23gd+layioicFwBtu5G3g7Nw/0V3RvZd24NpurAsX4oD1PFc3gG/mvrwHZxjGAcQ4AlaJbmB8Jxd68AE78YpGSuEFsaEBAOfGXIhhDLA18NfQOfPFJWyTyjAhqo4LIj9k23kGeN9gu54s+esu4MAVldHc+AnG33LrzsNWerm1bGpwVm45ekMUR6uFPN2SIxYyPYzlTlAZFzekO5L8RXEwdRb/ALacNI5RjKQsFxbYYCzGpbnb8JupNLfVx9kEuMjg0yu9oXa+nstHbvXsytNwAsV0BRucl/kgxuHu3JHKcKIsQskVl7cYb2FUuDMhlWFa3Vh2DZwXgbCijKFsx/LWV3kNY3uHOan06tXVhMIL/Za6sxk2cSxH1Y2N9Lx9JufpnnDZeWwlK5eYl1PGN3KCuyws56cAjTNZ4M4iIFjexqFtr3Eqxva5eTJNVpPolkLzxeMSNfw1GMAH7twXOC8m4twWxcpgWTM/p+NkU1BeTlzWpqTqbbjz9dwa86ap01cV5zHjkdz/Dw29o9i8w8Od2iEJiW7/rIuQiHMnzt1mHAN84N6xa2xwcn2cb/f0NXLHWn+V+3asrF46tL7Ol806ymqarX5qkFyFOIOzzDg69/WPZTWJbn/Oo70O41mDz+G86c5FFTuxZSrDKOjI23R6Lrq5i+lnwNM4s5T4Xjp4G3c5NOL8dk0PNiRXPwP2yc21type5jeyGtpI68cbXHMwznXHw3ZGTp3Da6w6MXaUO/cBLFvCoDWKsAgRRf3eQa3tLFlZCc75XirD92UZlDLWb+8+Weo8xhlmDIiV8V06VbEKnQNyd6d/SnBFXkR3Oh8navinGXvjtJKNLp1w4vls7wFHe8ehjvcMHm3IrF4wSMjT7asQww/MmASEGPtVZHmj1RjvxrcNKgk5p6Fp5dFNISJlYpyLHH7g8Mco0sTGx9muDKbD2qmJ7jyKcWkqvTKsIVBMt9epdKbkisYE7tzYGvASRiLX5faOijZul5VEvpiS5oaKl9kW7zj+2yMBH8uIGDzbWXDdec6d93IbeZ8G7qurpkqWl6fbp9RXEydgJl2e46XFYEYYclXLUt4dMJTJBksa0iRlOVFgq7b7zRjjTtaMRLaM6StS1BLV7GHGdzHOdmgJQw6e2sQzsppEt+8mbJz5BvsBC72dgz3GWdbh8XbZWyzIsuvkWSsbKArR16mPp1mQq5Tm1DdkSNFFH7rN23jBjJEOP0ulqZXlFF7oMzzkW7kvR1kZZzZm+MmiMkYC33R4q9Ny7Xmc8yS4osCu6sty8/OVF5u7PtE2fTpt5tyQE+b9ZTR5uoWQQvY7jC8C7y5bwqgVWQvJKipaN2FM6CxUfVNBAfbja13REXkdXm6nUNr+BIzBeK5hJvfIeihlbCOE8viGDH/uCL/20FmIcUk25ASDrQcOZTxwJUCu/KImqChIlju7BKtWYg+s77ENTcwH5stqCi9s+N29ior6Gn6K8af6mk4NIHvA5BksxDsKkrhzsU6OCYojNPZep3oOI2QRiW7k1FUzsnUof8eoxVkeGk9GNoFbuMKdnwZZ9st1FxCioJk6h9fceT737RXj4wyVVVBMlyh3aY0MxibAQto5RY0XBTpkcbrniio5PNnWxglXzeHfsoxEt2eNBHfmx9BRJs/hT2EZZ3YulScEpZ2nO96MFBA4LDH4rTtZ4LhsjCOmzeANWalviBXjmz78WH4OuVq0zrWpDOc9+DgtK0MOYxl91P788ej9+cv98/lAwyxKjQfm8+CRo7kL5xAzdgT2M2O0GZsGzpJ5T3KvrIRiut0l21EerzXnqx+YTK76HIk4dYHzN4z9swHf0xCLUiWV5uFUhv8K4bM49cAfgCvbO+oxRFIZLVlFhSxdIjHdRA1fNeto2Ofwo/aQH5YZv1hRABq4oeJlLtYGmBDkK0XzVmDHNufEHzbxjixSAhtp9XFuAb6cCzN8iLGZO8vMGadqYELk9aj8FIP6XErlO4HxxSlpHpNl+nnKWGsbcffcqTBjM5yXYsboNQW3fixnJmokwkJE5OGeu1JwYbEZ27gzr34sZ8o6/Vx0r5rDUstyqtOxiebw6uQ0L9Dp0ESihhtwbjbjrEQ1YzTkQvQorPdpWFmF72+VLezkzi0YA3Burq+hQVai/2UvdGbeU7x75H58YMaJZowaMxqf9yT31VUzMhzAX8w4EWjHuSLVxI0aciE2jgnnsZMF3G/GUHdeA46ZPJv/PDCfX40ZzcfuHGvGUWNGc/Cn9+G2h56mTVbrh6IL8MB8/j5mNHsBe7tz9FEHAMYsgxHA2wYnNWT4uYZbCDa2C8XQWIfg7kTHEeO7FzQz57nnOuqczHuSh44azaNufNGgjEoyndM4Bf2vythl5zG4vIynzdiZVVXH7/IsZ6Vms0hDLcTGkUwStL7KnzA+C4TutJgxELinooXTkj/no5Xhh/P5VFBOy5SZvCrLlUBpxwnV7BsE/N0g5s6VqQyTNcRC0NMsof8HfA2AkG+FMe63kDvN2BL4lzmfnZLhdVmqROvpJmq4IAhYOGUm92t4hehxpkIt1lFtD+emhgznAEysYUc37gJ2d+c9Dzi+cWZ0xaYkukKIkmNCLZsGbbxpxmCc1jZnROdDEOPjDC2D24HDCflCQxN3yWoFLrrJYyhr25lDw5D3U038K4ri40KISD3dAzDuBLZwWEDIF1NNK0tHUlVFbJfBjGlsUi2Hghfd+jhJ4DvAkNyplsfbnZN0nFCIwqJzKAHnQwLOUHufIhLdqipiuw5lltERG2L1HufzX2zmoLlzyWpohKCwUsacP5gxho689683ZKIpnIPydPMruLsN5WaDMx3+Y86pre1cFAS0m3E0xjbDK3njgSd5QkMjROHw4JO0brsbs4dXsKMZB2J88aj9eGLe/FUnQAWF1ZgymSRofY0bgSqHxeb8d0Nmpbh+r76G0RhfxNlHwyJE4ZFbgcYTcRaYs8uUJn4vqxSo6CaTBC2vcqMZZwKhG59JpVdPL3FoNgBjoYZFCAq5Tq/qK1DgBW+SSRxbWdc2MO9os8Oq5pIHY5yGs9yXM0vDIoRAG2k9f636OE3A+TnP9mepNLWTqtktDHiIjpSU2lSan2lY1nHzOodN2gYwzLMMC2GzIGCghww0GAAMIGAgMABngEPMnBaM1tBpCYxWd1rcaLWAFrK0OnxMjMWB8VbDDN6VhYXof9kLawrvTJzjzBjZ+bRLqTIpzu5ZY09C/suMfXB2BDbHGAZskfc34Lzp8IbBOw5vAW+Z81YY8AYhLzQ28YouGSGKL0/XEjX83IyzOl3sv69YyGml0lonWcugljYOBg422A/YB2P/Qn/fDkuAZ815JoRnDJ4Jy5mvLsxCFP7hiNWE153bK0fwpWSSsD8auW4soy3kEINDMA6B/pWh4R0e8TMY8914pDLLvckmPtTlJURhHQNeU3hvTnWEF4r6KHBVFbFdh3AQxmfMOcbhSDMGl9i8CnGeduPewLm3PGBeciYf6HITou8L3lh9nDRQnfu+qSFNTTF6skGWzxFwtDtHlaDIdoen3bk3MO4tN+6TCAuJLn1aVONnGOMAzDllSobbKIbz6HCuw7lm7KWptAHhCMfN+Dtwe2jcrpKAQqLbNwVwMu4sTGX4PgVc6i7WxlcwznFnjJlKY0aVNQH8wZzbP17K3dfMZZmMIiS6JczEsRwShnzN4CsYA2SRvArwcoe/ALcHWX43ZTZvyihColsCJKsZ0BpwpjvfMOPAAhKkl+nIof3IjI/c+ciMxe40B8ZHWVgSC/nIA5oxBoVZBpkxKDAGhjAIZxCwqRlbuLMFxjBztnJjC4NhBZgZ8SCQqVzCLcm5NGtmColuP6Muzs6B8zWMGmB4H7yFZpwFDgswFpjzUugsCMtYMG0Gb+Yzu+Pii6nc5GP2C0MONDjIjQMN9qYXCyOtJw68FPgVkElluE8zVUh0i5xJ4xiVDflBl3V+8ysmr2HM85CH3Llv6iz+QeH1nfu0GUfhjHHjyL72iN15GcgEMEsNEYVEt8gYP44dykJ+wKq0tXzzrMPDZvyl3bl/Wpq3KMIWLg5HAmMMPoexSR8K8G88YLIyIIREl4I/irtFSxvfxfgfg8o8C8PzBjcazO5vnllVFbFdB3O4BZwInEjfnba7J4TGxjR367IWEt3C2yCb4M4EMwbmUWgXGcx2uCWV4dFSse+E89jJyjjZ4HwzDu6DjbenCLk61cQcXd7022aZDje0tXPSVXP4t0S3gKmr4SsG08zYKU9Cu8yM2zxkzoKl3Fnqvd7qq9mfgEtwzuztVLtc3Peq5iGkr7uOFklVP5lTcS7HmYxRAdzTkOa/JboFSKKGvTCmGxyRJ+9qMc51lc7VKvTSxepiLMNbQuLAV83YudcPXhjfbkjzS41EUV/DWwK/MONYVq/yMbahibREt4Au9taQVO6IcT66ZHzgzrVhOdeqvGG3++SdAXyX3o/93u/tXJiarUaKRefdjuVEnCZW1JR2XnTjDwbfcljS1sauxRRm6LeiO7GaL3pAE3nItXXnPYwftbVx3VVzWKrLYiPGJ86pIXzXYHQvxnvbcK6tbOZKHbQofGprKd+8jR+Z8Y1O195PK5v5ZnIurfVxfgWcvqILjUS3L71b53rgy3kQ23fMuGrZEv5P9QEiWzaeZMZ3gUN6s/6vO5c1ZrhZI0Ch5s3vGYb8stOK6H2ccxsy3NnpeP4ID3nBIYazT6qJ54vhs8X62zKkPeROMz6dhyv1mrZ2Tp06i/seea40Olz0Bg/M54V5TzLjqNE8CxxMLxy8MBhqxuljRhPOe5L7NQoU2ob3N3B+i7Ft7ib558oyjv3BTJ7p/Lh5T7L4yAPYw4z9DBbPm89fUAv23mF8nKEx5zqcCyx63/2fYZbzGmfxuC6H/DElza9ra/ndFu18E2cSxma94PEeIMsX3MrnCjOuzA1QqxuJVJofrecG+hQdp0j3UQv2XmJCnP3K4CkzLshDOOF7DWn2kuD2DtOn09aQ5mrPsqs7P+0Fj3dXWb3ABCnLTCe3KW3MWJ/gAhDmNMzYQ6LbO8uQswJ4FBgVsQv0SGjsVsi1ffszqdksSmW4yOHwXL5tvjzd3WTtAlvxzOZNMy7KOT3/U1e97gM2VVXE3FYe338KbaTlj2QVFS1D+YnBhVF3NACmpDJcUey92uhfnZOnAl/PR9H49oAdp83gDVm64MIMN5lxlsMb2YDD1hyjS6sYOGAId5hxDEAY8uXGJuaimC75iN9u1wK3R51q5LDYAk5vmMk9mvIFJLrT+Ri4uK6G35ozG2P7SC+AkN1AoltoVLZyUWslBxjsXhZy98QaJpQ388fmAWxWXsbngaQZI3MP/+WAkfxani75id8Gzl1mbBmxh/tMACeqTGDB183YrMW41YyjI7zZ1qbS/EzWpRA7towInYcMtltflbkFzXy5mI7cB0WUDnZcDB6KWnBxbqps5iAJbhGIbhMfLmjmOJxrIvQ6FNctUKbM5FVfzj44N7mvLqoOSxwuTWU4o9hqnFiRFE45243ZZtHlFTu04FySyuR/l1zkZ05gZHKFT3oyEX7bkOE0WbSwubyabWJBR1qYh7z7nwqenz6dNlTaMS9VhZLA9yIvguKc1NDEfE3noj5KfFAIt61v+dkNnm1Is6+sKRReABJxrolacN15zmG0BLdfHKh4LGjnEHdeUdqYkOhGILgG34r4aZ8Oyzk8leE9DX3/yesMshy5scJrUDl+HDvIkqKkRTcfguvO4+1wpEow9mPhhQUbdRG062SaKGHRzZPgzqss56hpaZZoyPvxSaZg44TXAoUYRImKbp5CCvdUNvPfuSR70Y9pmMG72YDPuG9g+Mjl6YoSFN1EDVfkQXD/WPEyJyTn0qqhLg2mzeCNwPiC0/10IuXqipIT3foazl1Zzi26PNw/NaT5QvJe1b4txawGC1cWQumO6u4iq4mSEd1ENWPcIm8s98/KMk7X8JZwqKGJm9yZ1s0b9O6yWOmQrKJiQi2blqToTrqAXcy43aA8wqd939r5rGK4IpVhAr6qvcv60sYmnh9tIR1RkFhdnHNah/JC0M4VJSe6ifPZPIxxD8YmUR7tDbOcMGU2b2p+CYCKVr6Mf/J8yCqDgX5ePOeoRJzHA7gRGAGMrTs7/62hCkl0jTJ+n/vw0dXCDTlbXR7EakvJn/OR+yd3ig1MGQz9kbo4O9fHud2d+1aUg3XnHXcmDWjrm07eZX2UGtZgcFjEMj4pleE3mmZirTBDE3fUx5kNnL+e+SPR7WddwVtCvmfORSuKIjksNri6spyr+zL8WNYH1aE+C9QRcXnGVIYGTTWxzjBDCxe3VHCCGVutY6Wk8EI/2SRrHcylrSF1tqK5qbMcuN5b+EHqJv5DKWUvjI+zHcYvI37af71fvgHpQaJkwww4Net0dOXp0l82yQhozHWTbgeaLMuuDRm+3VgAgturoltVRSzm/C7S1tpOK8YZxVpXU/R+mAH4o9LG+h9VVQTmTAJGuOMOt3o7ezekqSm0jfVeE91dhzLNjAOjjuM2zORZTTnRbdq7Dm0ZVI6P96gur+hDct0jLgceCIxDUmlOTc3mhZItYp6oZowF3E/EbdIbMhFvxglKpNPsXDPO6CKue0wqw32ykChqT7e2lnKM2REL7kftMao0fGJjiBmTgFAZDKJfiu7m7Xy/U6vkqHJyvzFthtpmi41jcpp/0ZEkr8I3on+JbqKGvXAuj9jL/X2qiTkaOtGjiR8yuYsfy9MVRe7pGjdG2cEXeLvC15PgLkR3vd0mXgQeWOPH8nRF8YpufTWXrDh2FxWhc2myiQ81bCKaCcX1a/xkZxlFFKXoJqvZDOP7EdfHfbIxwy0aMhEVFa/wS+D9Tj8aorQxUZSi22JcGWX1sJzqflXDJSJ1Du6l3Z2mzj8rVwaDKDbRnXQBuwBfj3zzLMOjGi4ReYShnevc8U4hLMV1RXGJbhhwdZSbZ+54EHKphkrkg6lzeA14DGUwCIqwyliihk9jfIloMyBmTJ7FSxoqkS/MuAM4uNQ6AydrGdTWynEe8FmH4yvLOCI5fbUYd8lMgUnj2KM9ZHtznkplNrCbdJ+WdrS1doN7yseVZdRLFkQ+ceePZnwvN4d36+dHoPfCOAHn863t/PeKta5ReiUglw+h1uBcjP3DkMqgY8Pe6+PcGxq1jTNZUNCiOzHOqR5xipg7V5XonVfQq73UHk3EWWywKbBHf/lck8YxKhuyL7CPwb50NA4YUZIqu2aBc+cvAezXxarHgM8EIc/Uj+WMhpn8oWBF14ncI/24spkfShJEL3E7cI5BZf25bNtwI28Xm8C2t3OQGQcBB2EcGIZsahrX1QU3SdDyKn8yWym4bwPXh/Ay8F7gHAh8HWN7Qn5VdwFHRt0CrCyiJcvRwEER22d2ci7NmiaiNwiM/3XvWE62VxSGH5isYkj7ILb2gK0xtga2dtgS2M5hG3O2cdjGjJFhCEGgcfwkWl/lErNc/B5+XbGE6jV05s/Jaq5pNe7EOCqIMRX4bwqttGN9nDuAz0caWgjZM9XE85omhUd9nLeAbWWJ/kVFGVv293BefQ0PYxwKPFsRcnCyieVdrhzi7J51/mmG0c5+DbN5umBSxiZcwN6RC65zrwS3cHF4R1YQRTp3d1m5kl6H4EJHJToz/g7gMU4oqDzdIEYiD0u9n2h6FC4m0RXFO3dXCO2rnX+euIAj6sauni7ozmu5L7ekUGK6ifPZ3OCsiO3y7pS0WqkXMg1pvtD5++Q5bNI+kM3b2xhuAaPMOBHnlEj74QkRjer+DdgR5xDoaJJbX8OlGD8y5zrgm50yGfbNfbm4YDxdK6M68lNtHR/cNTsoqk67k2ewsHEWj6cy/KohTU1DhmEhfBbnTllIFFB84dZcmOH8y85jK4BsO7/O/fac2lrKASZVs5vT0XzBgo6/KQjRdaiN2CTtYQv/p5nRP2hMc3dDhhPCkEOAe2QR0de82MzNOI+YsWV5GX+vu4ADp87hdZz5wPDN2zpO1E5u4sVYlr1x6qNufrvR2QsTqznUAx6O+C50W0OGUzQ16K9ZD9U410ZegU6g7AU2LCwa488YB3SxiX9HKsOJFGLBGzfG5iHecqumPv05FtyUbWdfnIdkDdFXpGazyI0bcFrXENzH6TgkQ8HVXkhWUdECZ1m0aWLuLdymKUG/r+p18cUcO6SZO8w4VhYR9E1s9ziMCmAhzi+CkJm9VVhro0R3+RBODYzBEb+X+xtv4j+aDf2f666j5dIqThowhNvzJLx/aEhzUqnZdWINO2ZDtgpiHbnzDscbDNOMW5vQSAUh/y/VxDyKobRjYHmIuyq0UFJcM5dlyXM4tbWC5zC2l0V6zpQMrwOvA48Ds2trKd+ynbEOV6AThKuvuNI8RbEUMa+tpdyJPtBsATdrKlByqWahM06WyA/Tp9M2Jc0Ny5awCzBbFqE4O0cMb+U4g6FEG1+Z3zCDdzUcpUdjE3+C1fuUiehXFQ1pLnCPvN616A3RNYUWRNTD71whK9AbdYO/BtwgSxSf6FZF/SaySHQp9Vik84gskX8qduLrwP2yRJGIbiLOYcDwiEMLH/VlUFtQKCk8v5AR6I0i3iGtnOnQImsUgegafC4PpdYe0DCIEB2Y6C0abuRtg2myRDGEF5wjiL4T6980DCIMeFNW6D2WLSHl8JYsUdiia8CYPLwHia5gWpq33FVdjl7MaMBJyxIFLLp1Y9kfY0DUb6Bd4QWxivdkgl7lbpmggEU3cI4k+oDuS9PSLNEwiFyoSZ5uL1Lp2sDuC8o2oCDNEWaRb6IptCBEH5Fs4sNEDUst+joq/ZZLqxg4cDBHunEUsDiV4ar81V6w6OO55jyqYRSiT1cXbwC7yxLruDFVs1mbcXRoHGVwpMNooDznfz4LeRLdy85jK4PtIo8uBPJ0hehL3Pko6hVsMTM+znaBc3QAxzgc0QJ7mbHSRGuYamgySZBMEkYuupUV7OF5iLZVhjypYRZCFAKJGu4xOHaFstrqN6dlGE8Ajxo82g4PTEtvXMpdt0TXQ/Yg+nju4vX1nRdCCHo31NK5nvdCd/5m8KgFPPjiEh6fO5csvbiRtkce+s+/qmEWQhSQ6P5vCDe2tfLQVXP4N32avWDRi647r2mYhehjoYGLwrCjUWgpNKVcH1Nm9k4hoLJuCuSeUQfbzeTpCtHXNGR4QlagsA5H1NZSbsZIebpCCNELortVOzuTl0p+8nSFEBLdtcXR2DofLxxzia4QQqLbVRhgm3y8cFug8IIQQqLbFXnxdD8sU0UpIYREt6vYa+SerkPb9Om0yfxCCIluL3i65iyV6YUQqLRjlwK5FdEXxJDoipIkcT6f8iBXPKqVpxpvWu3oqZCnCxjDIg8vmERXlCZWRiII+GsQ8NfYAI6VRSS6XWUvVObhdSW6olQZxKoOyMNlDhRe6OK4bmUezntLdEVp4gzsFK7bXAYpbpLHUNa6M9e5s9Oick7pToJAdzbSKvMw8SS6okQ1l4Gdvh0qixS56N5LuzsXmPGFrUJ2KOTwwscaLkFpVvUa1GmTulIW6ReD+iZAtj0i0c1HeAGFF0SperrWydM1Bsgi/WL58mbuhrojEZV2LM/DEiurkRIl6ukO6HQdVMgiRRhSqGXQslZ2CYwRZoxwZ4vcDXWHqEQ3m4cK7YM0dIISz17AN6yhoaA3+6VtiXMCxgiMnYAdDXbA2aG1nc1iwWp6tuKGul1Uors8D7V0B2tYRYl23x3UqbXsMlmkMAkC9nRndldLlfWs4HcsWNFd7W4vRGn14RrYaSNNolugZJ03AmjGedeNf5vzDsa7wDsG7+K8TcDbhLyNcYjDryLzdB2WR38KWJ6uKFmGdPKaJLoFSmOal+lmSl/dBWwVxADYPprsBWiRpytEz5lQy6ZrhBokuv1h9bKiNrix7foDEN0/HLFcG2lC9JxYdvWYn8nT7RekMryH84jDksurP7kqY5+EF7SRJijNfM7VN1pCiS79p6vyYURV8MbgQ3m6QkQvuqE8XVRlrGuv9B3yuZkgBCVzMmKHNWKBEl2Jbpee7jt5KuasCkui1Fg9pqvwgkR3Har7dl5u+jFGyPyipEVXnq5EtyvCMD+erjsjZX5BaZV1XE10s1mJrkS3q4kS5MfTJZDoihLPXghYJKNIdNciFuTH0zUkuqJ0SI5leOcjwO74S0t4VZaR6K5Fwwze9XycSlN4QZQQy3ytYijvzZ2rEqcS3XUL5LN5iG9JdEXJYM4ea/zodVlForu+WMBzeTggsYvML0qoePkBa/xAoivRXS/P5eG1ByXHqgW1KJmSjgeusdR7Q1aR6Pa26NIaKsQgKJV0sYNQeEF0V3Td8iO6GPtoCER/Z9I4Rhmrl3U0ebpFQT5OznZLdBtnssDzU1f3MA2r6O9ks2uEFjo8X3m6BU6yigor45X6Gn5Ufy7b9nZ4AXOezMOSS6IrKLlNNIlucTCYQcAQjEu9goX1NfysrrrnIdFgA2bOvDxMxn2T1ataUgvRH/E1NtHc8ZeWSnQLnbcqWOrQCHxgUIkxLgh4KVHDTZPGsWfeRdfhgTx8rmC5cbiGV/RzPr3G9wt1MKLwmT6dtlSaRMUStgWuXKFZZpwVhjyXiHNbomatsY1OdCuX8Bfys5OnEIPot0w4j53W3EQDnpBliofkXFoN7s59+zTODJxWg5PNeCRRw731NRwfuegm59LsHn0WgyNPV/Rfgoq147km0S06suHKxgtvNmS40GEHhwbgfTOOxvhTIs4T9WM5LrqYbgf5iOseqSEV/RULOaaLH0t0i28zdFDOS1wOHc0oU2kmtoXsCzyde8xonPMjFV3Pw2YaxiaT4uyuYRX0z0MRX1rzZxWtPCzLFJ3oDljRqBegroZjEzX8oizgFeC/Oj10IT3tBtyZAcYfW0LcjEgbBIfwOeBfGlrRn6gfyz5rVdNz3kz+nI9knSK7eQYMzone6PoaFtCpdozDG8CNsZD05CZejFR0kzP5oL6Gh4k4DuvO6cB1GlrRry5U52RTaKGomTiWEaHzTZwLMDDrqBbnsNjgt+40pTLctyHPWcaG+9m3Ev3m11HJsQxPzuQDDbPoR+Ucv7jWmtAkusVCIs7JYcitZhgG7mQx7rKQOZXwm2RTR6hhQynbiGpJv3RnWsQVmKw15AxguoZa0E86RbSEfNrWjvFKdIsnIL+9GebwJHAjWWalZve8xdIGi+6UmbyaqOEfZuwd8amd0yW6or/Q4pza1d5HkIfj9CJvcdxHwnb2mTqLf9AHpR3X3Mm7NQ93lePGxxmqoRb9hJO7yGRYPCWj47/FQuNMnoxacDdadANjDtEXeY7FnNM01KLYqa2l3JwTunBW7pZ1RNnG/NHkNP+qr+ERjEMjzoU7HZilYRHFzOZtHI9R0UU2wx9knQ7Gxxkac36fc7j+2ZDmq6iI+ScyMw/v53hVHRMUf2ue87oQXCfL72SdDmLtVJhxtBlHs3ZXDYluV1SUc5M7SyM+9lHRYlygKSmKlcvOYyvoMkz2WBQ736KERTc5nY8NbsnHykPDIoqV8jK+Ttdhu9tlHdHT8AKWhxCDGTvXx/m8hkYUG1VVxMz4n65+56HiuZ1pDyhntUoAEt1uMSXDQ+48T/TpY5dqWopiY7dNqAK27uJX7zfO4nFZqNOKALaJSodKSnRz6WPXEn1Jn88mqjvOOAtB8dRa+MY6Ko3dJuuwZpGrbRRe2EjeK2Omw1t5CDN8R1NTUDxt1vc0OGIdToTiuWsLz34SXTa+j5A5V+Whmd95dWczTNNTUBydBb6zjlBZ6/KPuFMWWkt5jpfo9oAK53qH/0R8UKIyGND1ck0ICizRHzh3HaGF310zl2Wy0iqStQxy5yiJbk+M2MRyc67OQ9X9S1WPQRQ6Zc4Eg8ounYeAG2Sh1Wlp5yIzYhLdnnq7zVzrsCRib3dYDJKapqKAvbYt3LhsHRtrrzXM5B5ZqZO9qtmMAr+m685m2KRxjCqo2gvr6hacqGEaxg8ifo8XTziPa6fO4TVNWVFotLYx1axrLxd1Q1nbXsYvjMJevVolp4Qh6foaPgKec+MZg2c8ZH42YP60dM+cy7Io32zzEH44pJmLzdgqQm+3PCjjGjqK4QhBIWUsZLPUrKNhYHtlQFpWWkV9DQ1YEWygWa7RpLEJcKjRUdjLAog5nqjhdeBZ4Flznso6Tw0cxT+Tye4d8og0Kfm662jBqM9D+thpiRo+rWkrCokw5Op1Nml1fqn2U6tI1HAZRmLdabsUUseIfXJ7Sn9y53acl1a8RzPMjJ3M+IIZ4wn4eSzGsy2vdr8sbVnU7zeVJp2IM97gUxHffa4HDtD0FRRGw8Kj3Nd9XN0CfiordRyN3nUoswzO6S3nLwInb2+AIOTKKU08ApCsoqJ1MHuFAXsb7GPOnm7sabAzUOYb0PuuLA/v2Q2+BdwR8aba6EQ156Waoi+gLsRGeLnXm60z62ZBw0zul3fLGWZMBnYvmvd8PpsD2wKUV/A0q/asWoH5uX90Llg/PMs+jTN5uS9Fl4Y0f6yP81fgM0Sba9GYrOKWnAGEoI9ik+di7LVOByHkJ6Vqm0urGDhwCOe48TWD0d0/FVwgkYUyRlvuxpmczsd043AYbFjfu7J8vfkgy4VhwHNdVdDvgbe7XctQpoIK4oj1xuQ+VR/PU1pSyACHi23d9ReWEbBV3l6/IM1NOc72GFsbHAkMsSL9LEbHJpo5z1DoKWNrMnkWLyVq+K7B1IiN8q1EDbemMtwndRHrmCS7Ad/L11Vptt5fD4ToN5MLXKjACuO8QASf5Q13/g7dj9FulL3yRTJJ0Poqj2PsH/FTv10RsleyiQ+lMP1o2R7nHboujVgsHh/m+b6q+iWPNaQ5GJ1Ii0R0wyDG2UB7xE+9bavRpLkqelNQO/7zSaorW4k+dusnz+Cf7pGfUgPjS4nqtRsACpGXJaEEVRSL6AIsaGaKO8/lIZ/uJxNr2FHDKPIfN/jkx5hEWRSK6M6dSzYW4wz45BSMDfR2N3H4hYZR5LEbRAHsjgiJLhsXZghDqvMQZjg8EadOQynyJrgWkTAL0dupGo1NzHXPw/FIZ/LEsaVbFFmQzyOhnyi4CisICiFPd11ULuQbLTtzqEXYI8mMmIf8vm4sBzbOZIGGteT5Q0Oak3ryBIk4dWakPuFmvzwWY6/JM1hY6gavu4ADLeC/zDjEnVPMut940h2Xp5tHkvfSHhhfwiPOsTU2sZC7ckWShdh4wa3mNJyGT3pc6HxHgptbxc7i8VSGTEOar6YybOvOoQ63dtNpkujmmykzedUCvuTQFvFScGRLwB3JquiOHovS89gIuGmdJRtXeWf3NTbxf7JY16QyPJpKc2oY8hl3/v0JtjSJbu8I7/3uXED0R+wOax3KTZr2gg0v1zgiiPGndfU76xRW+KjdOVMW69Y+zr2xGIfivLkeZ0mi22sDkuHmPPVLOr0+nqez94L+2tHXQ+4CtuhGSayLftjEO7Ia3c1cWhg6R65LeBXT7WUa0lyJ58UzTSaqu1/NXZQuyWMoizm/zxXK4RO83N/nnAWxYR7vKzgnObTI0y0AGjKc487dkYcaAn49Ma7eamL9tIziRjOO7sbBtLcqnPNlsY28zpuYb8h+BVNSra2dU9x5lOhPcP6yvpqzNeXFWh5uFRWJOHea8ZVuTKRWN05SZbser2x/iXOXRLcAuGoOS9vaOS4Pwhu4cWOihhpNedFJcIe0DOUvBp/rTh6pB3ylceaGdQgQ61SdqRLdfi68uQ6e6fpqLtGMF4katmwZwkMGR3QzJeay1Mzu5ZyKbni7M7nH4Q2Jbv/3eCHgx4kartS0L13Gj2MH4G9m7Ev34lPTU2l+JMtFzh8luiUivGZckahRUnspMinO7mUhfzNjZDePp97RkOEiWY581Cd+TKJbgMK7vJnP5OOOaMZXE3FuS9YySNO/NKivZv/QeYRce+1ueLhPVDqnd6NfhNi4U0yvS3QLkGvmsqwhzYnuXJ+Hk2snt7Yxv24su+oK6N8k4lzoxkNYt+tyvOpZPpdsYrmslx+yWV6T6BYunsrwNUK+lY+usYHzVH2cL+syoF9mKNTHudlguhkDu/lnH3jICanZLJIF8yg8vtqJvlCiS0EmVl/r8CU8cu9jEHBLfQ0/Th7T+6UuRZ7CCefzXy1DeAY2oEaC83qQ5ZBUE8/LgtIhfVggleZ3YciR7ryXB6/3ktadebB+XPG2ABcrN8BGeln3N8xyf/N8m3PI5Fm8JAsKiS6r1+3MGvvjPJSHpz/EszyTiHOYpkax9kkHM/b+xEphq//Zk2E5h6qIjZDoroNpad56sZmjHBqirlBkxpY48+rj/G/yHDbRFCkizd24sil/rSzjyKnTWSwL9h7Ll/ExcCVwpcN0Sipxo8ipH8txHnKzGVvmYZn6jjnfaWhSfd5eGcs478CGhXd60qPMndsrF3Jq8l7aZX0h0d2Qi3UcW3uWW7pTKWojud/buTA1mxc0ZQpHdL0Hk9idWakMNcrDFRLdHnyW+hq+hTEZ8nDowWkFrq5wvq/8zb4VXffudepdh1C3WMiEhiaulcUFiun2TBYbMlyTbWNPd+bl4fZUgZFoDXg+EedkTZ2+2ywz28iQgvOStXOIBFfI0yU/p5DMuQrLz2aYw4NByNQpTdyuJWr+PV33jtlqGz9ecyrLuCg5nY9laSHRzROXV7NNWcCs7tRM7QH/dOeHi8q5cfr0aLsbl7rouq+WVbKxfByGVDc2MVcWFhLd3qufepIZ04A987jqfQvnmspmbkjOpVlTa+NE171DdM0iGZOnHE5rTPOyrCskur1MVRWxTw3lwtC50oyt8ii+iw1ucOfqVCYPJ+f6KRdfTOXQZv4NbBLJrHSufb+cy7X6EBLdPuay8xhcUUbC4dsbUARlY8S3DbjHQuaGrfy28Sb+o+m2OrW1lG/exvFmVDl8yWDTKJ43dB5ozDBGFhYS3QJifJztYpA0uJDe2XT/szm/DluYW+oCXD+WEz3kdIwzDIZGdgJ41UGJPzSkOUmXt5DoFmj7lliWy4EL8+n5dqId5x435vpyflMKApw8hrKWkXzOAqpwTtmAurbdUltfMZFXzWaJrpDoUgTNCs34jsPXovK+upHknzXjH+48DDwcMx6ZnOZfRS+yYxneEnI4xmEGh7lziBmDI69ts+5DEhJdIdEtGsGoZrMW45tmXAIM74O38IE7j5jxSAgPh/DotDRLCtZeSYJlr7B3zDjMWSm0n8rjjQqzTt5t10h0hUS32Li0ioEDhnCmQS3GofRdbVjHeBvnJeBl4GU3XjJ42QJebpjBu/meI5dXs3UFjPQYI90ZiTMSYxQw0pydMAb0gh06xLZ7BW4kukKiS3Fv/OyD81XgfGBIgb29j91ZCLyN0QwswWm2Tl8DSwho9pBmM5Y6DLWQIW4MNWOIO4MNNnEYYjDUjSE4Q8zYHtidvi1Izkbk7Ep0hUS3n4QeBrTAFyzgTHdO6qWNN0q1GHkPZqdEV0h06Yf5vmVlnBzAWcDxGBWySo9oxilzGGA9n5kSXSHR7c9MqGXToI3TMM7EOc6MmKzSLd535/fAb5qHcNfQpbwKkfSok+gKiW5JCXA7R5tzrMOxwD5msnOnGO1rwK3u/PalpcybO5csPegcIdEVxYZajkdMrtfW73L/SJzP5mHAsWYcBxxuxr4lFp592OAx4IHQeKIxzQLNEiHRFXkjNZtFwNzcPy6tYuCgIYwO4SAzDnTnIDP2oB8UlHdYADxq8KgZj74X40kVnBFCotunXDOXZcBDuX8AJGsZ1NLCaIuxmzujDHb2jjzYUQbbFZiyduQLW8f/zXmh3XhlYBkvqkC4EBLdoiAnVg/m/q1Fopo9PGAnc7bF2NacbTC2BbbB2daNbXp0dNn5iI783aXAUoMl7vzbjJfceckCFoTOQtWlFUKiWxohiiaeB57/RPGuYgjDGNC2nEozBrR1pF8NMBiAEZixNDCWtgYsDT5mqcpNCiHRFT3xmDs6VqhrhRCoG7AQQgiJrhBCSHSFEEKiK4QQQqIrhBASXSGEEBJdIYSQ6AohhERXCCGERFcIISS6QgghJLpCCCHRFUIIia4QQgiJrhBCSHSFEEJIdIUQQqIrhBBCoiuEEBJdIYSQ6AohhJDoCiGERFcIIYREVwghJLpCCCHRFUIIIdEVQgiJrhBCCImuEEJIdIXoLu6YrCAkukL0AskkgRlbRaPeDJNFhURXiPWw/DVGRuYxwzayqJDoCrF+do7qiQx2kDmFRFeI9U/Ew4hOdSsS5/MpWVVIdIVY9ybal6J8PotxoqwqJLpCdMHl1WxjxoGRPqlJdIVEV4guKQ84PQ+e8zHJWgbJukKiK0QnksdQ5s63o35eM2It7XxTFhYSXSE60TKKb5tFl7mwRhbDdy+vVvqYkOgKAayM5X4vjy8xqMz4sSwtComYTCDoo7ACw7gTY1Q+X8eMfcaMZuG8J3lKVhfydAUlHFa4EeNQeicdLV0/luNkdSHRFSVJIs41Znylt17PjBjO7yaO5ShZX/Q1quokeo2LL6ZyaDO3YNEehNiAmgxtOBenMvxUoyEkuqJ/e7c1bIlxp8Fo+v70W2ZBMxfOnUtWIyMkuqJfcWkVAwcO5pseMMEoqJKL/wKuaEgzt8MJFkKiK4qYSeMYFbbzZTe+Y8aWBfxWn3X4X5xbUxne08gJia4oOCbGOTIbUrZyEgVsgjPMYLgbOxicCOxehB/tMYc/47yL8x+L8UGYZSmrgsJLGmfxuGaA6AllMoHYUEK4IwgY2tXtu8jv4gcZHITlPohD0Dm/x5lPAcSkBUoZE0IIIU9XkLfcq3kOgym9YNwLGnwhhBBCCCGEEEIIIYQQQgghhBBCCCGEEEIIIYQoPP4/IWKuJofRzdYAAAAASUVORK5CYII=";
+
+const DIAS = [
+{d:1,f:"Reel",p:"Transparência",t:"Apresentação e regras da casa",o:"Abrir o perfil com o diferencial e dar ao algoritmo o primeiro sinal do nicho.",
+g:`Antes de qualquer leitura, você precisa saber como eu trabalho.`,
+v:`Take único de 7 segundos: mãos embaralhando as cartas sobre uma toalha escura, vela acesa desfocada ao fundo. Câmera fixa, de cima. Sem fala. Gancho em texto na tela, letra branca com detalhe dourado. Música instrumental grave e lenta.`,
+l:`Sou a Andreza Montenaro, taróloga e magista. Atendo pelo WhatsApp, para todo o Brasil, a partir de Campos dos Goytacazes.
+
+Antes de você me procurar, deixo claras as regras da minha mesa:
+
+1. Toda consulta começa por uma leitura de tarô. Nenhum trabalho espiritual é feito sem leitura antes.
+2. O valor é combinado antes de começar. Sem cobrança extra no meio do caminho.
+3. Se as cartas não indicarem trabalho, eu digo. Mesmo que você tenha chegado querendo um.
+4. Tudo o que é dito na consulta fica entre nós.
+5. Atendo somente maiores de 18 anos.
+
+Leitura de tarô mostra tendência, energia e caminho. A decisão continua sendo sua.
+
+Segue o perfil para acompanhar como eu trabalho por dentro. E comenta de qual cidade você está lendo isto.`,
+c:`Seguir o perfil e comentar a cidade.`,
+st:["Foto da mesa de leitura com o texto: 'Perfil novo. Mesma mesa.'","Texto com as 5 regras da casa (vai virar o destaque 'Regras da casa')","Compartilhar o reel do dia","Enquete: 'Você já consultou o tarô?' Sim, várias vezes / Uma vez / Nunca","Caixinha: 'O que você gostaria de entender sobre o tarô?'"]},
+
+{d:2,f:"Carrossel",p:"Verdade sobre o oráculo",t:"O que o tarô responde",o:"Construir autoridade técnica e alinhar expectativa desde o início.",
+g:`O que o tarô responde, e o que nenhuma carta consegue responder`,
+v:`Capa com foto real das cartas abertas na mesa, luz baixa. Slides em fundo preto com texto branco e palavras-chave em dourado. Último slide com a foto da Andreza de costas embaralhando.`,
+s:["O que o tarô responde, e o que nenhuma carta consegue responder","O tarô lê energia, tendência e momento. Ele mostra para onde a situação caminha se nada mudar.","Ele responde bem a perguntas como: 'O que está travando a minha vida financeira?'","Ou: 'Qual é o momento atual da minha relação?'","Ele mostra sentimentos e intenções que estão em movimento agora.","O que nenhuma carta faz: decidir por você.","Nenhuma tiragem mostra data exata, número de loteria ou certeza absoluta.","Quem promete isso está vendendo outra coisa.","Uma boa leitura entrega clareza para você escolher com mais consciência.","Salva este post para lembrar antes da sua próxima consulta."],
+l:`Muita gente chega ao tarô esperando uma sentença: sim ou não, volta ou não volta, dia e hora. E sai frustrada quando a leitura entrega outra coisa.
+
+O tarô é um oráculo de leitura de energia. Ele mostra o momento, as forças envolvidas, as intenções em jogo e a tendência do caminho. Isso já é muito. É a diferença entre agir no escuro e agir sabendo o que está acontecendo.
+
+Livre-arbítrio existe. O seu e o das outras pessoas da situação. Por isso, na minha mesa, a leitura mostra o cenário e a tendência, e a decisão fica com você.
+
+Se você já recebeu uma previsão com data marcada que não se cumpriu, agora sabe por quê.
+
+Salva para reler e comenta qual pergunta você levaria para uma tiragem hoje.`,
+c:`Salvar e comentar a pergunta que levaria ao tarô.`,
+st:["Close de uma carta do baralho com a pergunta: 'Conhece esta carta?'","Compartilhar o carrossel com 'Leia antes de consultar'","Quiz: 'O tarô mostra data exata?' Sim / Não (resposta: não)","Texto: 'Leitura boa entrega clareza, e a decisão é sua'","Bastidor: café sendo preparado antes dos atendimentos"]},
+
+{d:3,f:"Estático",p:"Transparência",t:"Valor fechado",o:"Responder a objeção da cobrança surpresa logo na primeira semana.",
+g:`Valor combinado antes. Nenhuma cobrança surpresa depois.`,
+v:`Fundo preto, frase em duas linhas: a primeira em branco, a segunda em dourado. Embaixo, pequeno: "Regras da casa · Andreza Montenaro". Sem foto, para a frase pesar sozinha.`,
+l:`Uma das histórias que mais escuto de quem chega até mim: "paguei um valor, depois pediram mais para o material, depois mais para reforçar, depois mais porque o caso era grave".
+
+Esse tipo de experiência afasta as pessoas da espiritualidade e alimenta a desconfiança com toda a área.
+
+Na minha mesa funciona assim: a leitura tem valor fixo. Se a leitura indicar um trabalho, eu explico qual, por que, como será feito e quanto custa, tudo por escrito, antes de você decidir. O valor combinado é o valor final.
+
+Você pode recusar o trabalho e ficar só com a leitura. Sem insistência.
+
+Se você já passou por cobrança em cima de cobrança, conta aqui nos comentários. Falar disso ajuda outras pessoas a se protegerem.`,
+c:`Comentar a própria experiência e salvar.`,
+st:["Bom dia com a toalha de leitura estendida","Compartilhar o post do dia","Enquete: 'Já pagaram e pediram mais depois?' Sim / Não","Texto: como funciona o valor da leitura (sem citar preço, ou com o valor real se a Andreza preferir)","Link do WhatsApp: 'Pergunte o valor da leitura'"]},
+
+{d:4,f:"Reel",p:"Bastidores e ritual",t:"Preparo da mesa",o:"Mostrar método e cuidado, criando a estética da marca.",
+g:`Toda leitura começa igual: mesa limpa, vela acesa, pergunta bem feita.`,
+v:`Take único de 7 segundos: close na mão riscando um fósforo e acendendo uma vela branca sobre a mesa de leitura. Câmera fixa. Sem fala. Gancho em texto na tela. Música instrumental suave.`,
+l:`Antes de abrir o baralho para alguém, existe uma preparação. Ela leva poucos minutos e faz parte da leitura tanto quanto as cartas.
+
+A mesa é limpa, a toalha é estendida, a vela é acesa e o baralho é embaralhado com a pergunta do consulente em mente. Esse ritual serve para concentrar a atenção em uma única pessoa e uma única questão.
+
+A pergunta também é preparada. Uma pergunta vaga gera uma resposta vaga. Por isso, antes de tirar a primeira carta, eu ajudo você a formular o que realmente precisa saber.
+
+É esse cuidado que transforma a tiragem em orientação útil.
+
+Quer uma leitura com esse preparo? Me manda a palavra LEITURA no direct.`,
+c:`Enviar "LEITURA" no direct.`,
+st:["Vela acesa na mesa, vídeo de 5 segundos","Compartilhar o reel do dia","Pergunta: 'Qual pergunta você faria hoje às cartas?'","Texto: 'Pergunta vaga, resposta vaga'","Link do WhatsApp"]},
+
+{d:5,f:"Carrossel",p:"Amor com os pés no chão",t:"Como perguntar sobre relacionamento",o:"Gerar identificação no público de amor, o maior do nicho, sem promessa.",
+g:`5 perguntas sobre o seu relacionamento que o tarô responde bem`,
+v:`Capa com duas cartas de casal ou de taças lado a lado na toalha escura. Slides com cada pergunta em dourado entre aspas e uma linha de explicação em branco.`,
+s:["5 perguntas sobre o seu relacionamento que o tarô responde bem","'Qual é o momento atual da nossa relação?' Mostra a energia de agora, sem filtro.","'O que essa pessoa sente por mim neste momento?' Mostra o sentimento presente, que pode mudar.","'O que está atrapalhando a gente?' Aponta bloqueios: comunicação, terceiros, medo, orgulho.","'Qual é a tendência se eu mantiver a minha postura atual?' Mostra o caminho mais provável.","'O que eu preciso entender sobre mim nessa história?' Costuma ser a resposta mais importante.","Perguntas que rendem pouco: 'Que dia ele volta?' ou 'Vai dar certo com certeza?'","Data exata e certeza absoluta estão fora do alcance de qualquer oráculo honesto.","Uma pergunta bem feita vale mais do que dez tiragens repetidas.","Qual dessas você faria hoje? Comenta o número."],
+l:`A maioria das pessoas que me procura chega com uma pergunta sobre amor. E quase sempre a primeira pergunta é: "ele vai voltar?".
+
+Entendo a pergunta. Ela vem da ansiedade, de noites mal dormidas, de mensagens não respondidas. Só que ela é estreita demais para mostrar o que importa.
+
+Quando a pergunta muda para "qual é o momento da relação" ou "o que está bloqueando a gente", a leitura passa a mostrar sentimentos, intenções e obstáculos. É com essa informação que você decide se insiste, se espera ou se segue.
+
+Na consulta, a primeira parte é justamente esta: ajustar a pergunta. Isso já poupa tempo e dinheiro.
+
+Comenta o número da pergunta que você faria hoje.`,
+c:`Comentar o número da pergunta e salvar.`,
+st:["Duas taças de cartas sobre a mesa","Compartilhar o carrossel","Enquete: 'Sua pergunta hoje é sobre:' Amor / Dinheiro / Caminhos","Caixinha: 'Escreva sua pergunta, eu ajudo a deixá-la mais precisa' (responder sem expor ninguém)","Link do WhatsApp"]},
+
+{d:6,f:"Reel",p:"Sinais e ciclos",t:"Padrões que se repetem",o:"Atingir o público de abertura de caminhos pela identificação.",
+g:`Quando o mesmo problema volta pela terceira vez, a pergunta precisa mudar.`,
+v:`Take único de 7 segundos: café sendo coado ou servido numa xícara pela manhã, vapor subindo, baralho fechado ao lado. Câmera fixa, de lado. Sem fala. Gancho em texto na tela. Música calma.`,
+l:`Mais um emprego que não deu certo. Mais uma relação que terminou do mesmo jeito. Mais um mês em que o dinheiro some antes do fim.
+
+Quando uma situação se repete, a pergunta "por que comigo?" para de ajudar. A pergunta útil passa a ser: "qual é o padrão, e o que mantém esse ciclo girando?".
+
+Na leitura, eu olho para as duas camadas. A prática, que envolve escolhas, hábitos e pessoas próximas. E a energética, que aparece nas cartas como bloqueio, peso ou estagnação. Às vezes a resposta está numa delas, às vezes nas duas.
+
+Só depois desse diagnóstico faz sentido falar em abertura de caminhos. Sem leitura, qualquer trabalho é um tiro no escuro.
+
+Qual situação se repete na sua vida? Se preferir não comentar, me chama no direct.`,
+c:`Comentar ou chamar no direct.`,
+st:["Café da manhã com o baralho ao lado","Compartilhar o reel do dia","Enquete: 'Sente que algo se repete na sua vida?' Sim / Não sei","Texto: 'Primeiro o diagnóstico, depois o caminho'","Link do WhatsApp"]},
+
+{d:7,f:"Estático",p:"Consultas reais e decisão",t:"Depoimento sobre clareza",o:"Primeira prova social, focada em clareza e atendimento.",
+g:`"[Frase real de cliente sobre clareza ou sobre o atendimento]"
+Exemplo do tipo de frase a buscar: "Saí da leitura sabendo exatamente o que fazer."`,
+v:`Card preto com aspas grandes em dourado, a frase em branco, embaixo apenas "Cliente, [cidade]". Sem nome completo, sem foto e sem citar a outra pessoa da história. Somente depoimento real, com autorização por escrito (um print do WhatsApp com o "pode publicar" serve).`,
+l:`Quando uma cliente me escreve depois da leitura, o que mais me importa é saber se ela saiu com clareza.
+
+Este relato é de uma cliente de [cidade], atendida em [mês]. Ela chegou com uma dúvida sobre [tema geral: relacionamento, trabalho, decisão] e saiu da consulta sabendo qual era o próximo passo.
+
+Esse é o resultado que eu posso oferecer com honestidade em toda leitura: entender o cenário e decidir com consciência. O resto depende de muitas forças, inclusive das suas escolhas.
+
+Publico apenas relatos autorizados e sem identificar ninguém. O sigilo de quem senta à minha mesa vem antes de qualquer post.
+
+Se você também precisa de clareza sobre uma situação, manda LEITURA no direct.`,
+c:`Enviar "LEITURA" no direct.`,
+st:["Bastidor: anotações de uma leitura no caderno (sem dados visíveis)","Compartilhar o depoimento","Texto: 'Sigilo vem antes de qualquer post'","Enquete: 'O que você mais valoriza numa consulta?' Sinceridade / Rapidez / Sigilo","Link do WhatsApp"]},
+
+{d:8,f:"Reel",p:"Bastidores e ritual",t:"O pet na mesa de leitura",o:"Humanizar a marca com um elemento real e afetivo.",
+g:`Minha assistente de quatro patas acompanha todas as tiragens.`,
+v:`Take único de 7 segundos: o cachorro deitado ao lado da mesa (ou no colo) enquanto as mãos da Andreza organizam as cartas. Câmera fixa, na altura da mesa. Sem fala. Gancho em texto na tela. Música leve.`,
+l:`Esta é [nome do pet], presença certa em quase todos os meus atendimentos.
+
+Muita gente imagina a cartomante num ambiente escuro e distante. A minha mesa fica num lugar de casa, com café, vela, baralho e uma cachorra que escolhe sempre o mesmo canto para deitar.
+
+Animais são sensíveis à energia do ambiente. Quando a [nome do pet] fica tranquila do meu lado, eu sei que a mesa está em paz para receber a próxima pergunta.
+
+Atender de forma humana é parte da minha forma de trabalhar. Você é ouvido com calma, sem julgamento e sem pressa.
+
+Tem pet em casa? Manda nos comentários o nome do seu.`,
+c:`Comentar o nome do próprio pet.`,
+st:["Foto do pet ao lado da mesa","Compartilhar o reel do dia","Enquete: 'Cachorro ou gato?'","Pergunta: 'Seu pet sente a energia da casa?'","Link do WhatsApp"]},
+
+{d:9,f:"Carrossel",p:"Transparência",t:"Como escolher com segurança",o:"Gerar compartilhamento e posicionar a Andreza como referência ética.",
+g:`Como escolher uma cartomante com segurança: 7 sinais de alerta`,
+v:`Capa em fundo vinho com o título em branco e um ícone de alerta discreto em dourado. Slides numerados, um sinal por slide, texto curto. Sem citar nomes ou perfis.`,
+s:["Como escolher uma cartomante com segurança: 7 sinais de alerta","1. Promessa com prazo. 'Em poucos dias ele volta' é frase de venda, sem base no oráculo.","2. Valor que muda no meio do caminho. Material extra, reforço, 'o caso é grave'.","3. Medo como argumento. 'Tem um trabalho pesado contra você' antes mesmo de qualquer leitura.","4. Trabalho sem leitura. Sem diagnóstico, não há como saber o que fazer.","5. Pressão para decidir agora. Quem respeita o consulente dá tempo para pensar.","6. Pedido de dados que você não deveria dar, como senhas ou documentos.","7. Nenhuma explicação do processo. Você paga sem saber o que vai ser feito.","Na minha mesa: leitura primeiro, valor fechado antes, processo explicado e liberdade para dizer não.","Manda para alguém que está pensando em consultar."],
+l:`Espiritualidade séria existe, e quem trabalha com ela tem interesse em que as pessoas saibam reconhecer quando algo está errado.
+
+Os sinais deste carrossel aparecem com frequência nos relatos de quem chega até mim depois de uma experiência ruim. Pessoas que gastaram muito, ouviram promessas e ficaram com medo de procurar ajuda de novo.
+
+Consultar o tarô ou fazer um trabalho espiritual é uma escolha pessoal, e ela merece ser feita com segurança. Você tem direito de saber o que vai ser feito, quanto vai custar e o que esperar, antes de pagar qualquer valor.
+
+Salva para consultar e compartilha com quem está pensando em procurar uma cartomante. Pode evitar uma dor de cabeça.`,
+c:`Salvar e compartilhar.`,
+st:["Bom dia com a vela acesa","Compartilhar o carrossel com 'Salve antes de consultar'","Enquete: 'Você já passou por algum desses sinais?' Sim / Não","Texto: 'Regras da minha mesa' (link para o destaque)","Link do WhatsApp"]},
+
+{d:10,f:"Estático",p:"Verdade sobre o oráculo",t:"Tendência e livre-arbítrio",o:"Reforçar o posicionamento técnico e afastar o cliente que busca milagre.",
+g:`As cartas mostram a tendência. Quem decide o caminho é você.`,
+v:`Foto real de três cartas abertas em linha sobre a toalha escura, enquadradas de cima. Frase em branco na faixa inferior, "você" em dourado.`,
+l:`Essa frase resume como eu enxergo o tarô.
+
+Uma tiragem mostra o momento e a direção para onde as coisas tendem a ir. Ela não aprisiona ninguém num destino fechado. Quando você entende a tendência, ganha a chance de mudar de postura, de esperar, de agir ou de se proteger.
+
+É por isso que uma leitura pode trazer uma resposta difícil e, mesmo assim, ser útil. Saber que um caminho está fechado também é informação. Às vezes é a informação que faltava para você parar de gastar energia onde não há retorno.
+
+Prefiro entregar uma verdade que ajuda a decidir a uma promessa que mantém você esperando.
+
+Concorda? Comenta com um sim ou um não, e por quê.`,
+c:`Comentar sim ou não, com o motivo.`,
+st:["Três cartas abertas na mesa","Compartilhar o post do dia","Controle deslizante: 'O quanto você acredita em destino?'","Pergunta: 'Prefere uma verdade difícil ou uma promessa?'","Link do WhatsApp"]},
+
+{d:11,f:"Reel",p:"Amor com os pés no chão",t:"Ansiedade da espera",o:"Atingir o público de amor no momento de maior dor, sem explorar o medo.",
+g:`Ele visualizou e não respondeu. Antes de mandar outra mensagem, leia a legenda.`,
+v:`Take único de 7 segundos: mão escrevendo num caderno ao lado das cartas, a caneta parando no meio da frase. Câmera fixa, de cima. Sem fala. Gancho em texto na tela. Música lenta.`,
+l:`A visualização sem resposta é uma das situações que mais trazem gente para a minha mesa. E quase sempre a pessoa já mandou mais três mensagens antes de me procurar.
+
+Entendo o impulso. O silêncio do outro machuca e dá vontade de resolver na hora. Só que agir no auge da ansiedade costuma afastar ainda mais.
+
+Antes de escrever de novo, vale entender o momento. O que a outra pessoa está sentindo agora? Existe abertura para conversa ou existe um afastamento real? O que você ganha insistindo hoje?
+
+É isso que uma leitura mostra: o cenário, para você agir com mais calma e menos impulso.
+
+Se você está nessa situação agora, respira, guarda o celular por um momento e me manda LEITURA no direct.`,
+c:`Enviar "LEITURA" no direct.`,
+st:["Caderno com anotações (sem dados)","Compartilhar o reel do dia","Enquete: 'Você já mandou mensagem no impulso e se arrependeu?' Sim / Não","Texto: 'Antes de agir, entenda o momento'","Link do WhatsApp"]},
+
+{d:12,f:"Carrossel",p:"Sinais e ciclos",t:"Caminhos fechados",o:"Apresentar a abertura de caminhos com responsabilidade.",
+g:`Sente que seus caminhos estão fechados? Leia antes de concluir qualquer coisa.`,
+v:`Capa com foto de uma porta entreaberta ou de uma chave antiga sobre a toalha de leitura. Slides em preto com texto branco e palavras-chave em dourado.`,
+s:["Sente que seus caminhos estão fechados? Leia antes de concluir qualquer coisa.","Tudo travou ao mesmo tempo: trabalho, dinheiro, amor. A sensação é de peso.","Antes de pensar em causa espiritual, eu sempre olho o lado prático.","Dívidas acumuladas, rotina desgastada, pessoas que drenam a sua energia.","Esses fatores pesam e aparecem nas cartas também.","Em outros casos, a leitura mostra estagnação energética, sem explicação prática clara.","É aí que entra a abertura de caminhos: um ritual para remover bloqueios e renovar a energia.","Ela só é indicada depois da leitura, e nunca substitui as atitudes práticas.","Nenhum ritual sério promete prazo. Ele trabalha a energia, e você trabalha as escolhas.","Quer saber o que a sua leitura mostra? Manda CAMINHOS no direct."],
+l:`"Meus caminhos estão fechados" é uma das frases que mais escuto. E ela pode significar coisas muito diferentes.
+
+Para uma pessoa, é cansaço acumulado e escolhas que precisam mudar. Para outra, é uma estagnação que aparece com clareza nas cartas, mesmo com tudo em ordem do lado prático. Tratar as duas situações do mesmo jeito é um erro.
+
+Por isso a abertura de caminhos começa pela leitura. Ela mostra onde está o bloqueio e se o ritual é indicado para o seu caso. Quando é, eu explico como será feito, quanto custa e o que você também precisa fazer da sua parte.
+
+Esse equilíbrio entre espiritual e prático é o que torna o trabalho honesto.
+
+Salva este post e, se fizer sentido, manda CAMINHOS no direct.`,
+c:`Salvar e enviar "CAMINHOS" no direct.`,
+st:["Chave antiga sobre a toalha","Compartilhar o carrossel","Enquete: 'Qual área está mais travada?' Trabalho / Dinheiro / Amor","Texto: 'Primeiro a leitura, depois o ritual'","Link do WhatsApp"]},
+
+{d:13,f:"Reel",p:"Bastidores e ritual",t:"Energia da casa",o:"Mostrar rotina e criar hábito de acompanhar o perfil.",
+g:`Primeira coisa do dia: abrir a janela. Energia parada pesa na casa e no baralho.`,
+v:`Take único de 7 segundos: mão abrindo a cortina e a janela pela manhã, luz entrando no cômodo da mesa de leitura. Câmera fixa no fundo do cômodo. Sem fala. Gancho em texto na tela. Música suave.`,
+l:`Antes do primeiro atendimento, eu abro a janela. É um gesto simples, que faço há anos, e que diz muito sobre como enxergo a energia.
+
+Ambiente fechado acumula. Cheiro, poeira, tensão das conversas do dia anterior. Na tradição que sigo, o primeiro cuidado é deixar o ar circular e a luz entrar.
+
+Você pode fazer o mesmo em casa. Abrir as janelas pela manhã, tirar o que está acumulado, deixar o ambiente respirar. Sozinho resolve pouco, e já muda a forma como você começa o dia.
+
+A minha mesa só recebe uma leitura depois desse cuidado.
+
+Qual é o primeiro gesto do seu dia? Conta nos comentários.`,
+c:`Comentar o primeiro gesto do dia.`,
+st:["Janela aberta com luz da manhã","Compartilhar o reel do dia","Pergunta: 'Qual é o seu ritual da manhã?'","Dica: abrir as janelas antes do café","Link do WhatsApp"]},
+
+{d:14,f:"Estático",p:"Consultas reais e decisão",t:"Como funciona o atendimento",o:"Explicar o passo a passo da compra e reduzir dúvidas.",
+g:`Como funciona a sua leitura comigo, em 4 passos.`,
+v:`Arte em fundo preto com 4 passos numerados em dourado: 1. Você manda LEITURA no direct ou WhatsApp. 2. Combinamos o valor e o horário. 3. Faço a tiragem e envio a foto das cartas com a explicação. 4. Você tira as dúvidas sobre a leitura. Rodapé: "Somente maiores de 18 anos".`,
+l:`Para quem nunca consultou o tarô à distância, o processo costuma gerar dúvida. Então aqui está ele, sem segredo.
+
+Você me chama pelo direct ou pelo WhatsApp e conta o tema da sua pergunta. Combinamos o valor e o momento da leitura. Na hora marcada, preparo a mesa, faço a tiragem e envio a foto das cartas abertas junto com a explicação [em áudio ou texto, conforme a prática real da Andreza].
+
+Depois, você tem espaço para perguntar sobre o que foi lido. Se a leitura mostrar indicação de trabalho, eu explico com calma e você decide com tranquilidade, sem pressão.
+
+Atendo pessoas de todo o Brasil, sempre maiores de 18 anos, com sigilo total.
+
+Salva este post e me chama quando quiser começar.`,
+c:`Salvar e chamar no direct ou no WhatsApp.`,
+st:["Bom dia com a mesa pronta","Compartilhar o post do dia","Texto: 'A foto das cartas vai para você'","Caixinha: 'Dúvidas sobre como funciona?'","Link do WhatsApp"]},
+
+{d:15,f:"Reel",p:"Bastidores e ritual",t:"Ervas e paciência",o:"Reforçar o arquétipo do Mago com estética e cuidado.",
+g:`Alecrim, arruda e paciência. Nenhum ritual sério é feito com pressa.`,
+v:`Take único de 7 segundos: mãos separando ramos de alecrim e arruda e colocando num pote de vidro sobre a mesa. Câmera fixa, de lado. Sem fala. Gancho em texto na tela. Música instrumental.`,
+l:`Cada erva tem uma função na tradição que eu sigo. O alecrim é ligado à clareza e à proteção. A arruda, à limpeza do ambiente e das energias pesadas.
+
+Quando um ritual é indicado, a preparação começa muito antes da vela acesa. Escolher as ervas, respeitar o dia certo, preparar o espaço. É um trabalho de método, que não combina com pressa nem com promessa de prazo.
+
+Por isso desconfio de qualquer anúncio que garanta resultado em horas. A espiritualidade tem tempo próprio, e quem trabalha com ela com seriedade respeita esse tempo.
+
+Você usa alguma erva em casa? Conta qual nos comentários.`,
+c:`Comentar qual erva usa em casa.`,
+st:["Pote de ervas sobre a mesa","Compartilhar o reel do dia","Quiz: 'Qual erva é ligada à clareza?' Alecrim / Hortelã","Dica rápida: um ramo de alecrim perto da porta","Link do WhatsApp"]},
+
+{d:16,f:"Carrossel",p:"Amor com os pés no chão",t:"Consultar várias vezes a mesma pergunta",o:"Educar o público e diferenciar a Andreza de quem vende tiragem em excesso.",
+g:`Perguntou a mesma coisa para três cartomantes na mesma semana? Leia isto.`,
+v:`Capa com três baralhos lado a lado sobre a toalha. Slides em preto com frases curtas, a última em fundo vinho.`,
+s:["Perguntou a mesma coisa para três cartomantes na mesma semana? Leia isto.","A ansiedade pede uma resposta diferente a cada dia.","Só que a energia de uma situação raramente muda em 48 horas.","Repetir a pergunta gera respostas confusas, e a confusão aumenta a ansiedade.","E o gasto também aumenta, sem trazer mais clareza.","O que eu recomendo: uma leitura bem feita, com a pergunta certa.","Depois, tempo para a situação se mover. Na maioria dos casos, de 20 a 30 dias.","Se você me pedir uma nova leitura antes disso, eu vou dizer que é cedo.","Clareza vem de uma boa leitura, e a repetição só alimenta a ansiedade.","Já fez isso? Comenta 'já' sem medo de julgamento."],
+l:`Quando alguém está sofrendo por amor, é comum procurar várias cartomantes em poucos dias. Uma leitura não agradou, procura outra. A segunda trouxe dúvida, procura a terceira.
+
+Faço este post porque já recusei leituras para clientes que voltaram poucos dias depois com a mesma pergunta. Pode parecer estranho alguém recusar uma venda. Para mim, faz parte da transparência.
+
+A energia de uma situação precisa de tempo para se mover. Uma nova tiragem feita cedo demais costuma repetir a anterior ou trazer ruído, e isso só alimenta a angústia.
+
+Uma boa leitura, com a pergunta certa e com espaço para tirar as dúvidas, já entrega o que você precisa para agir. O resto é tempo.
+
+Se você se reconheceu, comenta "já". Ninguém aqui vai julgar.`,
+c:`Comentar "já" e salvar.`,
+st:["Três baralhos sobre a mesa","Compartilhar o carrossel","Enquete: 'Você já consultou várias vezes a mesma pergunta?' Sim / Não","Texto: 'Às vezes eu digo: ainda é cedo'","Link do WhatsApp"]},
+
+{d:17,f:"Estático",p:"Transparência",t:"Quando não há indicação de trabalho",o:"Fixar o diferencial mais forte da marca.",
+g:`Quando as cartas não indicam trabalho, eu digo. Mesmo que você tenha chegado querendo um.`,
+v:`Fundo vinho escuro, frase em branco em duas partes, a segunda em dourado. Pequeno, embaixo: "Regras da casa".`,
+l:`Essa é a regra que mais surpreende quem chega até mim.
+
+Muitas pessoas me procuram já decididas a fazer um trabalho. Ouviram falar, viram anúncio, alguém indicou. E às vezes a leitura mostra que o trabalho não é o melhor caminho naquele momento. Pode ser que a situação peça tempo. Pode ser que peça uma conversa. Pode ser que peça você seguir em frente.
+
+Nesses casos, eu digo. E você sai com a leitura, a orientação e o valor da consulta, sem nenhum acréscimo.
+
+Trabalho espiritual feito sem indicação desperdiça o seu dinheiro e desgasta a sua fé. Prefiro perder uma venda a perder a sua confiança.
+
+Se você valoriza esse tipo de honestidade, salva este post e manda para alguém que precisa ler.`,
+c:`Salvar e compartilhar.`,
+st:["Bom dia com o baralho fechado","Compartilhar o post do dia","Enquete: 'Você confiaria mais em quem diz não?' Sim / Talvez","Texto: 'A leitura vem antes de qualquer decisão'","Link do WhatsApp"]},
+
+{d:18,f:"Reel",p:"Verdade sobre o oráculo",t:"Limpeza do baralho",o:"Mostrar técnica e cuidado entre um atendimento e outro.",
+g:`O baralho também acumula energia. Por isso ele é limpo depois de cada consulta.`,
+v:`Take único de 7 segundos: mãos passando o maço de cartas sobre a fumaça de um incenso, devagar. Câmera fixa, de lado, fundo escuro. Sem fala. Gancho em texto na tela. Música grave e lenta.`,
+l:`Cada consulta traz uma história, e muitas delas chegam carregadas de dor, raiva ou medo.
+
+Na minha prática, o baralho é limpo depois de cada atendimento. Uso a fumaça de incenso ou de ervas e, de tempos em tempos, deixo as cartas descansarem embrulhadas no tecido. É uma forma de garantir que a próxima leitura comece neutra, sem a energia da anterior.
+
+Esse cuidado não aparece para o cliente, mas faz parte da seriedade do trabalho. Quem senta à minha mesa recebe um baralho preparado para a pergunta dele.
+
+Quer saber mais sobre como cuido das cartas? Deixa a sua dúvida aqui nos comentários.`,
+c:`Comentar uma dúvida sobre o cuidado com o baralho.`,
+st:["Fumaça de incenso sobre a mesa","Compartilhar o reel do dia","Quiz: 'O baralho precisa ser limpo?' Sim / Não","Texto curto com o passo a passo da limpeza","Link do WhatsApp"]},
+
+{d:19,f:"Carrossel",p:"Consultas reais e decisão",t:"O que você recebe numa leitura",o:"Tornar a leitura concreta e justificar o valor.",
+g:`O que você recebe numa leitura de tarô comigo`,
+v:`Capa com a foto de uma tiragem real aberta (sem nenhum dado do cliente). Slides com ícones dourados simples e uma frase por slide.`,
+s:["O que você recebe numa leitura de tarô comigo","Uma conversa inicial para ajustar a sua pergunta.","A tiragem feita na hora, com a mesa preparada para você.","A foto das cartas abertas, para você guardar.","A explicação de cada carta e da leitura completa [em áudio ou texto].","Espaço para perguntas sobre o que foi lido.","Orientação objetiva sobre o próximo passo.","Indicação honesta: se houver trabalho indicado, você recebe a explicação e o valor por escrito. Se não houver, eu digo.","Sigilo total sobre tudo o que for conversado.","Quer agendar a sua? Manda LEITURA no direct."],
+l:`Uma das formas de saber se um atendimento é sério é entender exatamente o que está incluído nele. Então aqui está o que acontece na minha leitura, do começo ao fim.
+
+Não existe tiragem genérica gravada para todo mundo. Cada leitura é feita para uma pessoa e uma pergunta, com a foto das cartas reais enviada para você.
+
+O valor da leitura cobre tudo o que está neste carrossel. Se depois você quiser seguir com algum trabalho, ele é apresentado à parte, com valor fechado, e a decisão é só sua.
+
+Se ficou alguma dúvida sobre o atendimento, deixa aqui nos comentários. Se já quer marcar, manda LEITURA no direct.`,
+c:`Enviar "LEITURA" no direct.`,
+st:["Foto de uma tiragem aberta (sem dados)","Compartilhar o carrossel","Texto: 'Cada leitura é feita para uma pessoa'","Enquete: 'Prefere a explicação em áudio ou texto?'","Link do WhatsApp"]},
+
+{d:20,f:"Reel",p:"Sinais e ciclos",t:"Sinais no cotidiano",o:"Gerar alcance com tema leve e reconhecível.",
+g:`Nem toda resposta chega na mesa. Algumas aparecem no caminho de casa.`,
+v:`Take único de 7 segundos: câmera na altura dos pés, caminhando por uma calçada de Campos dos Goytacazes no fim da tarde, folhas no chão. Sem fala. Gancho em texto na tela. Música calma.`,
+l:`Uma música que toca na hora exata. Um número que aparece várias vezes. Um encontro inesperado com alguém de quem você estava lembrando.
+
+Muita gente chama isso de coincidência. Na espiritualidade, chamamos de sinal. Sinais não substituem uma leitura, mas costumam confirmar ou anunciar o que está em movimento.
+
+O cuidado é não transformar tudo em sinal. Quando a ansiedade está alta, a gente passa a enxergar mensagens em tudo e se confunde ainda mais. Sinal verdadeiro costuma ser simples, repetido e chega quando você não está procurando.
+
+Qual foi o último sinal que você recebeu? Conta aqui.`,
+c:`Comentar o último sinal recebido.`,
+st:["Caminhada pela cidade, vídeo curto","Compartilhar o reel do dia","Pergunta: 'Qual foi o último sinal que você recebeu?'","Repost de uma resposta (sem identificar a pessoa, com permissão)","Link do WhatsApp"]},
+
+{d:21,f:"Estático",p:"Consultas reais e decisão",t:"Depoimento sobre transparência",o:"Segunda prova social, reforçando o diferencial.",
+g:`"[Frase real de cliente sobre a honestidade do atendimento]"
+Exemplo do tipo de frase a buscar: "Ela me disse que eu não precisava de trabalho. Foi a primeira vez que alguém foi sincero comigo."`,
+v:`Mesmo modelo do depoimento do dia 7, para formar série: fundo preto, aspas douradas, frase em branco, "Cliente, [cidade]". Somente depoimento real e autorizado, sem dados de terceiros.`,
+l:`Este relato representa bem o que eu defendo aqui.
+
+A cliente chegou querendo um trabalho para o amor. A leitura mostrou que a situação pedia outra coisa: tempo, distância e uma decisão que só ela podia tomar. Eu disse isso a ela, com todo o cuidado.
+
+[Ajustar a história para o caso real, sem detalhes que identifiquem ninguém.]
+
+Semanas depois, ela voltou para agradecer pela sinceridade. É esse tipo de relação que eu quero construir com cada pessoa que senta à minha mesa.
+
+Se você procura um atendimento em que a verdade vem antes da venda, manda LEITURA no direct.`,
+c:`Enviar "LEITURA" no direct.`,
+st:["Mesa recolhida após um atendimento","Compartilhar o depoimento","Caixinha: 'Clientes, contem como foi a sua leitura' (publicar só com autorização)","Texto: 'Verdade antes da venda'","Link do WhatsApp"]},
+
+{d:22,f:"Reel",p:"Bastidores e ritual",t:"Sigilo",o:"Responder à dor oculta da vergonha e do julgamento.",
+g:`Fim de atendimento. O que foi dito na mesa fica na mesa.`,
+v:`Take único de 7 segundos: mãos juntando as cartas, guardando na caixa e embrulhando no tecido. Câmera fixa, de cima. Sem fala. Gancho em texto na tela. Música lenta.`,
+l:`Muitas pessoas que me procuram nunca contaram para ninguém que consultam o tarô. Algumas têm medo do julgamento da família, outras da igreja, outras dos amigos.
+
+Entendo e respeito. Por isso, o sigilo é uma regra fixa da minha mesa. Nada do que é conversado é compartilhado. Nenhuma história é publicada sem autorização expressa, e mesmo com autorização eu nunca identifico ninguém.
+
+As conversas acontecem de forma privada pelo WhatsApp, e você decide o que quer contar.
+
+Buscar orientação espiritual é um direito seu. E você merece fazer isso com discrição.
+
+Se precisa conversar com segurança, manda LEITURA no direct.`,
+c:`Enviar "LEITURA" no direct.`,
+st:["Baralho embrulhado no tecido","Compartilhar o reel do dia","Texto: 'Sigilo é regra fixa'","Enquete: 'Você conta para alguém quando consulta o tarô?' Sim / Não","Link do WhatsApp"]},
+
+{d:23,f:"Carrossel",p:"Transparência",t:"Como funcionam os trabalhos",o:"Apresentar os trabalhos espirituais com responsabilidade e sem termos sensíveis.",
+g:`Trabalhos espirituais: o que eu faço, como faço e por que tudo começa pela leitura`,
+v:`Capa com velas e ervas sobre a mesa, luz baixa. Slides em preto e vinho, texto curto, sem imagens fortes. Nenhum termo sensível nos slides.`,
+s:["Trabalhos espirituais: o que eu faço, como faço e por que tudo começa pela leitura","Faço trabalhos de abertura de caminhos, de harmonização no amor e de proteção.","Todo trabalho começa por uma leitura. É ela que mostra se há indicação e qual é o caminho.","Quando há indicação, explico o ritual, o material e o prazo de execução.","O valor é fechado por escrito antes de começar.","O que eu não faço: prometer prazo de resultado ou garantir o retorno de alguém.","Um trabalho atua sobre energia. O livre-arbítrio de cada pessoa continua existindo.","Você recebe orientações do que fazer da sua parte durante o processo.","Se a leitura mostrar que o trabalho não é indicado, você fica com a orientação e sem nenhum custo extra.","Quer entender se há indicação para o seu caso? Manda LEITURA no direct."],
+l:`Trabalho espiritual é uma das áreas mais mal explicadas do nicho. Muita gente paga sem saber o que vai ser feito, por quanto tempo e com qual expectativa.
+
+Na minha mesa, cada etapa é explicada. A leitura vem primeiro. Se houver indicação, você recebe por escrito qual ritual será feito, como, em quanto tempo ele será executado e quanto custa. Esse valor não muda.
+
+Sou honesta sobre os limites. Um trabalho atua sobre a energia de uma situação, e o resultado depende de muitas forças, inclusive das escolhas de cada pessoa envolvida. Quem promete resultado certo está prometendo o que não pode cumprir.
+
+Os detalhes de cada trabalho são conversados no privado, com calma e sem pressão.
+
+Salva este post e manda LEITURA no direct quando quiser começar.`,
+c:`Salvar e enviar "LEITURA" no direct.`,
+st:["Velas e ervas sobre a mesa (imagem neutra)","Compartilhar o carrossel","Texto: 'Valor fechado por escrito'","Caixinha: 'Dúvidas sobre trabalhos espirituais?' (responder no privado quando a pergunta for pessoal)","Link do WhatsApp"]},
+
+{d:24,f:"Estático",p:"Verdade sobre o oráculo",t:"Fé, técnica e tempo",o:"Fixar o tom técnico e firme da marca.",
+g:`Fé, técnica e tempo. Oráculo sério trabalha com os três e nunca promete prazo.`,
+v:`Tipografia em três linhas: "Fé", "Técnica", "Tempo", em dourado, grandes. Frase complementar pequena em branco embaixo. Fundo preto.`,
+l:`Se eu tivesse que resumir o meu trabalho em três palavras, seriam estas.
+
+Fé, porque nenhuma prática espiritual existe sem ela, tanto da minha parte quanto da sua.
+
+Técnica, porque o tarô tem estrutura, simbologia e método. Leitura séria exige estudo, prática e responsabilidade com o que é dito.
+
+Tempo, porque a energia de uma situação se move no ritmo dela. Respeitar esse ritmo é o que separa a orientação honesta da promessa vazia.
+
+Atendimento espiritual baseado em fé e tradição oracular. Não substitui acompanhamento médico, psicológico ou jurídico.
+
+Qual das três palavras você sente que mais falta hoje na sua vida? Comenta aqui.`,
+c:`Comentar a palavra que mais falta.`,
+st:["Bom dia com a vela acesa","Compartilhar o post do dia","Enquete: 'Fé, técnica ou tempo?'","Texto: 'Respeitar o tempo também é técnica'","Link do WhatsApp"]},
+
+{d:25,f:"Reel",p:"Amor com os pés no chão",t:"A pergunta certa",o:"Reforçar a lógica da boa consulta e levar ao direct.",
+g:`Uma pergunta bem feita vale mais do que dez tiragens.`,
+v:`Take único de 7 segundos: mãos estendendo a toalha de leitura sobre a mesa e alisando o tecido. Câmera fixa, de cima. Sem fala. Gancho em texto na tela. Música instrumental.`,
+l:`A qualidade da leitura começa antes da primeira carta. Começa na pergunta.
+
+"Ele vai voltar?" pede uma resposta de sim ou não, que deixa de fora o mais importante. "O que essa pessoa sente hoje e qual é a tendência da relação?" abre espaço para entender o cenário completo.
+
+No começo de cada consulta, eu ajudo você a chegar nessa pergunta. É o momento em que muita gente percebe o que realmente quer saber, e às vezes a dúvida principal é sobre si mesma, mais do que sobre o outro.
+
+Se você tem uma pergunta e não sabe bem como formular, manda no direct. A gente ajusta junto antes de abrir o baralho.`,
+c:`Enviar a pergunta no direct.`,
+st:["Toalha sendo estendida, vídeo curto","Compartilhar o reel do dia","Caixinha: 'Me mande uma pergunta e eu mostro como deixá-la mais precisa' (sem expor ninguém)","Responder duas perguntas reformuladas","Link do WhatsApp"]},
+
+{d:26,f:"Carrossel",p:"Consultas reais e decisão",t:"Perguntas frequentes",o:"Derrubar as objeções finais antes da decisão.",
+g:`9 perguntas que chegam no meu direct antes da primeira leitura`,
+v:`Capa com a mesa de leitura e o título. Slides com a pergunta em dourado e a resposta em branco. Último slide com fundo vinho.`,
+s:["9 perguntas que chegam no meu direct antes da primeira leitura","'Leitura à distância funciona?' Sim. A tiragem é feita para você na hora, e você recebe a foto das cartas.","'Quanto tempo leva?' [Tempo real da leitura e prazo de envio.]","'Como eu pago?' [Formas de pagamento reais.]","'Precisa de foto ou nome completo da outra pessoa?' [Prática real da Andreza.]","'Tem resultado certo?' Nenhuma leitura ou trabalho espiritual tem resultado certo.","'Vou pagar mais alguma coisa depois?' Só se você escolher um trabalho, com valor combinado antes.","'Vocês atendem menores de idade?' Não. Atendo somente maiores de 18 anos.","'Alguém vai saber que eu consultei?' Não. Sigilo total.","Ficou outra dúvida? Deixa nos comentários ou manda LEITURA no direct."],
+l:`Antes da primeira consulta, as dúvidas são sempre parecidas. Reuni as mais comuns aqui para que você decida com todas as informações na mão.
+
+Duas respostas merecem atenção. A primeira: nenhuma leitura ou trabalho espiritual tem resultado certo. Quem afirma o contrário está prometendo o que não pode cumprir. A segunda: a leitura tem valor fixo, e qualquer outro serviço só acontece se você quiser, com valor combinado antes.
+
+Leitura de tarô e trabalhos espirituais são práticas de fé. Elas podem trazer clareza e direção, e não substituem acompanhamento médico, psicológico ou jurídico.
+
+Se ficou alguma pergunta fora da lista, deixa nos comentários. Respondo todas.`,
+c:`Comentar uma dúvida e salvar.`,
+st:["Bom dia com a mesa preparada","Compartilhar o carrossel","Caixinha: 'Qual sua dúvida antes da primeira leitura?'","Responder duas dúvidas em texto","Link do WhatsApp"]},
+
+{d:27,f:"Reel",p:"Consultas reais e decisão",t:"A primeira mensagem",o:"Converter seguidores aquecidos em conversas.",
+g:`Sua pergunta cabe numa mensagem. Manda a palavra LEITURA no direct.`,
+v:`Take único de 7 segundos: celular apoiado na mesa ao lado das cartas, uma mão digitando, tela desfocada. Câmera fixa, de lado. Sem fala. Gancho em texto na tela. Música leve.`,
+l:`Muita gente acompanha o perfil por semanas antes de mandar a primeira mensagem. Lê os posts, salva, pensa "um dia eu consulto".
+
+Se você está nesse lugar, saiba que a primeira mensagem é simples. Basta mandar LEITURA e, se quiser, uma frase sobre o tema: amor, dinheiro, trabalho ou caminhos. A partir daí eu explico o valor, combinamos o horário e você decide se quer seguir.
+
+Não existe compromisso na primeira conversa. E não existe insistência da minha parte se você decidir esperar.
+
+Quando estiver pronto, a mensagem está a um toque de distância.`,
+c:`Enviar "LEITURA" no direct.`,
+st:["Celular sobre a mesa, ao lado das cartas","Compartilhar o reel do dia","Texto: 'Manda só a palavra LEITURA'","Figurinha de link: WhatsApp","Horários disponíveis da semana"]},
+
+{d:28,f:"Estático",p:"Sinais e ciclos",t:"Escolha uma carta",o:"Gerar alto volume de comentários e preparar o conteúdo do dia seguinte.",
+g:`Escolha uma carta: 1, 2 ou 3. A mensagem de cada uma sai amanhã.`,
+v:`Foto de cima de três cartas viradas para baixo sobre a toalha escura, numeradas com pequenos cartões dourados 1, 2 e 3. Título em branco na parte superior.`,
+l:`Hoje a proposta é diferente. Olhe para as três cartas, respire e escolha a que chamar mais a sua atenção. Não pense muito: a primeira escolha costuma ser a mais sincera.
+
+Deixe o número nos comentários.
+
+Amanhã eu revelo as três cartas e a mensagem de cada uma para o momento de quem escolheu. É uma leitura coletiva, que traz uma energia geral. Para uma resposta sobre a sua situação específica, o caminho é a leitura individual.
+
+Comenta 1, 2 ou 3, e ativa as notificações para não perder a revelação.`,
+c:`Comentar 1, 2 ou 3.`,
+st:["As três cartas viradas, vídeo curto","Compartilhar o post do dia","Enquete: 'Qual carta você escolheu?' 1 / 2 / 3","Texto: 'Revelação amanhã no reel'","Link do WhatsApp"]},
+
+{d:29,f:"Reel",p:"Bastidores e ritual",t:"Revelação das cartas",o:"Entregar o prometido, fidelizar e gerar comentários.",
+g:`A mensagem das cartas 1, 2 e 3 está na legenda.`,
+v:`Take único de 7 segundos: fim do dia, mão apagando a vela com um abafador e a fumaça subindo sobre as três cartas já viradas para cima. Câmera fixa. Sem fala. Gancho em texto na tela. Música calma.`,
+l:`Como prometido, aqui está a mensagem de cada carta.
+
+Carta 1: [nome da carta real tirada]. [Mensagem curta, de duas ou três linhas, sobre o momento de quem escolheu esta carta, sem promessas.]
+
+Carta 2: [nome da carta real tirada]. [Mensagem curta.]
+
+Carta 3: [nome da carta real tirada]. [Mensagem curta.]
+
+Lembre que esta é uma leitura coletiva, com energia geral. Se a mensagem tocou em algo específico da sua vida e você quer entender melhor, a leitura individual mostra o cenário completo.
+
+Comenta qual carta você escolheu e se a mensagem fez sentido. E manda LEITURA no direct se quiser ir mais fundo.`,
+c:`Comentar se a mensagem fez sentido e enviar "LEITURA" no direct.`,
+st:["Cartas reveladas sobre a mesa","Compartilhar o reel com 'Veja a sua carta'","Enquete: 'A mensagem fez sentido?' Muito / Um pouco / Não","Repost de comentários (com permissão)","Link do WhatsApp"]},
+
+{d:30,f:"Carrossel",p:"Transparência",t:"Fechamento do mês",o:"Recapitular o posicionamento e converter.",
+g:`30 dias depois, você já sabe exatamente como eu trabalho.`,
+v:`Capa com a foto da mesa de leitura completa, luz de vela. Slides curtos, um compromisso por slide, ícone dourado. Último slide em fundo vinho com o CTA.`,
+s:["30 dias depois, você já sabe exatamente como eu trabalho.","Toda consulta começa pela leitura.","O valor é combinado antes. Sem cobrança surpresa.","Se não houver indicação de trabalho, eu digo.","Nenhuma promessa de prazo ou de resultado.","Sigilo total sobre o que é conversado.","Atendimento somente para maiores de 18 anos.","Uma leitura bem feita entrega clareza para você decidir.","Quando estiver pronto, manda LEITURA no direct. Eu explico tudo antes de começar."],
+l:`Nestas semanas, mostrei como funciona cada parte do meu trabalho: a preparação da mesa, a limpeza do baralho, o jeito de formular a pergunta, as regras do atendimento e os limites do que um oráculo pode oferecer.
+
+Fiz isso porque acredito que você merece escolher com informação. Num nicho em que tanta gente foi enganada, transparência é o mínimo.
+
+Se em algum momento um desses posts falou com você, o próximo passo é uma conversa. Sem compromisso, sem pressão, com valor combinado antes.
+
+Obrigada a quem acompanhou, comentou e salvou. Conta nos comentários qual post deste mês mais fez sentido para você.`,
+c:`Enviar "LEITURA" no direct e comentar o post favorito.`,
+st:["Agradecimento a quem acompanhou o mês","Compartilhar o carrossel","Enquete: 'Qual conteúdo você mais gostou?' Bastidores / Amor / Transparência","Convite para o Canal do WhatsApp","Link do WhatsApp: 'Agende sua leitura'"]}
+];
+
+const KEY = "cfpd_andreza_calendario_2026";
+let estado = {};
+try{ estado = JSON.parse(localStorage.getItem(KEY)) || {}; }catch(e){ estado = {}; }
+const salvar = () => { try{ localStorage.setItem(KEY, JSON.stringify(estado)); }catch(e){} };
+
+const esc = s => s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+const fmt = s => esc(s).replace(/\[([^\]]+)\]/g,'<mark>[$1]</mark>');
+
+function card(x){
+  const done = !!estado[x.d];
+  const slides = x.s ? `<div class="f"><div class="lb">Texto dos slides</div><div class="slides">${x.s.map(t=>`<div class="slide"><div>${fmt(t)}</div></div>`).join("")}</div></div>` : "";
+  const ganchoLb = x.f==="Carrossel" ? "Título do carrossel" : "Gancho na tela";
+  return `<article class="day${done?" done":""}" data-d="${x.d}" data-f="${x.f}">
+    <div class="dh">
+      <div class="dn"><div><small>DIA</small><b>${String(x.d).padStart(2,"0")}</b></div></div>
+      <div class="dt"><span class="fmt ${x.f}">${x.f}</span><span class="pl">${x.p}</span><h5>${esc(x.t)}<span class="chev">▼</span></h5></div>
+      <label class="ck" onclick="event.stopPropagation()"><span>Feito</span><input type="checkbox" ${done?"checked":""} aria-label="Marcar dia ${x.d} como feito"></label>
+    </div>
+    <div class="db">
+      <div class="f"><div class="lb">Objetivo estratégico</div><div class="tx">${fmt(x.o)}</div></div>
+      <div class="f"><div class="lb">${ganchoLb}</div><div class="hook tx">${fmt(x.g)}</div></div>
+      <div class="f"><div class="lb">Sugestão visual</div><div class="tx">${fmt(x.v)}</div></div>
+      ${slides}
+      <div class="f"><div class="lb">Legenda <button class="copy" data-copy="${x.d}">Copiar</button></div><div class="cap">${fmt(x.l)}</div></div>
+      <div class="f"><div class="lb">CTA</div><div class="cta">${fmt(x.c)}</div></div>
+      <div class="f"><div class="lb">Stories do dia (5)</div><ol class="st">${x.st.map(t=>`<li>${fmt(t)}</li>`).join("")}</ol></div>
+    </div>
+  </article>`;
+}
+
+function render(){
+  let html = "";
+  DIAS.forEach((x,i)=>{
+    if(i%7===0){ const w = Math.floor(i/7)+1; html += `<div class="week">${w<=4?"Semana "+w:"Fechamento"}</div>`; }
+    html += card(x);
+  });
+  document.getElementById("cal").innerHTML = html;
+}
+
+const ORDEM = ["nenhum","bronze","prata","ouro"];
+let ultimoNivel = null;
+function atualizar(silencioso){
+  const n = Object.values(estado).filter(Boolean).length;
+  const pct = n/30*100;
+  document.getElementById("cnt").textContent = n;
+  document.getElementById("bigBar").style.width = pct+"%";
+  document.getElementById("miniBar").style.width = pct+"%";
+  document.getElementById("miniTxt").textContent = n+"/30";
+  const seal = document.getElementById("seal"), ico = document.getElementById("sealIco"), txt = document.getElementById("sealTxt"), nx = document.getElementById("nextTxt"), mini = document.getElementById("miniSeal");
+  let nivel = "nenhum";
+  if(n>=30) nivel="ouro"; else if(n>=20) nivel="prata"; else if(n>=10) nivel="bronze";
+  seal.className = "seal" + (nivel!=="nenhum" ? " "+nivel : "");
+  const cores = {nenhum:"var(--line)",bronze:"var(--bronze)",prata:"var(--prata)",ouro:"var(--gold)"};
+  mini.style.background = cores[nivel];
+  if(nivel==="ouro"){ ico.textContent="★"; txt.textContent="Ouro"; nx.textContent="Calendário completo. 30 de 30 dias publicados."; }
+  else if(nivel==="prata"){ ico.textContent="✦"; txt.textContent="Prata"; nx.textContent=`Faltam ${30-n} dias para o selo ouro.`; }
+  else if(nivel==="bronze"){ ico.textContent="◆"; txt.textContent="Bronze"; nx.textContent=`Faltam ${20-n} dias para o selo prata.`; }
+  else { ico.textContent="◎"; txt.textContent="Sem selo"; nx.textContent=`Faltam ${10-n} dias para o selo bronze.`; }
+  if(!silencioso && ultimoNivel!==null && ORDEM.indexOf(nivel) > ORDEM.indexOf(ultimoNivel)){
+    toast(nivel==="ouro" ? "Selo OURO desbloqueado. Mês completo." : `Selo ${nivel.toUpperCase()} desbloqueado.`);
+  }
+  ultimoNivel = nivel;
+}
+
+function toast(m){ const t=document.getElementById("toast"); t.textContent=m; t.classList.add("show"); clearTimeout(t._h); t._h=setTimeout(()=>t.classList.remove("show"),2800); }
+
+let filtro = "all";
+function aplicarFiltro(){
+  document.querySelectorAll(".day").forEach(el=>{
+    const d = el.dataset.d, f = el.dataset.f;
+    const ok = filtro==="all" || f===filtro || (filtro==="pend" && !estado[d]);
+    el.style.display = ok ? "" : "none";
+  });
+  document.querySelectorAll(".week").forEach(w=>{
+    let el = w.nextElementSibling, vis=false;
+    while(el && !el.classList.contains("week")){ if(el.style.display!=="none") vis=true; el=el.nextElementSibling; }
+    w.style.display = vis ? "" : "none";
+  });
+}
+
+document.addEventListener("click", e=>{
+  const cp = e.target.closest(".copy");
+  if(cp){ e.stopPropagation(); const x = DIAS.find(d=>d.d==cp.dataset.copy); const txt = x.l;
+    const fallback = ()=>{ const ta=document.createElement("textarea"); ta.value=txt; document.body.appendChild(ta); ta.select(); try{document.execCommand("copy"); toast("Legenda copiada");}catch(_){} ta.remove(); };
+    if(navigator.clipboard){ navigator.clipboard.writeText(txt).then(()=>toast("Legenda copiada")).catch(fallback); } else fallback();
+    return; }
+  const h = e.target.closest(".dh");
+  if(h){ h.parentElement.classList.toggle("open"); return; }
+  const ch = e.target.closest("#filters .chip");
+  if(ch){ document.querySelectorAll("#filters .chip").forEach(c=>c.classList.remove("on")); ch.classList.add("on"); filtro = ch.dataset.f; aplicarFiltro(); }
+});
+document.addEventListener("change", e=>{
+  if(e.target.matches(".ck input")){
+    const art = e.target.closest(".day"); const d = art.dataset.d;
+    if(e.target.checked) estado[d] = true; else delete estado[d];
+    art.classList.toggle("done", e.target.checked);
+    salvar(); atualizar(false); if(filtro==="pend") aplicarFiltro();
+  }
+});
+document.getElementById("resetBtn").addEventListener("click", ()=>{
+  if(confirm("Zerar todo o progresso marcado no calendário?")){ estado={}; salvar(); render(); atualizar(true); aplicarFiltro(); toast("Progresso zerado"); }
+});
+
+if(LOGO_URL){ document.querySelectorAll(".cf-logo").forEach(el=>{ el.innerHTML = `<img src="${LOGO_URL}" alt="CF Performance Digital" style="height:${el.closest('footer')?112:38}px;width:auto;display:block">`; el.classList.add('logo-badge'); }); }
+
+render(); atualizar(true);
+</script>
+</body>
+</html>
