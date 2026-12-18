@@ -1,0 +1,1050 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bruxa das Rosas · Diagnóstico e Calendário de 30 dias · CF Performance Digital</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#09060F; --bg2:#100B19; --card:#160F22; --card2:#1D1430; --line:#2C2140;
+  --roxo:#8B3DFF; --roxo2:#B57BFF; --roxo3:#5B1FBF;
+  --ouro:#C9A23A; --txt:#F4EFFB; --muted:#A99CBD; --turq:#1FBFC0;
+  --ok:#3DDC97; --bronze:#C07A3E; --prata:#C9CFD8; --gold:#E7C25A;
+  --r:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--txt);font-family:Montserrat,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:15.5px;line-height:1.65;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(900px 500px at 85% -10%,rgba(139,61,255,.22),transparent 60%),radial-gradient(700px 400px at -10% 30%,rgba(91,31,191,.18),transparent 60%);z-index:0}
+a{color:var(--roxo2)}
+mark{background:rgba(231,194,90,.16);color:var(--gold);padding:0 4px;border-radius:4px}
+.topbar{position:fixed;top:0;left:0;right:0;height:64px;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:0 16px;background:rgba(9,6,15,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--txt)}
+.brand svg{width:54px;height:54px}
+.brand span{font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;line-height:1.2}
+.brand small{display:block;font-weight:500;color:var(--muted);letter-spacing:.06em;text-transform:none;font-size:11px}
+.mini{display:flex;align-items:center;gap:10px;font-weight:800;font-size:13px}
+.mini .bar{width:90px;height:8px;border-radius:9px;background:var(--line);overflow:hidden}
+.mini .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--roxo3),var(--roxo2));transition:width .4s}
+.mini .dot{width:22px;height:22px;border-radius:50%;background:var(--line);border:2px solid #3a2c52}
+main{position:relative;z-index:1;max-width:1040px;margin:0 auto;padding:88px 18px 40px}
+.hero{padding:28px 0 18px}
+.eyebrow{font-size:11.5px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--roxo2)}
+h1{font-size:clamp(30px,7vw,54px);line-height:1.04;font-weight:900;letter-spacing:-.02em;margin:10px 0 14px}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--roxo2),#E3D2FF);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);max-width:720px;font-size:16px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 6px}
+.chips a,.chip{font-size:12.5px;font-weight:700;padding:8px 13px;border-radius:99px;border:1px solid var(--line);background:var(--bg2);color:var(--txt);text-decoration:none;cursor:pointer;font-family:inherit}
+.chips a:hover,.chip:hover{border-color:var(--roxo)}
+.chip.on{background:var(--roxo);border-color:var(--roxo)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:22px 0 6px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.stat b{display:block;font-size:24px;font-weight:900}
+.stat span{font-size:12px;color:var(--muted)}
+section.part{margin-top:56px}
+.part-head{display:flex;align-items:baseline;gap:14px;margin-bottom:18px;border-bottom:1px solid var(--line);padding-bottom:14px}
+.part-head .n{white-space:nowrap;font-size:13px;font-weight:900;color:var(--roxo2);letter-spacing:.12em}
+h2{font-size:clamp(24px,5vw,34px);font-weight:900;letter-spacing:-.01em;line-height:1.15}
+h3{font-size:18px;font-weight:800;margin:28px 0 10px;display:flex;gap:10px;align-items:center}
+h3 .k{display:inline-grid;place-items:center;min-width:28px;height:28px;border-radius:8px;background:rgba(139,61,255,.18);color:var(--roxo2);font-size:13px;font-weight:900}
+h4{font-size:15px;font-weight:800;margin:0 0 6px}
+p+p{margin-top:10px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px}
+.box+.box{margin-top:12px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.grid2 .box+.box{margin-top:0}
+ul.clean{list-style:none}
+ul.clean li{position:relative;padding-left:20px;margin:8px 0}
+ul.clean li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:2px;background:var(--roxo)}
+.flag{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;border-radius:6px;margin-bottom:8px}
+.flag.r{background:rgba(255,92,122,.15);color:#FF8AA1}
+.flag.g{background:rgba(61,220,151,.13);color:var(--ok)}
+.flag.y{background:rgba(231,194,90,.14);color:var(--gold)}
+.crit{display:grid;gap:10px}
+.crit .box{border-left:3px solid #FF5C7A;margin-top:0}
+.crit .box.ok{border-left-color:var(--ok)}
+.quote{font-size:clamp(20px,4.4vw,28px);font-weight:800;line-height:1.3;padding:22px;border-radius:var(--r);background:linear-gradient(135deg,rgba(139,61,255,.25),rgba(91,31,191,.08));border:1px solid rgba(181,123,255,.35)}
+.bio{font-size:15px;background:#000;border:1px solid var(--line);border-radius:14px;padding:16px;white-space:pre-line;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.bio b{font-size:16px}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}
+.tbl th,.tbl td{text-align:left;padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl th{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+.obj{counter-reset:o}
+.obj .box{position:relative;padding-left:56px}
+.obj .box::before{counter-increment:o;content:counter(o);position:absolute;left:16px;top:16px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--roxo);font-weight:900;font-size:13px}
+.funil{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.funil .box{margin-top:0}
+.funil .box h4{color:var(--roxo2)}
+.prog{background:linear-gradient(135deg,#1A1029,#120B1D);border:1px solid var(--line);border-radius:20px;padding:20px;display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center}
+.seal{width:104px;height:104px;border-radius:50%;display:grid;place-items:center;text-align:center;font-weight:900;font-size:11px;letter-spacing:.1em;text-transform:uppercase;background:conic-gradient(#2c2140,#3a2c52,#2c2140);border:3px solid #3a2c52;color:var(--muted);transition:all .5s}
+.seal .ico{font-size:30px;display:block;line-height:1;margin-bottom:4px}
+.seal.bronze{background:radial-gradient(circle at 35% 30%,#F0B27A,#C07A3E 55%,#7A4516);border-color:#E3A066;color:#2A1404;box-shadow:0 0 30px rgba(192,122,62,.45)}
+.seal.prata{background:radial-gradient(circle at 35% 30%,#FFFFFF,#C9CFD8 55%,#7F8896);border-color:#E6EAF0;color:#1E222A;box-shadow:0 0 30px rgba(201,207,216,.45)}
+.seal.ouro{background:radial-gradient(circle at 35% 30%,#FFF1B8,#E7C25A 55%,#9B7412);border-color:#FFE28A;color:#2A1F00;box-shadow:0 0 40px rgba(231,194,90,.6)}
+.prog h4{font-size:13px;color:var(--muted);font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.prog .count{font-size:40px;font-weight:900;line-height:1.1}
+.prog .count small{font-size:18px;color:var(--muted)}
+.bigbar{height:14px;border-radius:99px;background:var(--line);overflow:hidden;margin:10px 0 8px}
+.bigbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--roxo3),var(--roxo),var(--roxo2));transition:width .5s}
+.marks{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);font-weight:700}
+.next{font-size:13.5px;margin-top:6px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 14px;align-items:center}
+.filters .sp{flex:1}
+.week{margin:26px 0 10px;font-size:12px;font-weight:900;letter-spacing:.18em;text-transform:uppercase;color:var(--roxo2)}
+.day{background:var(--card);border:1px solid var(--line);border-radius:var(--r);margin-bottom:10px;overflow:hidden;transition:border-color .2s,background .2s}
+.day.done{border-color:rgba(61,220,151,.45);background:linear-gradient(135deg,rgba(61,220,151,.07),var(--card) 40%)}
+.dh{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:14px;cursor:pointer;user-select:none}
+.dn{width:50px;height:50px;border-radius:12px;background:var(--card2);display:grid;place-items:center;text-align:center;line-height:1}
+.dn small{display:block;font-size:9px;font-weight:800;letter-spacing:.12em;color:var(--muted)}
+.dn b{font-size:20px;font-weight:900}
+.day.done .dn{background:rgba(61,220,151,.18)}
+.dt .fmt{display:inline-block;font-size:10.5px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;padding:2px 8px;border-radius:6px;margin-right:6px}
+.fmt.Reel{background:rgba(139,61,255,.22);color:var(--roxo2)}
+.fmt.Carrossel{background:rgba(231,194,90,.15);color:var(--gold)}
+.fmt.Estático{background:rgba(255,138,161,.14);color:#FF9DB0}
+.dt .pl{font-size:11.5px;color:var(--muted);font-weight:600}
+.dt h5{font-size:14.5px;font-weight:800;line-height:1.35;margin-top:4px}
+.ck{display:flex;align-items:center;gap:6px;font-size:11px;font-weight:800;color:var(--muted);cursor:pointer;padding:6px}
+.ck input{appearance:none;-webkit-appearance:none;width:28px;height:28px;border-radius:9px;border:2px solid #4a3a66;background:var(--bg2);display:grid;place-items:center;cursor:pointer;transition:all .2s}
+.ck input:checked{background:var(--ok);border-color:var(--ok)}
+.ck input:checked::after{content:"";width:8px;height:14px;border:solid #06240F;border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-2px)}
+.db{display:none;padding:4px 16px 18px;border-top:1px solid var(--line)}
+.day.open .db{display:block}
+.chev{transition:transform .25s;color:var(--muted);font-size:12px;margin-left:6px;display:inline-block}
+.day.open .chev{transform:rotate(180deg)}
+.f{margin-top:14px}
+.f .lb{font-size:10.5px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--roxo2);margin-bottom:4px}
+.f .tx{white-space:pre-line}
+.hook{font-size:17px;font-weight:800;padding:14px;border-radius:12px;background:#000;border:1px dashed #4a3a66}
+.slides{display:grid;gap:8px;counter-reset:s}
+.slide{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.slide::before{counter-increment:s;content:counter(s);font-size:11px;font-weight:900;color:var(--gold);background:rgba(231,194,90,.14);border-radius:6px;padding:2px 7px;margin-top:2px}
+.cap{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:14px;white-space:pre-line}
+.copy{float:right;font-size:11px;font-weight:800;border:1px solid var(--line);background:var(--card2);color:var(--txt);border-radius:8px;padding:5px 10px;cursor:pointer;font-family:inherit}
+.copy:hover{border-color:var(--roxo)}
+ol.st{padding-left:20px}
+ol.st li{margin:5px 0}
+.cta{background:rgba(139,61,255,.14);border:1px solid rgba(139,61,255,.4);border-radius:12px;padding:12px 14px;font-weight:700}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(160%);background:var(--card2);border:1px solid var(--roxo);padding:12px 18px;border-radius:14px;font-weight:800;z-index:80;transition:transform .35s;box-shadow:0 10px 40px rgba(0,0,0,.5);max-width:90vw;text-align:center}
+.toast.show{transform:translateX(-50%) translateY(0)}
+.reset{background:none;border:none;color:var(--muted);font-size:12px;text-decoration:underline;cursor:pointer;font-family:inherit}
+.meta{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.meta .box{margin-top:0}
+.meta .box b{display:block;font-size:26px;font-weight:900;color:var(--roxo2);line-height:1.15}
+.meta .box span{font-size:13px;color:var(--muted)}
+footer{position:relative;z-index:1;border-top:1px solid var(--line);margin-top:70px;padding:40px 18px 50px;text-align:center}
+footer svg{width:120px;height:120px;display:block;margin:0 auto 12px}
+footer p{color:var(--muted);font-size:13.5px}
+footer a{color:var(--ouro);font-weight:800;text-decoration:none}
+@media (max-width:760px){
+  body{font-size:15px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid2,.funil,.meta{grid-template-columns:1fr}
+  .prog{grid-template-columns:1fr;justify-items:center;text-align:center}
+  .prog .wrapbar{width:100%}
+  .brand span{display:none}
+  .mini .bar{width:60px}
+  .dh{gap:10px;padding:12px}
+  .dn{width:44px;height:44px}
+  .ck span{display:none}
+}
+@media print{.topbar,.filters,.copy{display:none}.db{display:block}}
+.logo-badge{background:#F6F0E2;border-radius:12px;padding:5px;display:inline-flex!important;align-items:center;justify-content:center;box-shadow:0 0 0 1px rgba(201,162,58,.4)}
+footer .logo-badge{border-radius:50%;width:160px;height:160px;padding:0;margin:0 auto 14px}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="cf-logo" viewBox="0 0 200 200">
+    <defs><path id="cf-arc" d="M30,92 A72,72 0 0 1 166,132"/></defs>
+    <text font-family="Montserrat,Arial,sans-serif" font-size="11.5" font-weight="500" letter-spacing="5.2" fill="currentColor"><textPath href="#cf-arc">PERFORMANCE DIGITAL</textPath></text>
+    <text x="22" y="152" font-family="'Cormorant Garamond',Didot,Georgia,serif" font-size="124" font-weight="500" fill="currentColor">C</text>
+    <text x="74" y="170" font-family="'Cormorant Garamond',Didot,Georgia,serif" font-size="124" font-weight="500" fill="currentColor">F</text>
+  </symbol>
+</svg>
+
+<header class="topbar">
+  <a class="brand" href="#topo" aria-label="CF Performance Digital">
+    <span class="cf-logo" style="color:var(--ouro);display:inline-flex"><svg><use href="#cf-logo"/></svg></span>
+    <span>CF Performance<small>Plano Bruxa das Rosas</small></span>
+  </a>
+  <div class="mini" title="Progresso do calendário">
+    <a href="#calendario" style="color:inherit;text-decoration:none;display:flex;align-items:center;gap:10px">
+      <span class="bar"><i id="miniBar"></i></span><span id="miniTxt">0/30</span><span class="dot" id="miniSeal"></span>
+    </a>
+  </div>
+</header>
+
+<main id="topo">
+
+<div class="hero">
+  <div class="eyebrow">Diagnóstico estratégico + calendário de 30 dias · 2026</div>
+  <h1>Bruxa das Rosas:<br><em>de perfil que só as conhecidas seguem a referência em tarô sem rodeio.</em></h1>
+  <p class="lead">O perfil já tem o que muita bruxa nunca vai ter: rosto marcante, estética de altar forte, mais de 3.000 atendimentos e uma voz afiada. Falta transformar isso num perfil que uma desconhecida entende em três segundos. Este plano começa na semana da virada, o maior pico de procura do nicho, e segue por janeiro. Marque cada dia concluído: o progresso fica salvo neste aparelho e o selo evolui de bronze para prata e ouro.</p>
+  <div class="stats">
+    <div class="stat"><b>64</b><span>seguidores</span></div>
+    <div class="stat"><b>36</b><span>publicações</span></div>
+    <div class="stat"><b>~190</b><span>views médias por reel</span></div>
+    <div class="stat"><b>2.319</b><span>views no melhor reel</span></div>
+  </div>
+  <nav class="chips">
+    <a href="#diagnostico">1 · Diagnóstico</a>
+    <a href="#posicionamento">2 · Posicionamento</a>
+    <a href="#editorial">3 · Linha editorial</a>
+    <a href="#alcance">Alcance e segurança</a>
+    <a href="#calendario">4 · Calendário</a>
+    <a href="#meta">Meta do mês</a>
+  </nav>
+</div>
+
+<!-- PARTE 1 -->
+<section class="part" id="diagnostico">
+  <div class="part-head"><span class="n">PARTE 1</span><h2>Diagnóstico brutal do perfil</h2></div>
+
+  <h3><span class="k">1</span>Posicionamento atual</h3>
+  <div class="box">
+    <p>O nome do perfil acerta: "Bruxa das Rosas | Tarot e Magia" diz o que ela faz e entra na busca. A bio tem um dado forte (+3.000 atendimentos) e uma promessa boa ("Tarot pra te devolver o comando da sua vida"). Até aqui, o perfil está acima da média do nicho.</p>
+    <p>O problema começa no grid. Ele mistura quatro linguagens que não conversam entre si: selfies falando para a câmera em quarto claro, cenas de vela e altar à meia-luz, conteúdo de entidade (Rosa Caveira) e entretenimento com celebridade (a série sobre a alma gêmea do Gustavo Lima). Quem chega sem conhecer a Bruxa das Rosas vê uma pessoa simpática que joga tarô, sem entender qual problema ela resolve.</p>
+    <p><strong>A distância entre briefing e Instagram:</strong> o briefing diz que o negócio é jogo de tarô sobre ex e amor (R$ 150) e trabalhos Hoodoo (R$ 450), para mulheres que buscam direção e não brigam por preço. No grid, o ex quase não aparece, o Hoodoo aparece em poucas cenas de vela sem explicação e a estética clara das selfies puxa o perfil para baixo, longe do premium que esse público paga. Os 3.000 atendimentos estão na bio, mas o grid não mostra essa experiência.</p>
+  </div>
+
+  <h3><span class="k">2</span>Pontos críticos de bloqueio</h3>
+  <div class="crit">
+    <div class="box"><span class="flag r">Crítico</span><h4>Alcance travado na bolha</h4><p>Sem contar o reel que viralizou, a média é de cerca de 190 visualizações por reel, para um perfil de 64 seguidores. O conteúdo fala com quem já conhece a Bruxa das Rosas: histórias pessoais, entidade, piada interna. Para uma desconhecida, falta o motivo para parar de rolar no primeiro segundo.</p></div>
+    <div class="box"><span class="flag r">Crítico</span><h4>O viral mostra o caminho e também o risco</h4><p>"Como se vingar de quem faz um inferno na sua vida usando o Tarot" teve 2.319 visualizações, cerca de 12 vezes a média. Funcionou por juntar provocação e uma promessa prática ("usando o tarot"). Só que vingança é um tema que gera denúncia e afasta a cliente premium. O formato do gancho fica, o tema sai.</p></div>
+    <div class="box"><span class="flag r">Crítico</span><h4>Posts com promessa sobre outra pessoa</h4><p>"Feitiço da Paixão: para fazer o ser amado..." e "Vai namorar comigo sim" prometem controlar o sentimento de alguém. Esse tipo de frase está entre as que mais geram denúncia no nicho e atrai a cliente que quer milagre com prazo, a mais difícil de atender e a que mais reclama depois.</p></div>
+    <div class="box"><span class="flag r">Crítico</span><h4>@ com "ss" no final</h4><p>Quem ouve "Bruxa das Rosas" digita com um "s" só e cai em outro perfil ou em nada. Para quem chega por indicação, que é a principal fonte de clientes hoje, esse detalhe custa seguidores. Se @bruxadasrosas estiver ocupado, opções como @bruxadasrosas.tarot ou @abruxadasrosas resolvem.</p></div>
+    <div class="box"><span class="flag r">Crítico</span><h4>Linktree no lugar do WhatsApp</h4><p>A cliente clica, cai numa página com botões, escolhe e só então chega à conversa. Cada clique a mais perde gente. Para uma operação que vende pelo WhatsApp, o link deve abrir a conversa direto, com mensagem pronta.</p></div>
+    <div class="box"><span class="flag y">Atenção</span><h4>Oferta sazonal abrindo a bio</h4><p>O Combo da virada faz sentido agora, mas ocupa a primeira linha, que deveria dizer quem ela é. Depois da virada, essa linha vira texto vencido. Abaixo, há duas bios: uma para a campanha e outra para depois.</p></div>
+    <div class="box"><span class="flag y">Atenção</span><h4>+3.000 atendimentos com 64 seguidores</h4><p>Para quem não conhece, os números parecem não bater. A explicação existe (os atendimentos vieram de indicação e do perfil anterior, como mostra o destaque "Perfil Novo"), mas ninguém vai procurar por ela. Os feedbacks precisam ir para o feed, para provar o número.</p></div>
+    <div class="box"><span class="flag y">Atenção</span><h4>Celebridade atrai curiosa, e curiosa não compra</h4><p>A série sobre o Gustavo Lima prende quem gosta de fofoca. Essa pessoa assiste, ri e vai embora. Ela também expõe o perfil a denúncias de fãs. O formato de série é ótimo e vale manter com outros temas.</p></div>
+    <div class="box"><span class="flag y">Atenção</span><h4>Destaques com nome de bastidor</h4><p>"Perfil Novo" conta uma história que só interessa a quem já conhecia. "Mandala" traz um ano no título e envelhece em janeiro. Sugestão de ordem: Comece aqui, Jogos, Hoodoo (o atual Catálogo), Feedback, Mandala do ano.</p></div>
+    <div class="box ok"><span class="flag g">Ponto forte</span><h4>Marca pessoal visual</h4><p>Cabelo escuro, franja, batom vermelho, tatuagens, rosas, velas: é uma identidade que se reconhece de longe. As cenas de altar à meia-luz são as imagens mais fortes do grid e devem virar o padrão.</p></div>
+    <div class="box ok"><span class="flag g">Ponto forte</span><h4>Voz definida</h4><p>"Conselheira com a língua afiada e sem rodeios" é um tom raro num nicho que costuma ser açucarado ou sombrio demais. É esse tom que vai fazer desconhecidas comentarem e compartilharem.</p></div>
+    <div class="box ok"><span class="flag g">Ponto forte</span><h4>Ticket bom e experiência real</h4><p>R$ 150 no tarô e R$ 450 no Hoodoo, com 3.000 atendimentos, para um público que não decide por preço. Não há nada a baixar. Falta só mostrar o valor.</p></div>
+  </div>
+
+  <h3><span class="k">3</span>Dores visíveis do público</h3>
+  <div class="box"><ul class="clean">
+    <li>"Meu ex volta?" e "ele está com outra?"</li>
+    <li>"Por que eu sempre atraio o mesmo tipo de homem?"</li>
+    <li>"Ele visualiza, some e depois aparece. O que eu faço?"</li>
+    <li>"Minha vida não anda: trabalho, dinheiro, nada destrava."</li>
+    <li>"O que o ano novo reserva pra mim?"</li>
+  </ul></div>
+
+  <h3><span class="k">4</span>Dores ocultas do público</h3>
+  <div class="box"><ul class="clean">
+    <li><strong>Vergonha de ainda pensar no ex:</strong> as amigas já cansaram do assunto e ela finge que superou.</li>
+    <li><strong>Medo de ficar sozinha:</strong> mais forte nas festas de fim de ano, com a família perguntando.</li>
+    <li><strong>Sensação de ter perdido tempo:</strong> anos numa relação ou num emprego que não andou.</li>
+    <li><strong>Cansaço de conselho que passa a mão na cabeça:</strong> ela quer alguém que fale a real.</li>
+    <li><strong>Medo de golpe:</strong> já ouviu histórias de trabalhos caros que viraram cobrança atrás de cobrança.</li>
+  </ul></div>
+
+  <div class="grid2" style="margin-top:12px">
+    <div>
+      <h3><span class="k">5</span>Desejos emocionais</h3>
+      <div class="box"><ul class="clean">
+        <li>Recuperar o comando da própria vida (a promessa da bio).</li>
+        <li>Sentir-se poderosa e magnética, longe do papel de quem espera.</li>
+        <li>Ouvir a verdade de alguém que não tem medo de falar.</li>
+        <li>Fazer parte de um círculo de mulheres que se cuidam com magia.</li>
+      </ul></div>
+    </div>
+    <div>
+      <h3><span class="k">6</span>Desejos práticos</h3>
+      <div class="box"><ul class="clean">
+        <li>Uma resposta direta: insistir ou virar a página.</li>
+        <li>Entender o que a outra pessoa sente agora.</li>
+        <li>Abrir caminho no trabalho e no dinheiro.</li>
+        <li>Saber o que esperar de cada mês do ano (Mandala).</li>
+        <li>Rituais simples para fazer em casa.</li>
+      </ul></div>
+    </div>
+  </div>
+
+  <h3><span class="k">7</span>As 5 objeções que seguram a decisão</h3>
+  <div class="obj">
+    <div class="box"><h4>"Vai aparecer cobrança extra depois?"</h4><p>Lógica: o nicho tem fama de valor que cresce no meio do trabalho. Resposta de conteúdo: valor fechado antes, dito em público e repetido.</p></div>
+    <div class="box"><h4>"Hoodoo? Nunca ouvi falar."</h4><p>Lógica: ninguém compra o que não entende, ainda mais por R$ 450. Resposta: explicar a tradição, os rituais e o que cada trabalho faz, em linguagem simples.</p></div>
+    <div class="box"><h4>"Já fiz trabalho e não deu em nada."</h4><p>Lógica: a cliente comprou uma promessa com prazo e se frustrou. Resposta: mostrar o que um trabalho pode e não pode fazer, sem promessa de prazo nem de resultado.</p></div>
+    <div class="box"><h4>"Funciona online?"</h4><p>Lógica: a pessoa imagina que precisa estar presente. Resposta: mostrar como o jogo e o ritual acontecem à distância, com foto da tiragem e registro do ritual.</p></div>
+    <div class="box"><h4>"E se ela me falar o que eu não quero ouvir?"</h4><p>Lógica: a língua afiada atrai, mas também assusta. Resposta: mostrar que a franqueza mira a situação, nunca a cliente, e vem sempre com um caminho.</p></div>
+  </div>
+
+  <h3><span class="k">8</span>Oportunidade de mercado</h3>
+  <div class="box">
+    <p>O Hoodoo ainda é pouco explicado em português. Quem ensinar primeiro, com clareza e estética, ocupa a referência do tema no Instagram brasileiro. Somado a isso, quase ninguém no nicho fala com franqueza e humor ao mesmo tempo. A Bruxa das Rosas pode ser a amiga bruxa que fala a real, com técnica e uma estética que dá vontade de pagar.</p>
+    <p>O momento ajuda: virada de ano e janeiro são o maior pico de procura por tarô, rituais e planejamento espiritual. O Combo da virada e a Mandala do ano já existem. Falta o conteúdo que leva as pessoas até eles.</p>
+  </div>
+</section>
+
+<!-- PARTE 2 -->
+<section class="part" id="posicionamento">
+  <div class="part-head"><span class="n">PARTE 2</span><h2>Posicionamento de marca</h2></div>
+
+  <h3><span class="k">1</span>Território de marca</h3>
+  <div class="box">
+    <p><strong>Nome comercial único: Bruxa das Rosas.</strong> O mesmo nome no @, no WhatsApp Business, na marca d'água dos vídeos e nas artes. Ajustar o @ para uma versão sem o "ss" duplicado (conferir a disponibilidade e trocar uma única vez).</p>
+    <p><strong>Território: tarô sem rodeio e Hoodoo explicado.</strong> A bruxa que fala o que as amigas não têm coragem de falar e que explica o ritual antes de cobrar por ele. A rosa resume a marca: bonita, perfumada e com espinho.</p>
+    <p>Identidade visual: manter preto, vermelho rosa e luz de vela. Gravar tudo à meia-luz ou com luz quente. As selfies em ambiente claro saem do feed e vão para os stories.</p>
+  </div>
+
+  <h3><span class="k">2</span>Nova bio estratégica</h3>
+  <div class="grid2">
+    <div class="bio"><b>Bruxa das Rosas 🌹 | Tarot e Magia</b>
+<span style="color:#A8A8A8">Criador(a) de conteúdo digital</span>
+Tarô sem rodeio pra quem cansou de esperar
+Hoodoo com ritual explicado e valor fechado
++3.000 atendimentos · online para todo o Brasil
+🌹 Combo da virada aberto até [data] 👇
+<span style="color:#9fc3ff">wa.me/…</span></div>
+    <div class="bio"><b>Bruxa das Rosas 🌹 | Tarot e Magia</b>
+<span style="color:#A8A8A8">Criador(a) de conteúdo digital</span>
+Tarô sem rodeio pra quem cansou de esperar
+Hoodoo com ritual explicado e valor fechado
++3.000 atendimentos · online para todo o Brasil
+👇 Agende seu jogo pelo WhatsApp
+<span style="color:#9fc3ff">wa.me/…</span></div>
+  </div>
+  <div class="box" style="margin-top:12px"><p><strong>À esquerda, a bio da campanha da virada. À direita, a bio a partir de janeiro.</strong> Quem a Bruxa das Rosas é vem primeiro, e a oferta fica na última linha. "Cansou de esperar" fala direto com a mulher que espera o ex, a mensagem ou a mudança. O link leva direto ao WhatsApp, sem Linktree.</p></div>
+
+  <h3><span class="k">3</span>Esteira de oferta (viável hoje, escalável depois)</h3>
+  <div class="tblwrap"><table class="tbl">
+    <tr><th>Degrau</th><th>Oferta</th><th>Papel</th></tr>
+    <tr><td><b>Gratuito</b></td><td>Conselho das cartas da semana (stories) e Canal no WhatsApp</td><td>Criar hábito e guardar o público fora do Instagram.</td></tr>
+    <tr><td><b>Entrada</b></td><td>Jogo de tarô: ex, amor ou direção (ticket atual R$ 150)</td><td>Produto principal e porta de entrada para tudo.</td></tr>
+    <tr><td><b>Sazonal</b></td><td>Combo da virada (3 trabalhos Hoodoo) e Mandala do ano</td><td>Aproveitar o pico de dezembro e janeiro com tickets maiores.</td></tr>
+    <tr><td><b>Trabalhos</b></td><td>Trabalhos Hoodoo: abertura de caminhos, prosperidade, adoçamento (ticket atual R$ 450)</td><td>Contratados direto ou depois do jogo, com valor fechado e o ritual explicado por escrito.</td></tr>
+    <tr><td><b>Recorrência</b></td><td>Acompanhamento mensal: um jogo por mês com orientação de ritual</td><td>Receita previsível de quem já confia.</td></tr>
+  </table></div>
+
+  <h3><span class="k">4</span>Arquétipos</h3>
+  <div class="grid2">
+    <div class="box"><span class="flag g">Principal</span><h4>Fora da lei</h4><p>Quebra a ilusão e fala o que ninguém fala. Na prática: ganchos provocativos, humor ácido sobre situações que toda mulher já viveu, coragem para dizer "vira a página". A língua afiada mira a situação, nunca a cliente.</p></div>
+    <div class="box"><span class="flag y">Secundário</span><h4>Mago</h4><p>Transforma pelo ritual. Na prática: altar, velas, rosas, pote de mel, Hoodoo explicado passo a passo. É o lado que justifica o ticket de R$ 450 e dá ao perfil a estética premium.</p></div>
+  </div>
+
+  <h3><span class="k">5</span>Frase de posicionamento</h3>
+  <div class="quote">Bruxa das Rosas: verdade com espinho, magia com método.</div>
+</section>
+
+<!-- PARTE 3 -->
+<section class="part" id="editorial">
+  <div class="part-head"><span class="n">PARTE 3</span><h2>Linha editorial e comunicação</h2></div>
+
+  <h3><span class="k">1</span>Pilares de conteúdo</h3>
+  <div class="tblwrap"><table class="tbl">
+    <tr><th>Pilar</th><th>Funil</th><th>O que entra</th></tr>
+    <tr><td><b>Tarô sem rodeio</b></td><td>Topo</td><td>Verdades afiadas sobre padrões, escolhas e recados das cartas. O pilar que puxa alcance.</td></tr>
+    <tr><td><b>Ex e amor sem ilusão</b></td><td>Topo e meio</td><td>Ex, visualizado, recaída, orgulho, o que perguntar ao tarô sobre amor.</td></tr>
+    <tr><td><b>Hoodoo explicado</b></td><td>Meio</td><td>O que é a tradição, pote de mel, velas, banhos, abertura de caminhos.</td></tr>
+    <tr><td><b>Bastidores da Bruxa</b></td><td>Meio</td><td>Altar, rosas, rituais de preparo, rotina, café e baralho.</td></tr>
+    <tr><td><b>Feedbacks reais</b></td><td>Fundo</td><td>Prints autorizados, as perguntas mais comuns em 3.000 atendimentos.</td></tr>
+    <tr><td><b>Agenda e ofertas</b></td><td>Fundo</td><td>Combo da virada, Mandala do ano, como funciona o jogo, perguntas frequentes.</td></tr>
+  </table></div>
+
+  <h3><span class="k">2</span>Tom por formato</h3>
+  <div class="grid2">
+    <div class="box"><h4>Reels</h4><p>Cena de 7 segundos, um take, sem fala, à meia-luz, música marcante. O texto na tela é uma frase afiada que faz a mulher se sentir lida. A legenda aconselha e leva ao direct.</p></div>
+    <div class="box"><h4>Carrossel</h4><p>Lista com opinião. Cada slide é uma frase que dá vontade de mandar para a amiga. Primeiro slide provoca, último pede ação.</p></div>
+    <div class="box"><h4>Estático</h4><p>Frase de efeito em tipografia grande, vermelho sobre preto, ou foto do altar. Feito para ser salvo e compartilhado.</p></div>
+    <div class="box"><h4>Stories</h4><p>A Bruxa das Rosas falando, rindo, mostrando o dia. É aqui que entram as selfies, o rosto e as conversas. Enquete e caixinha todos os dias.</p></div>
+  </div>
+
+  <h3><span class="k">3</span>Regras de comunicação</h3>
+  <div class="grid2">
+    <div class="box"><span class="flag g">Sempre</span><ul class="clean">
+      <li>Falar como amiga afiada: "você", "te", "pra", frases curtas.</li>
+      <li>Apontar a situação com franqueza e oferecer um caminho no final.</li>
+      <li>Explicar o ritual antes de vender o trabalho.</li>
+      <li>Repetir: valor fechado antes, sigilo, online para todo o Brasil.</li>
+      <li>Usar feedback só com autorização e sem nome de terceiros.</li>
+      <li>Atender somente maiores de 18 anos.</li>
+    </ul></div>
+    <div class="box"><span class="flag r">Nunca</span><ul class="clean">
+      <li>Prometer resultado, prazo ou que alguém vai voltar, amar ou namorar.</li>
+      <li>Usar vingança, "fazer o ser amado", amarração ou "trago de volta" em gancho, legenda ou hashtag.</li>
+      <li>Ironizar a cliente. O espinho é para a situação.</li>
+      <li>Fazer jogo sobre celebridades ou pessoas reais identificáveis.</li>
+      <li>Expor previsões de consulentes, mesmo anônimas, sem autorização.</li>
+      <li>Falar mal de outras tradições ou de outras cartomantes.</li>
+    </ul></div>
+  </div>
+
+  <h3><span class="k">4</span>Paleta de sentimentos</h3>
+  <div class="funil">
+    <div class="box"><h4>Topo</h4><p>Riso de reconhecimento ("ela me leu"), provocação, vontade de marcar a amiga.</p></div>
+    <div class="box"><h4>Meio</h4><p>Curiosidade pelo Hoodoo, respeito pela técnica, confiança no processo.</p></div>
+    <div class="box"><h4>Fundo</h4><p>Coragem para agir, sensação de retomar o comando, tranquilidade com o valor fechado.</p></div>
+  </div>
+</section>
+
+<!-- ALCANCE E SEGURANÇA -->
+<section class="part" id="alcance">
+  <div class="part-head"><span class="n">AJUSTES</span><h2>Alcance e segurança da conta</h2></div>
+  <div class="grid2">
+    <div class="box"><h4>Antes do dia 1</h4><ul class="clean">
+      <li>Conta profissional, categoria "Criador(a) de conteúdo digital".</li>
+      <li>Trocar o @ para a versão sem o "ss" duplicado.</li>
+      <li>Nova bio da campanha e link direto para o WhatsApp.</li>
+      <li>Arquivar (sem apagar) os reels "Feitiço da Paixão", "Vai namorar comigo sim" e "Como se vingar...".</li>
+      <li>Arquivar a série sobre o Gustavo Lima.</li>
+      <li>Renomear os destaques: Comece aqui, Jogos, Hoodoo, Feedback, Mandala do ano.</li>
+      <li>Fixar no topo os posts dos dias 2, 3 e 7 assim que forem publicados.</li>
+    </ul></div>
+    <div class="box"><h4>Para o alcance sair da bolha</h4><ul class="clean">
+      <li>Texto na tela já no primeiro frame, letra grande, no terço central.</li>
+      <li>Gancho que fala de uma situação de quem assiste, nunca da vida da Bruxa.</li>
+      <li>Responder todo comentário na primeira hora. O Instagram mostra mais o que gera conversa.</li>
+      <li>Palavra-chave no CTA (EX, AMOR, CAMINHO): gera comentário e abre o direct.</li>
+      <li>3 a 5 hashtags neutras: #tarot, #taro, #hoodoo, #bruxaria, #espiritualidade.</li>
+      <li>Abrir "Configurações › Status da conta" toda segunda e corrigir avisos no mesmo dia.</li>
+    </ul></div>
+  </div>
+
+  <h3><span class="k">✓</span>Rotina de produção enxuta</h3>
+  <div class="box"><ul class="clean">
+    <li><strong>Um bloco de 40 minutos por semana, à noite:</strong> gravar os 3 reels à luz de vela (takes de 7 segundos) e fotografar o altar para os estáticos.</li>
+    <li><strong>Uma hora por semana:</strong> montar carrosséis e estáticos no Canva com os textos deste documento e agendar pelo Meta Business Suite.</li>
+    <li><strong>Stories em três momentos:</strong> café da manhã com o baralho, um bastidor de atendimento à tarde e o altar à noite.</li>
+    <li>Trechos <mark>[entre colchetes]</mark> precisam da informação real da Bruxa das Rosas.</li>
+  </ul></div>
+</section>
+
+<!-- PARTE 4 -->
+<section class="part" id="calendario">
+  <div class="part-head"><span class="n">PARTE 4</span><h2>Calendário de 30 dias</h2></div>
+  <p class="lead" style="margin-bottom:16px">Por semana: 3 reels, 2 carrosséis, 2 estáticos e 5 stories por dia. O calendário foi pensado para o dia 1 cair na segunda, 21 de dezembro: as duas primeiras semanas cobrem Natal e virada, e as duas últimas, o começo de janeiro. Toque em cada dia para abrir o roteiro e marque quando publicar.</p>
+
+  <div class="prog">
+    <div class="seal" id="seal"><div><span class="ico" id="sealIco">◎</span><span id="sealTxt">Sem selo</span></div></div>
+    <div class="wrapbar">
+      <h4>Seu progresso</h4>
+      <div class="count"><span id="cnt">0</span><small>/30 dias</small></div>
+      <div class="bigbar"><i id="bigBar"></i></div>
+      <div class="marks"><span>0</span><span>Bronze 10</span><span>Prata 20</span><span>Ouro 30</span></div>
+      <div class="next" id="nextTxt">Faltam 10 dias para o selo bronze.</div>
+    </div>
+  </div>
+
+  <div class="filters" id="filters">
+    <button class="chip on" data-f="all">Todos</button>
+    <button class="chip" data-f="Reel">Reels</button>
+    <button class="chip" data-f="Carrossel">Carrosséis</button>
+    <button class="chip" data-f="Estático">Estáticos</button>
+    <button class="chip" data-f="pend">Pendentes</button>
+    <span class="sp"></span>
+    <button class="reset" id="resetBtn">Zerar progresso</button>
+  </div>
+
+  <div id="cal"></div>
+</section>
+
+<!-- META -->
+<section class="part" id="meta">
+  <div class="part-head"><span class="n">META</span><h2>Meta para os próximos 30 dias</h2></div>
+  <div class="box" style="margin-bottom:12px">
+    <p>Ponto de partida: 64 seguidores, 36 posts, reels com média de cerca de 190 visualizações e um reel fora da curva com 2.319. A diferença entre o melhor e a média mostra que o problema está no gancho, e o público existe. Com gancho afiado em todo reel, publicação diária e o pico da virada, dá para mudar de patamar em um mês.</p>
+    <p>Os reels puxam alcance, os carrosséis de Hoodoo geram salvamento e autoridade, e os estáticos de frase geram compartilhamento. A venda vem do direct, pelas palavras-chave.</p>
+  </div>
+  <div class="meta">
+    <div class="box"><b>30 de 30</b><span>publicações no feed, mais stories em pelo menos 25 dias</span></div>
+    <div class="box"><b>250 a 400</b><span>seguidores (de 64 hoje)</span></div>
+    <div class="box"><b>600+</b><span>visualizações médias por reel (hoje cerca de 190)</span></div>
+    <div class="box"><b>1 reel 3.000+</b><span>superando o atual melhor resultado</span></div>
+    <div class="box"><b>40 a 60</b><span>conversas iniciadas pelas palavras-chave no direct ou no WhatsApp</span></div>
+    <div class="box"><b>12 a 20</b><span>jogos de tarô (R$ 1.800 a R$ 3.000 com ticket de R$ 150)</span></div>
+    <div class="box"><b>4 a 8</b><span>trabalhos Hoodoo ou combos (R$ 1.800 a R$ 3.600 com ticket de R$ 450)</span></div>
+    <div class="box"><b>[nº]</b><span>Mandalas do ano vendidas em janeiro (definir meta com o preço real)</span></div>
+    <div class="box"><b>20+</b><span>salvamentos médios por carrossel</span></div>
+  </div>
+  <div class="box" style="margin-top:12px">
+    <h4>Como medir</h4>
+    <p>No dia 1, anote o alcance dos últimos 30 dias no painel profissional. Registre cada conversa numa planilha: data, palavra-chave usada, post de origem, se comprou jogo, trabalho ou Mandala. No dia 30, compare com esta meta e veja quais ganchos trouxeram mais conversa.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <span class="cf-logo" style="color:var(--ouro);display:block"><svg><use href="#cf-logo"/></svg></span>
+  <p>Produzido por CF Performance Digital · <a href="https://www.instagram.com/carolfilippeof" target="_blank" rel="noopener">@carolfilippeof</a></p>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const LOGO_URL = "data:image/png;base64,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";
+
+const DIAS = [
+{d:1,f:"Reel",p:"Ex e amor sem ilusão",t:"Natal esperando mensagem do ex (seg, 21/12)",o:"Abrir a temporada com o tema que mais vende e mostrar a voz afiada desde o primeiro post.",
+g:`Se você vai passar o Natal esperando o ex mandar "feliz natal", a gente precisa conversar.`,
+v:`Take único de 7 segundos: mãos arrumando rosas vermelhas num vaso sobre o altar, vela acesa ao lado, luz quente. Câmera fixa, de frente. Sem fala. Gancho em texto na tela, branco com detalhe vermelho. Música marcante e lenta.`,
+l:`Todo ano é igual. Chega dezembro e metade das mensagens que eu recebo começa com "será que ele vai me procurar no Natal?".
+
+Vou ser sincera com você: se ele mandar, vai ser um "feliz natal" de três palavras, enviado para a lista inteira. E você vai passar a ceia relendo, tentando achar um sentido que não está lá.
+
+Antes de gastar a sua noite nisso, vale entender o que essa pessoa sente hoje e para onde essa história está indo. É isso que o jogo sobre o ex mostra: o momento, o sentimento e a tendência. Sem ilusão e sem passar a mão na cabeça.
+
+Depois você decide se espera, se fala ou se vira a página de vez. O comando volta para você.
+
+Comenta EX que eu te chamo no direct com os horários da semana.`,
+c:`Comentar EX para receber os horários no direct.`,
+st:["Selfie no altar com o texto: 'Temporada de virada aberta'","Enquete: 'Você está esperando mensagem de alguém neste Natal?' Sim / Não / Prefiro não dizer","Compartilhar o reel do dia","Caixinha: 'Me conta, sem nome: qual a sua dúvida sobre o ex?'","Link do WhatsApp com 'Agenda da semana aberta'"]},
+
+{d:2,f:"Carrossel",p:"Hoodoo explicado",t:"O que é Hoodoo",o:"Educar o público sobre o produto de R$ 450 e ocupar a referência do tema em português.",
+g:`Hoodoo: o que é, de onde vem e como eu trabalho com ele`,
+v:`Capa com foto do altar à luz de vela, título em branco e a palavra "Hoodoo" em vermelho. Slides em fundo preto com texto curto, um ícone discreto por slide (vela, raiz, pote, rosa). Fixar no topo do perfil.`,
+s:["Hoodoo: o que é, de onde vem e como eu trabalho com ele","Hoodoo é uma tradição de magia popular nascida no sul dos Estados Unidos.","Ela foi construída por comunidades afro-americanas, misturando saberes africanos, ervas nativas e a fé de quem precisava resolver a vida com o que tinha em casa.","Por isso o Hoodoo é prático. Ele trabalha com objetivos concretos: caminho, dinheiro, amor, proteção.","Os materiais são simples: velas, ervas, raízes, óleos, mel, sal e muita intenção.","Cada trabalho tem uma estrutura: preparo, consagração, acendimento e acompanhamento.","Eu explico o ritual antes de você contratar e fecho o valor por escrito.","O que o Hoodoo não faz: decidir pela outra pessoa ou entregar resultado com data marcada.","O que ele faz: mover energia na direção do que você quer e te deixar pronta para agir.","Quer saber qual trabalho combina com o seu momento? Manda HOODOO no direct."],
+l:`Toda semana alguém me pergunta: "Hoodoo é o quê? É tipo Umbanda?". São tradições diferentes, e essa confusão faz muita gente perder a chance de conhecer uma das tradições mais bonitas e práticas que existem.
+
+O Hoodoo nasceu da resistência. Comunidades afro-americanas preservaram saberes ancestrais e os adaptaram ao que tinham por perto: ervas do quintal, velas, mel, sal. É uma magia de quem precisava resolver problemas reais, com o que estava ao alcance.
+
+É assim que eu trabalho com ele: com objetivos claros, ritual explicado e valor combinado antes. Você sabe o que vai ser feito, como e por quanto tempo o trabalho é conduzido.
+
+Nos próximos dias vou mostrar alguns rituais da tradição por aqui. Salva este post para não perder o fio e manda HOODOO no direct se quiser entender qual trabalho faz sentido para você agora.`,
+c:`Salvar e enviar HOODOO no direct.`,
+st:["Vídeo curto acendendo uma vela no altar","Compartilhar o carrossel com 'Já conhecia o Hoodoo?'","Quiz: 'O Hoodoo nasceu onde?' Estados Unidos / Brasil (resposta: EUA)","Caixinha: 'O que você quer saber sobre Hoodoo?'","Link do WhatsApp"]},
+
+{d:3,f:"Estático",p:"Agenda e ofertas",t:"Combo da virada",o:"Apresentar a oferta sazonal com clareza e valor percebido.",
+g:`Combo da virada: 3 trabalhos Hoodoo para entrar no ano novo com o caminho limpo.`,
+v:`Foto do altar com três velas acesas lado a lado, rosas ao redor. Título em branco, "caminho limpo" em vermelho. Embaixo, em três linhas pequenas: [trabalho 1], [trabalho 2], [trabalho 3]. Rodapé: "Vagas até [data]". Fixar no topo do perfil.`,
+l:`O Combo da virada reúne três trabalhos Hoodoo pensados para a passagem de ano:
+
+[Trabalho 1]: [o que ele trabalha, em uma linha].
+[Trabalho 2]: [o que ele trabalha, em uma linha].
+[Trabalho 3]: [o que ele trabalha, em uma linha].
+
+Os três são preparados e acesos no período da virada, quando a energia de começo de ciclo está mais forte. Você recebe o registro do ritual e as orientações do que fazer da sua parte.
+
+Como tudo aqui: o valor é fechado antes, por escrito, e não muda no meio do caminho. Magia trabalha a energia. As escolhas continuam sendo suas, e é justamente essa combinação que faz o ano andar.
+
+As vagas são limitadas porque cada trabalho é feito à mão, um por um. [Número real de vagas, se houver.]
+
+Manda VIRADA no direct para receber os detalhes e o valor.`,
+c:`Enviar VIRADA no direct.`,
+st:["Três velas no altar com 'Combo da virada aberto'","Compartilhar o post do dia","Texto: o que cada um dos três trabalhos faz, uma linha cada","Enquete: 'Qual área você quer destravar no ano novo?' Dinheiro / Amor / Caminhos","Link do WhatsApp: 'Manda VIRADA'"]},
+
+{d:4,f:"Reel",p:"Tarô sem rodeio",t:"Véspera de Natal (qui, 24/12)",o:"Gerar alcance com tema do dia e identificação imediata.",
+g:`Pra quem vai sentar na ceia hoje e responder "tô focada em mim" pela quinta vez.`,
+v:`Take único de 7 segundos: close na boca passando batom vermelho diante do espelho, luz quente. Câmera fixa. Sem fala. Gancho em texto na tela. Música marcante.`,
+l:`Hoje à noite vai ter tia perguntando do namorado, prima mostrando aliança e alguém lembrando do ex que "era tão bonzinho".
+
+Você vai sorrir, responder "tô focada em mim" e mudar de assunto. Tudo bem. Só não deixa a pergunta dos outros virar a sua noite.
+
+Tirei uma carta para quem vai passar o Natal com o coração dividido: [nome da carta real tirada]. [Recado curto e afiado da carta, em duas ou três linhas.]
+
+Passa o batom, senta na mesa de cabeça erguida e lembra: quem decide o próximo capítulo é você.
+
+Se você quiser entender o que está por trás dessa história, depois das festas a gente olha nas cartas. Manda AMOR no direct.`,
+c:`Enviar AMOR no direct.`,
+st:["Bastidor arrumando-se para a ceia","Compartilhar o reel do dia","Enquete: 'Vai ter pergunta sobre namorado na sua ceia?' Com certeza / Escapei este ano","Texto: 'Feliz Natal, bruxas'","Link do WhatsApp"]},
+
+{d:5,f:"Carrossel",p:"Ex e amor sem ilusão",t:"Orgulho ou amor (sex, 25/12)",o:"Conteúdo altamente compartilhável no dia de maior saudade do ano.",
+g:`7 sinais de que a sua vontade de ver o ex voltar tem mais orgulho do que amor`,
+v:`Capa com uma rosa vermelha caída sobre a toalha escura, título em branco. Slides em preto, um sinal por slide, número em vermelho grande.`,
+s:["7 sinais de que a sua vontade de ver o ex voltar tem mais orgulho do que amor","1. Você quer que ele volte, mas não consegue lembrar de um dia bom dos últimos meses.","2. O que dói mais é imaginar ele feliz com outra.","3. Você quer que ele volte só para você poder terminar.","4. Você checa o story dele, mas não sente falta das conversas.","5. A vontade aparece em datas: Natal, aniversário, sexta à noite.","6. Você já ensaiou o que vai falar quando ele pedir para voltar.","7. As suas amigas comemoraram quando acabou, e você sabe por quê.","Marcou mais de três? Talvez você queira encerrar a história do seu jeito, mais do que retomá-la.","Quer saber o que o tarô diz sobre essa história? Comenta EX."],
+l:`Natal é o dia oficial da saudade do ex. A ceia acaba, a casa silencia, o celular está na mão e a cabeça começa a montar aquele roteiro de reencontro.
+
+Antes de mandar a mensagem, vale uma pergunta honesta: você sente falta dele ou da versão da história em que você não saiu perdendo?
+
+Orgulho machucado parece muito com amor. Os dois doem, os dois não deixam dormir. A diferença é que o orgulho quer um final diferente, e o amor quer a pessoa.
+
+Num jogo sobre o ex, essa é uma das primeiras coisas que aparecem nas cartas. E saber disso poupa meses de espera por algo que você nem queria de verdade.
+
+Manda este carrossel para a amiga que está relendo conversa antiga hoje. E comenta EX se quiser olhar a sua história nas cartas.`,
+c:`Compartilhar com uma amiga e comentar EX.`,
+st:["Bom dia de Natal com café e baralho","Compartilhar o carrossel com 'Quantos você marcou?'","Enquete: 'Saudade ou orgulho?'","Texto: 'Não manda mensagem hoje sem antes ler o carrossel'","Link do WhatsApp"]},
+
+{d:6,f:"Reel",p:"Hoodoo explicado",t:"Pote de mel",o:"Explicar um ritual clássico e apresentar o adoçamento com responsabilidade.",
+g:`Pote de mel: o ritual mais doce do Hoodoo, e o mais mal explicado da internet.`,
+v:`Take único de 7 segundos: mãos fechando um pote de vidro com mel e pétalas de rosa e uma vela pequena acesa sobre a tampa. Câmera fixa, close. Sem fala. Gancho em texto na tela. Música lenta.`,
+l:`O pote de mel, ou honey jar, é um dos trabalhos mais conhecidos do Hoodoo. Mel, ervas, pétalas, um pedido escrito e uma vela acesa sobre a tampa, repetida ao longo de dias.
+
+A ideia é adoçar uma situação: deixar uma relação mais leve, amolecer um conflito, facilitar uma conversa, deixar o ambiente de trabalho menos áspero.
+
+O que a internet não conta: o pote de mel não obriga ninguém a sentir nada. Ele trabalha a energia entre as pessoas, e cada uma continua com o próprio livre-arbítrio. Quem promete que alguém vai voltar em X dias com um pote de mel está vendendo outra coisa.
+
+Aqui você recebe o ritual explicado, o acompanhamento das velas e o valor fechado antes de começar.
+
+Salva para lembrar e manda MEL no direct se quiser saber se ele combina com a sua situação.`,
+c:`Salvar e enviar MEL no direct.`,
+st:["Close do pote de mel no altar","Compartilhar o reel do dia","Quiz: 'O pote de mel obriga alguém a te amar?' Sim / Não (resposta: não)","Texto: para quais situações o pote de mel é usado","Link do WhatsApp"]},
+
+{d:7,f:"Estático",p:"Feedbacks reais",t:"Prova dos 3.000 atendimentos",o:"Resolver a distância entre +3.000 atendimentos e 64 seguidores.",
+g:`+3.000 atendimentos. Este é um deles.`,
+v:`Print real de feedback no WhatsApp, com nome e foto apagados, sobre fundo preto com moldura de rosas. Título em branco no topo. Escolher um feedback sobre clareza ou acerto da leitura, nunca sobre "ele voltou em 3 dias". Somente com autorização. Fixar no topo do perfil.`,
+l:`Muita gente chega aqui pela indicação de uma amiga e estranha: "mais de 3.000 atendimentos com tão poucos seguidores?".
+
+A explicação é simples. A maior parte dos meus atendimentos veio do boca a boca e do meu perfil anterior. Este perfil é novo, e é aqui que eu vou mostrar daqui pra frente o que acontece nos jogos.
+
+Este feedback é de uma cliente de [cidade], atendida em [mês]. Ela chegou com [tema geral] e saiu com [o que ela relata: clareza, decisão, alívio].
+
+Não escolho os casos mais surpreendentes para mostrar. Escolho os que representam o que acontece de verdade na maioria dos jogos: a pessoa entende a situação e volta a decidir por conta própria.
+
+Tem mais no destaque Feedback. E se quiser viver isso, manda JOGO no direct.`,
+c:`Ver o destaque Feedback e enviar JOGO no direct.`,
+st:["Repost de feedback (autorizado, sem dados)","Compartilhar o post do dia","Caixinha: 'Clientes, contem como foi o jogo' (publicar só com autorização)","Texto: 'Mais feedbacks no destaque'","Link do WhatsApp"]},
+
+{d:8,f:"Reel",p:"Agenda e ofertas",t:"Lista de metas e caminho (seg, 28/12)",o:"Converter para o Combo da virada na semana decisiva.",
+g:`Você já fez a lista de metas três vezes. Já limpou o caminho por onde elas vão passar?`,
+v:`Take único de 7 segundos: mão escrevendo um pedido num papel pequeno, dobrando e colocando sob uma vela no altar. Câmera fixa, de cima. Sem fala. Gancho em texto na tela. Música marcante.`,
+l:`Toda virada a gente faz a mesma lista: mais dinheiro, menos gente tóxica, um amor que preste. E em março a lista está na gaveta, junto com a do ano passado.
+
+Lista não muda nada sozinha. O que muda é você agir diferente e ter o caminho livre para isso andar.
+
+O Combo da virada existe para essa segunda parte. São três trabalhos Hoodoo acesos no período da passagem de ano, focados em [os três objetivos reais do combo]. Você faz a sua parte nas escolhas. A magia trabalha a energia ao redor.
+
+Valor fechado antes, ritual explicado por escrito, registro enviado para você.
+
+As vagas fecham em [data]. Manda VIRADA no direct para receber os detalhes.`,
+c:`Enviar VIRADA no direct.`,
+st:["Papel de pedido sob a vela","Compartilhar o reel do dia","Pergunta: 'Qual é a primeira meta da sua lista?'","Texto: 'Combo da virada fecha em [data]'","Link do WhatsApp: 'Manda VIRADA'"]},
+
+{d:9,f:"Carrossel",p:"Tarô sem rodeio",t:"Rituais de virada no automático (ter, 29/12)",o:"Carrossel de alto compartilhamento e salvamento no auge da busca por rituais.",
+g:`Rituais de virada que você faz no automático, e o que cada um significa de verdade`,
+v:`Capa com uvas, lentilha e uma vela branca sobre a mesa escura. Slides em preto com o ritual em vermelho e o significado em branco, com uma alfinetada bem-humorada em cada um.`,
+s:["Rituais de virada que você faz no automático, e o que cada um significa de verdade","Roupa branca: paz e limpeza. Ajuda se você não passar a festa discutindo no grupo da família.","Calcinha vermelha: paixão e amor. Funciona melhor se você não estiver pensando no ex enquanto veste.","Calcinha amarela: prosperidade. Combina com uma planilha de gastos, pode acreditar.","Pular sete ondas: pedidos para Iemanjá, uma por onda. Respeito: é uma oferenda, feita com fé.","Comer lentilha: fartura. A intenção vale mais do que a quantidade no prato.","Romã ou uvas: prosperidade e pedidos. Guarde as sementes na carteira o ano inteiro.","Todo ritual tem a mesma regra: intenção clara e atitude depois.","Qual desses você vai fazer? Comenta aqui e manda pra amiga que faz todos sem saber por quê."],
+l:`Tem gente que faz todos os rituais de virada no mesmo minuto: roupa branca, calcinha de três cores, lentilha, uva, sete ondas. E em fevereiro pergunta por que nada mudou.
+
+Ritual funciona com intenção. Quando você sabe o que cada gesto representa, escolhe aquele que faz sentido para o momento e coloca a sua energia nele. Fazer tudo no automático é jogar intenção para todo lado.
+
+Este ano, escolha um ou dois. Faça com calma, pensando no que quer abrir. E depois da virada, aja na mesma direção. Magia e atitude andam juntas.
+
+Salva este post para a noite do dia 31 e manda para a amiga que vai virar o ano vestindo cinco cores ao mesmo tempo.`,
+c:`Salvar, compartilhar e comentar qual ritual vai fazer.`,
+st:["Mesa com uvas e lentilha","Compartilhar o carrossel","Enquete: 'Qual ritual você nunca deixa de fazer?' Roupa branca / Sete ondas / Lentilha","Texto: 'Intenção clara, atitude depois'","Link do WhatsApp"]},
+
+{d:10,f:"Estático",p:"Agenda e ofertas",t:"Fechamento do Combo da virada (qua, 30/12)",o:"Último chamado para o combo, com prazo real.",
+g:`O Combo da virada fecha hoje às [horário].`,
+v:`Foto das três velas do combo, uma delas já acesa. Frase em branco, horário em vermelho. Rodapé pequeno: "Valor fechado antes. Ritual explicado por escrito."`,
+l:`Os trabalhos do Combo da virada começam a ser preparados amanhã, e por isso as inscrições fecham hoje às [horário].
+
+Se você estava em dúvida, aqui vai o resumo: três trabalhos Hoodoo ([trabalho 1], [trabalho 2] e [trabalho 3]), acesos no período da passagem de ano, com registro do ritual e orientações do que fazer da sua parte.
+
+O valor é fechado antes e não muda. Nenhum trabalho tem prazo de resultado, e eu não prometo o que a magia não entrega. O que eu entrego sempre é o ritual feito com cuidado, do começo ao fim.
+
+Manda VIRADA no direct até às [horário].`,
+c:`Enviar VIRADA no direct até o horário de fechamento.`,
+st:["Velas do combo sendo separadas","Compartilhar o post do dia","Contagem regressiva com o horário de fechamento","Texto: o que está incluído no combo","Link do WhatsApp: 'Últimas horas'"]},
+
+{d:11,f:"Reel",p:"Bastidores da Bruxa",t:"Banho de rosas para a virada (qui, 31/12)",o:"Entregar valor gratuito no dia de maior busca e gerar salvamento.",
+g:`Banho de rosas para a virada: a receita que eu uso há anos está na legenda.`,
+v:`Take único de 7 segundos: mãos soltando pétalas de rosa numa bacia de água morna, luz de vela ao lado. Câmera fixa, de cima. Sem fala. Gancho em texto na tela. Música suave.`,
+l:`Meu presente de virada para você. É simples, é barato e eu faço todo ano.
+
+Você vai precisar de: pétalas de três rosas (brancas para paz, vermelhas para amor próprio ou amarelas para prosperidade), um litro de água, uma colher de mel e um pau de canela.
+
+Como fazer: aqueça a água sem ferver, desligue o fogo e coloque as pétalas, o mel e a canela. Tampe e deixe descansar por 15 minutos. Coe e deixe amornar.
+
+Depois do banho normal, jogue a mistura do pescoço para baixo, mentalizando o que você quer abrir no ano novo. Deixe secar naturalmente, sem esfregar a toalha.
+
+Se você tem pele sensível ou alergia a algum ingrediente, teste antes numa pequena área.
+
+Salva para fazer hoje e me marca nos stories se fizer. Feliz ano novo, bruxas.`,
+c:`Salvar e marcar o perfil nos stories.`,
+st:["Bastidor preparando o banho","Compartilhar o reel com 'A receita está na legenda'","Enquete: 'Vai fazer o banho hoje?' Vou / Já fiz o meu","Texto: 'Repostando quem me marcar'","Feliz ano novo com foto no altar"]},
+
+{d:12,f:"Carrossel",p:"Agenda e ofertas",t:"Mandala do ano (sex, 1/1)",o:"Lançar a Mandala no primeiro dia do ano, quando a vontade de planejar está no auge.",
+g:`Mandala do ano: o que é e o que ela mostra mês a mês`,
+v:`Capa com 12 cartas dispostas em círculo sobre a toalha escura, uma vela no centro. Slides em preto, texto curto, título "Mandala do ano" em vermelho em todos.`,
+s:["Mandala do ano: o que é e o que ela mostra mês a mês","É uma tiragem com 12 cartas, uma para cada mês, dispostas em círculo.","Cada carta mostra a energia principal daquele mês: onde avançar, onde ter cuidado, onde esperar.","Mais uma carta central, que resume o tema do seu ano inteiro.","Você recebe a foto da mandala e a explicação de cada mês [em áudio ou texto].","Serve para planejar: quando investir, quando conversar, quando descansar.","A mandala mostra tendências, e quem conduz o ano continua sendo você.","É o tipo de leitura que você consulta de novo todo começo de mês.","Quer a sua? Manda MANDALA no direct."],
+l:`Primeiro dia do ano é o dia em que todo mundo quer saber o que vem pela frente. A Mandala do ano responde a isso de um jeito organizado: doze meses, doze cartas, um mapa para consultar sempre que precisar.
+
+Diferente de um jogo pontual, a mandala acompanha você o ano inteiro. Em março, você abre o áudio e lembra que aquele mês pedia cautela com dinheiro. Em julho, revê a carta que falava de uma conversa importante.
+
+Ela mostra tendências e energias, e o caminho continua sendo seu. Mas caminhar com o mapa na mão é bem diferente de caminhar no escuro.
+
+As mandalas de janeiro são feitas por ordem de pedido. Manda MANDALA no direct para receber o valor e o prazo.`,
+c:`Enviar MANDALA no direct.`,
+st:["Feliz ano novo com o baralho","Compartilhar o carrossel","Enquete: 'Você quer saber o que o seu ano reserva?' Muito / Tenho medo","Texto: 'Mandalas por ordem de pedido'","Link do WhatsApp: 'Manda MANDALA'"]},
+
+{d:13,f:"Reel",p:"Ex e amor sem ilusão",t:"Ano novo, mesmo ex no story",o:"Alcance com humor e identificação no pós-virada.",
+g:`Ano novo, mesmo ex aparecendo no seu story. Vamos falar sobre isso.`,
+v:`Take único de 7 segundos: câmera na altura do peito, caminhando por uma rua do centro de Vitória da Conquista no fim da tarde. Sem fala. Gancho em texto na tela. Música com batida.`,
+l:`A virada passou, você prometeu que este ano seria diferente, e o primeiro nome na lista de quem viu o seu story é dele.
+
+Ele não curte, não responde, não fala nada. Só aparece. Todo santo dia.
+
+Vamos ser francas: isso pode ser curiosidade, pode ser saudade, pode ser hábito, pode ser só ego conferindo se você ainda está ali. Cada uma dessas respostas pede uma atitude diferente da sua parte, e adivinhar sozinha só gera ansiedade.
+
+No jogo sobre o ex, a gente olha para o que está por trás desse silêncio que assiste tudo. E você decide se bloqueia, se espera ou se ignora com estilo.
+
+Comenta EX se você conhece essa situação.`,
+c:`Comentar EX.`,
+st:["Caminhada pela cidade","Compartilhar o reel do dia","Enquete: 'O ex ainda vê os seus stories?' Sim / Bloqueei / Não sei","Texto: 'Bloquear também é ritual'","Link do WhatsApp"]},
+
+{d:14,f:"Estático",p:"Tarô sem rodeio",t:"A carta mais frequente de dezembro",o:"Gerar comentários e mostrar o volume de atendimentos.",
+g:`A carta que mais saiu nos meus jogos de dezembro foi [nome da carta]. Leia o recado.`,
+v:`Foto real da carta sobre a toalha escura, com rosa ao lado. Título em branco, nome da carta em vermelho.`,
+l:`Em dezembro eu fiz [número real] jogos. E uma carta apareceu mais do que todas: [nome da carta].
+
+[Explicar em duas ou três linhas o que essa carta significa.]
+
+Quando a mesma carta aparece para muita gente ao mesmo tempo, ela costuma falar de um movimento coletivo. O recado dela para quem está começando o ano é: [recado afiado e prático, em uma ou duas frases].
+
+Isso é uma leitura geral. Para saber como essa energia aparece na sua vida, o caminho é o jogo individual.
+
+Essa carta já apareceu para você? Comenta aqui.`,
+c:`Comentar se a carta já apareceu.`,
+st:["Carta do mês sobre o altar","Compartilhar o post do dia","Quiz sobre o significado da carta","Texto: 'Agenda de janeiro aberta'","Link do WhatsApp"]},
+
+{d:15,f:"Reel",p:"Hoodoo explicado",t:"Limpeza de janeiro",o:"Ligar o começo do ano à limpeza energética e aos trabalhos.",
+g:`Janeiro é mês de limpeza. A casa, o celular e o caminho.`,
+v:`Take único de 7 segundos: mão passando um maço de ervas secas fumegando pelo altar, devagar. Câmera fixa, de lado, à meia-luz. Sem fala. Gancho em texto na tela. Música grave.`,
+l:`Começo de ano pede faxina. Na casa, você joga fora o que quebrou. No celular, apaga o contato que só traz confusão. No caminho, tira o peso que veio arrastado do ano passado.
+
+No Hoodoo, a limpeza vem antes de qualquer trabalho de abertura. Ervas, sal, banhos e defumação preparam o terreno. Não adianta pedir prosperidade com a casa energética entupida de coisa velha.
+
+Três passos para fazer hoje: abra todas as janelas por pelo menos uma hora. Passe um pano com água e sal grosso na porta de entrada. E apague uma conversa que você relê só para se machucar.
+
+Se você sente que o peso é maior do que uma faxina resolve, a abertura de caminhos é o próximo passo. Manda CAMINHO no direct.`,
+c:`Enviar CAMINHO no direct.`,
+st:["Defumação do altar","Compartilhar o reel do dia","Enquete: 'Qual faxina você vai fazer hoje?' Casa / Celular / Coração","Dica: sal grosso na porta","Link do WhatsApp"]},
+
+{d:16,f:"Carrossel",p:"Ex e amor sem ilusão",t:"Perguntas sobre o ex",o:"Educar a cliente e qualificar quem chega ao jogo.",
+g:`5 perguntas sobre o ex que valem um jogo. E 3 que eu nem respondo.`,
+v:`Capa com duas cartas viradas e uma rosa entre elas. Slides com a pergunta em vermelho entre aspas e um comentário afiado em branco.`,
+s:["5 perguntas sobre o ex que valem um jogo. E 3 que eu nem respondo.","'O que ele sente por mim hoje?' Vale. Mostra o agora, sem filtro.","'Por que terminou de verdade?' Vale. Às vezes a resposta não é a que você contou para as amigas.","'Existe chance real de reaproximação?' Vale. A tendência aparece nas cartas.","'O que eu preciso entender sobre mim nessa história?' Vale ouro.","'Se eu procurar, como ele vai reagir?' Vale. Poupa muita mensagem mandada no impulso.","As que eu nem respondo: 'Que dia ele volta?' Data exata não sai em carta nenhuma.","'Ele vai sofrer?' Eu leio a sua vida, e a do outro fica fora da mesa.","'Faz ele voltar em 7 dias?' Não. E fuja de quem diz que faz.","Qual pergunta você levaria? Comenta o número do slide."],
+l:`Pergunta ruim gera resposta ruim. E pergunta sobre o ex costuma vir carregada de ansiedade, o que deixa tudo pior.
+
+Neste carrossel estão as perguntas que realmente mostram alguma coisa. E também as três que eu recuso, porque nenhuma tiragem honesta responde: data exata, sofrimento alheio e retorno com prazo.
+
+Quem promete trazer alguém de volta em sete dias está vendendo uma fantasia cara. Eu prefiro te mostrar a situação como ela é, para você decidir com a cabeça no lugar.
+
+No começo de cada jogo, a gente ajusta a pergunta junto. Isso já muda a qualidade da leitura.
+
+Comenta o número da pergunta que você faria hoje.`,
+c:`Comentar o número da pergunta e salvar.`,
+st:["Cartas e rosa sobre a mesa","Compartilhar o carrossel","Caixinha: 'Me manda a sua pergunta sobre o ex, sem nomes'","Responder duas perguntas com franqueza","Link do WhatsApp"]},
+
+{d:17,f:"Estático",p:"Feedbacks reais",t:"Feedback sobre Hoodoo",o:"Prova social do produto de ticket maior.",
+g:`"[Frase real de cliente sobre um trabalho Hoodoo]"
+Exemplo do tipo de frase a buscar: "Ela me explicou tudo antes e me mandou foto de cada etapa."`,
+v:`Card preto com aspas grandes em vermelho, frase em branco, "Cliente, [cidade]" embaixo. Escolher um relato sobre o processo e a transparência, nunca sobre "ele voltou em X dias". Somente com autorização.`,
+l:`Quando alguém contrata um trabalho Hoodoo comigo, recebe três coisas: o ritual explicado antes, o valor fechado por escrito e o registro de cada etapa.
+
+Este relato é de uma cliente de [cidade] que fez [tipo de trabalho, sem termos sensíveis] em [mês]. O que ela destacou foi [o ponto real do relato].
+
+Prefiro mostrar relatos sobre como o trabalho foi conduzido a mostrar promessas cumpridas. Magia trabalha energia, e o resultado depende de muita coisa, inclusive das escolhas de cada pessoa envolvida. O cuidado com o ritual é o que eu controlo, e esse eu entrego sempre.
+
+Tem mais no destaque Feedback. Manda HOODOO no direct para conversar sobre o seu caso.`,
+c:`Enviar HOODOO no direct.`,
+st:["Registro de um ritual (sem dados da cliente)","Compartilhar o feedback","Texto: 'Foto de cada etapa'","Caixinha: 'Dúvidas sobre trabalhos Hoodoo?'","Link do WhatsApp"]},
+
+{d:18,f:"Reel",p:"Tarô sem rodeio",t:"Franqueza do jogo",o:"Transformar a língua afiada em motivo de compra.",
+g:`O tarô não passa pano. Eu também não.`,
+v:`Take único de 7 segundos: close nas mãos de unhas escuras e anéis embaralhando as cartas, vela acesa desfocada ao fundo. Câmera fixa. Sem fala. Gancho em texto na tela. Música marcante.`,
+l:`Se você quer ouvir que vai dar tudo certo, existem muitos perfis por aí. Aqui você vai ouvir o que as cartas mostram.
+
+Já disse para cliente que a relação tinha acabado. Já disse que o emprego dos sonhos ia virar pesadelo se ela aceitasse sem negociar. Já disse que o problema estava no padrão de escolher sempre o mesmo tipo, bem mais do que no ex.
+
+E sabe o que essas clientes me mandaram depois? Obrigada.
+
+Franqueza dói na hora e poupa meses de ilusão. Ela vem sempre com um caminho, porque de nada adianta ouvir a verdade sem saber o que fazer com ela.
+
+Se você está pronta para ouvir sem filtro, manda JOGO no direct.`,
+c:`Enviar JOGO no direct.`,
+st:["Baralho sendo embaralhado","Compartilhar o reel do dia","Enquete: 'Você prefere verdade ou consolo?'","Texto: 'Franqueza com caminho'","Link do WhatsApp"]},
+
+{d:19,f:"Carrossel",p:"Hoodoo explicado",t:"Hoodoo e simpatia de internet",o:"Diferenciar o trabalho dela das receitas genéricas e justificar o ticket.",
+g:`Hoodoo e simpatia de internet: 6 diferenças que ninguém te explica`,
+v:`Capa dividida: à esquerda, print genérico de simpatia (sem marca); à direita, altar real. Slides com a comparação em duas colunas, vermelho e branco.`,
+s:["Hoodoo e simpatia de internet: 6 diferenças que ninguém te explica","1. Origem. A simpatia de internet é copiada de site em site. O Hoodoo tem tradição, linhagem e fundamento.","2. Intenção. A simpatia promete resultado em dias. O Hoodoo trabalha um objetivo com tempo e acompanhamento.","3. Material. Na simpatia, qualquer vela serve. No Hoodoo, cor, erva e óleo têm função.","4. Preparo. A simpatia é feita em cinco minutos. O ritual Hoodoo tem preparo, consagração e acendimento.","5. Acompanhamento. A simpatia acaba quando a vela apaga. O trabalho Hoodoo é observado do começo ao fim.","6. Responsabilidade. Na simpatia, ninguém responde por nada. Aqui, você sabe o que vai ser feito e quanto custa antes.","Simpatia tem o seu valor como gesto de fé. Ela só não substitui um trabalho conduzido por quem estuda a tradição.","Quer entender o que um trabalho Hoodoo faria no seu caso? Manda HOODOO no direct."],
+l:`Já perdi a conta de quantas clientes chegaram dizendo "já fiz uma simpatia que vi no TikTok e não deu nada". Faz sentido. Receita copiada sem fundamento costuma ficar no gesto.
+
+Não tenho nada contra simpatia. Ela é parte da fé popular e muita gente cresceu fazendo. O ponto é que ela tem outro tamanho. Um trabalho Hoodoo tem estrutura, material escolhido com função e alguém acompanhando cada etapa.
+
+É por isso que um trabalho custa o que custa: tempo, material, estudo e cuidado com o ritual do começo ao fim. E mesmo assim, sem promessa de prazo, porque a magia trabalha a energia e você trabalha as escolhas.
+
+Salva este post para quando alguém te mandar uma "simpatia infalível" no grupo.`,
+c:`Salvar e enviar HOODOO no direct.`,
+st:["Altar preparado para um trabalho","Compartilhar o carrossel","Enquete: 'Já fez simpatia de internet?' Já / Nunca","Texto: 'Fundamento faz diferença'","Link do WhatsApp"]},
+
+{d:20,f:"Reel",p:"Bastidores da Bruxa",t:"Rotina da manhã",o:"Humanizar a marca com estética e humor.",
+g:`Café preto, baralho na mesa e zero paciência pra enrolação. Bom dia.`,
+v:`Take único de 7 segundos: xícara de café preto sendo servida, a borda marcada de batom vermelho, baralho fechado ao lado. Câmera fixa, de lado. Sem fala. Gancho em texto na tela. Música com batida leve.`,
+l:`Minha manhã começa sempre igual: café preto, sem açúcar, e o baralho na mesa antes do primeiro atendimento.
+
+Tiro uma carta para mim antes de tirar para qualquer cliente. É o meu jeito de entender com que energia vou trabalhar naquele dia. Hoje saiu [carta real tirada], que fala de [significado curto].
+
+Muita gente imagina a vida de uma bruxa como um filme de terror. A minha tem café, cachorro latindo, boleto, rosa murchando no vaso e uma agenda que eu tento organizar.
+
+A magia mora no meio disso tudo. E é desse lugar real que eu converso com você nos jogos.
+
+Como você toma o seu café? Conta aqui.`,
+c:`Comentar como toma o café.`,
+st:["Café e baralho pela manhã","Carta do dia para os seguidores","Compartilhar o reel do dia","Enquete: 'Café com ou sem açúcar?'","Link do WhatsApp"]},
+
+{d:21,f:"Estático",p:"Agenda e ofertas",t:"Como funciona um jogo",o:"Tirar as dúvidas práticas da compra.",
+g:`Como funciona um jogo comigo, em 4 passos.`,
+v:`Arte em fundo preto com 4 passos numerados em vermelho: 1. Você manda JOGO no direct ou WhatsApp. 2. Escolhe o tema (ex, amor, direção) e combinamos valor e horário. 3. Eu faço a tiragem e envio a foto das cartas com a explicação. 4. Você tira as dúvidas sobre a leitura. Rodapé: "Online para todo o Brasil · Somente maiores de 18 anos".`,
+l:`Atendo do centro de Vitória da Conquista para o Brasil inteiro, e o processo é o mesmo para todo mundo.
+
+Você me chama e conta o tema: ex, amor ou direção de vida. Combinamos valor e horário. Na hora marcada, eu preparo o altar, faço a tiragem e te mando a foto das cartas abertas, com a explicação [em áudio ou texto].
+
+Depois, você pergunta o que quiser sobre o que saiu. Se fizer sentido seguir com um trabalho Hoodoo, você também pode contratar direto, sem jogo antes. Em qualquer caso, o ritual é explicado e o valor é fechado por escrito.
+
+Sigilo total, sempre.
+
+Salva para lembrar e manda JOGO quando quiser começar.`,
+c:`Salvar e enviar JOGO no direct.`,
+st:["Altar pronto para um atendimento","Compartilhar o post do dia","Texto: 'Online para todo o Brasil'","Caixinha: 'Dúvidas sobre o jogo?'","Link do WhatsApp"]},
+
+{d:22,f:"Reel",p:"Ex e amor sem ilusão",t:"Trocar a rosa",o:"Gancho poético e afiado para gerar compartilhamento.",
+g:`Tem rosa que a gente troca. Tem relação também.`,
+v:`Take único de 7 segundos: mão tirando uma rosa murcha do vaso e colocando uma rosa vermelha nova no lugar. Câmera fixa, luz quente. Sem fala. Gancho em texto na tela. Música lenta.`,
+l:`Ninguém deixa uma rosa morta no vaso por meses esperando ela voltar a florescer. A gente agradece, joga fora e coloca uma nova.
+
+Com relação, a gente resiste. Insiste, rega, conversa, dá mais uma chance, mesmo quando todas as folhas já caíram.
+
+Não estou dizendo que toda relação em crise acabou. Algumas só precisam de cuidado. O ponto é saber diferenciar uma da outra, e é aí que o jogo ajuda: ele mostra se ainda existe raiz ou se você está regando uma flor que já secou.
+
+Manda para aquela amiga que está regando rosa murcha há meses. E comenta AMOR se quiser olhar a sua.`,
+c:`Compartilhar e comentar AMOR.`,
+st:["Rosa nova no vaso","Compartilhar o reel do dia","Enquete: 'Você está regando rosa murcha?' Talvez / Já troquei","Texto: 'Raiz ou flor seca? O jogo mostra'","Link do WhatsApp"]},
+
+{d:23,f:"Carrossel",p:"Feedbacks reais",t:"O que eu mais escuto em 3.000 atendimentos",o:"Mostrar experiência com identificação em cada slide.",
+g:`3.000 atendimentos depois: as 7 frases que eu mais escuto`,
+v:`Capa com foto da Bruxa das Rosas no altar, título em branco e "3.000" em vermelho. Slides com a frase entre aspas e uma resposta curta e afiada.`,
+s:["3.000 atendimentos depois: as 7 frases que eu mais escuto","'Eu sei que ele não presta, mas...' O 'mas' é onde mora o problema.","'Eu só quero saber se ele pensa em mim.' Ele pensa. A pergunta é: e daí?","'Minha vida não anda.' Às vezes é energia. Às vezes é medo de dar o primeiro passo.","'Eu nunca acerto no amor.' Talvez você acerte sempre no mesmo tipo.","'Será que eu sou a errada?' Às vezes, sim. E isso é ótimo, porque está nas suas mãos.","'Eu sinto que tem algo travando.' Bora olhar o que é antes de sair acendendo vela.","'Não conta pra ninguém que eu vim aqui.' Nunca contei e nunca vou contar.","Se identificou com alguma? Comenta o número. Se quiser conversar, manda JOGO no direct."],
+l:`Depois de tanto atendimento, você começa a reconhecer as frases antes de a cliente terminar de digitar.
+
+Cada uma delas esconde uma dor parecida: a vontade de ter certeza, o medo de estar errando de novo, o cansaço de esperar. E também a coragem de procurar ajuda, que muita gente subestima.
+
+Eu respondo todas com franqueza e com carinho, mesmo quando parece que é só franqueza. Quem senta à minha mesa sai com a verdade e com um próximo passo.
+
+Comenta o número da frase que você já disse. Prometo não julgar.`,
+c:`Comentar o número da frase e enviar JOGO no direct.`,
+st:["Bastidor de atendimento (sem dados)","Compartilhar o carrossel","Enquete: 'Qual frase você já falou?'","Texto: 'Sigilo sempre'","Link do WhatsApp"]},
+
+{d:24,f:"Estático",p:"Tarô sem rodeio",t:"Frase afiada",o:"Estático feito para compartilhar.",
+g:`Nove dias no visualizado já é uma resposta. As cartas só confirmam.`,
+v:`Tipografia grande sobre fundo preto: "Nove dias no visualizado" em branco, "já é uma resposta" em vermelho, frase final menor. Uma rosa vermelha pequena no canto.`,
+l:`Tem coisa que não precisa de tiragem.
+
+Se a pessoa leu e não respondeu por nove dias, ela já disse alguma coisa. Pode ser falta de interesse, pode ser medo, pode ser confusão. Mas ela escolheu o silêncio, e isso também é escolha.
+
+O tarô entra para mostrar o que está por trás desse silêncio e o que você faz com ele. Esperar mais? Mandar uma última mensagem? Seguir a vida?
+
+O que eu não recomendo é passar mais nove dias relendo a conversa.
+
+Manda para quem precisa ler isso hoje.`,
+c:`Compartilhar com uma amiga.`,
+st:["Celular virado para baixo sobre o altar","Compartilhar o post do dia","Enquete: 'Quanto tempo você já esperou uma resposta?' Horas / Dias / Semanas","Texto: 'Silêncio também é resposta'","Link do WhatsApp"]},
+
+{d:25,f:"Reel",p:"Hoodoo explicado",t:"Cores das velas",o:"Conteúdo educativo de salvamento sobre um fundamento visível.",
+g:`Cada cor de vela tem uma função. Acender qualquer uma é desperdiçar cera.`,
+v:`Take único de 7 segundos: mão riscando um fósforo e acendendo, em sequência, uma vela branca e uma vermelha lado a lado. Câmera fixa, de frente. Sem fala. Gancho em texto na tela. Música lenta.`,
+l:`No Hoodoo e em boa parte da magia com velas, a cor faz parte da intenção. Aqui vai o básico que eu uso:
+
+Branca: limpeza, paz e proteção. Serve para quase tudo quando você está em dúvida.
+Vermelha: amor, paixão e coragem.
+Rosa: afeto, amor próprio e reconciliação.
+Verde: dinheiro, emprego e crescimento.
+Amarela ou dourada: sucesso, prosperidade e clareza.
+Roxa: espiritualidade e intuição.
+Preta: proteção e corte de energias pesadas. Pede mais conhecimento para usar.
+
+A cor sozinha não faz o trabalho. Ela soma à intenção, à erva, ao óleo e ao dia certo. Mas começar pela cor certa já muda bastante.
+
+Salva para a próxima vez que for acender uma vela. E comenta qual cor você mais usa.`,
+c:`Salvar e comentar a cor mais usada.`,
+st:["Velas coloridas sobre o altar","Compartilhar o reel do dia","Quiz: 'Qual cor é ligada ao dinheiro?' Verde / Roxa","Texto: 'A cor soma à intenção'","Link do WhatsApp"]},
+
+{d:26,f:"Carrossel",p:"Agenda e ofertas",t:"Perguntas frequentes",o:"Derrubar as últimas objeções antes da compra.",
+g:`8 perguntas que chegam no meu direct antes do primeiro jogo`,
+v:`Capa com o altar e o título. Slides com a pergunta em vermelho e a resposta em branco. Último slide com fundo vermelho escuro.`,
+s:["8 perguntas que chegam no meu direct antes do primeiro jogo","'Funciona online?' Sim. Atendo o Brasil inteiro e você recebe a foto das cartas.","'Quanto tempo demora?' [Tempo real do jogo e prazo de envio.]","'Como eu pago?' [Formas reais de pagamento.]","'Posso contratar um trabalho sem fazer jogo antes?' Pode. Explico o ritual e fecho o valor antes de começar.","'Tem resultado certo?' Nenhum jogo ou trabalho tem. Quem promete está mentindo.","'Vai ter cobrança extra?' Não. O valor combinado é o final.","'Atende menor de idade?' Não. Somente maiores de 18 anos.","'Alguém vai saber que eu consultei?' Ninguém. Sigilo total.","Ficou outra dúvida? Deixa nos comentários ou manda JOGO no direct."],
+l:`Antes do primeiro jogo, as dúvidas são sempre parecidas. Reuni as principais para você decidir com tudo na mão.
+
+Duas respostas eu faço questão de repetir. A primeira: nenhum jogo ou trabalho espiritual tem resultado certo. A magia trabalha energia, e o livre-arbítrio continua valendo para todo mundo. A segunda: o valor é combinado antes, por escrito, e não muda.
+
+Leitura de tarô e trabalho espiritual são práticas de fé. Podem trazer clareza e direção, e não substituem acompanhamento médico, psicológico ou jurídico.
+
+Deixa a sua dúvida nos comentários. Respondo todas.`,
+c:`Comentar uma dúvida e salvar.`,
+st:["Altar preparado","Compartilhar o carrossel","Caixinha: 'Qual sua dúvida antes do primeiro jogo?'","Responder duas dúvidas","Link do WhatsApp"]},
+
+{d:27,f:"Reel",p:"Agenda e ofertas",t:"Palavra-chave no direct",o:"Converter seguidoras aquecidas em conversas.",
+g:`Manda EX, AMOR ou CAMINHO no direct. O resto a gente resolve no jogo.`,
+v:`Take único de 7 segundos: celular apoiado no altar ao lado de uma vela, uma mão de unhas escuras digitando, tela desfocada. Câmera fixa, de lado. Sem fala. Gancho em texto na tela. Música com batida.`,
+l:`Você acompanha o perfil, salva os posts, manda para as amigas, mas ainda não mandou a primeira mensagem. Eu sei porque vejo quem salva.
+
+A primeira conversa é simples. Manda só uma palavra:
+
+EX, se a dúvida é sobre alguém que já foi.
+AMOR, se é sobre alguém de agora ou que ainda vai chegar.
+CAMINHO, se o que está travado é trabalho, dinheiro ou a vida no geral.
+
+A partir daí eu te explico como funciona, o valor e os horários. Sem compromisso e sem insistência da minha parte.
+
+Quando estiver pronta, é uma palavra só.`,
+c:`Enviar EX, AMOR ou CAMINHO no direct.`,
+st:["Celular sobre o altar","Compartilhar o reel do dia","Texto: 'Uma palavra só: EX, AMOR ou CAMINHO'","Figurinha de link para o WhatsApp","Horários disponíveis da semana"]},
+
+{d:28,f:"Estático",p:"Tarô sem rodeio",t:"Escolha uma rosa",o:"Gerar alto volume de comentários e preparar o conteúdo do dia seguinte.",
+g:`Escolha uma rosa: 1, 2 ou 3. O recado de cada uma sai amanhã.`,
+v:`Foto de cima de três rosas vermelhas sobre a toalha escura, cada uma em cima de uma carta virada, numeradas com pequenos cartões 1, 2 e 3. Título em branco no topo.`,
+l:`Hoje é dia de jogo coletivo.
+
+Olha para as três rosas, respira e escolhe a que chamar mais a sua atenção. Não pensa muito. A primeira escolha costuma ser a mais honesta.
+
+Embaixo de cada rosa tem uma carta. Amanhã eu revelo as três, com o recado de cada uma para o seu momento.
+
+Lembrando: é uma leitura geral, para quem escolheu cada número. Para uma resposta sobre a sua situação específica, o caminho é o jogo individual.
+
+Comenta 1, 2 ou 3 e ativa as notificações para não perder a revelação.`,
+c:`Comentar 1, 2 ou 3.`,
+st:["As três rosas sobre as cartas","Compartilhar o post do dia","Enquete: 'Qual rosa você escolheu?' 1 / 2 / 3","Texto: 'Revelação amanhã'","Link do WhatsApp"]},
+
+{d:29,f:"Reel",p:"Bastidores da Bruxa",t:"Revelação das rosas",o:"Entregar o prometido, fidelizar e levar ao jogo individual.",
+g:`O recado das rosas 1, 2 e 3 está na legenda.`,
+v:`Take único de 7 segundos: mão levantando as três rosas e revelando as cartas embaixo, vela acesa ao fundo. Câmera fixa, de cima. Sem fala. Gancho em texto na tela. Música lenta.`,
+l:`Como prometido.
+
+Rosa 1: [nome da carta real]. [Recado curto e afiado, em duas ou três linhas.]
+
+Rosa 2: [nome da carta real]. [Recado curto.]
+
+Rosa 3: [nome da carta real]. [Recado curto.]
+
+Se o recado bateu forte e você quer entender como ele aparece na sua vida, o jogo individual mostra o cenário completo.
+
+Comenta qual rosa você escolheu e se o recado fez sentido. E manda JOGO no direct se quiser ir mais fundo.`,
+c:`Comentar se o recado fez sentido e enviar JOGO no direct.`,
+st:["Cartas reveladas sobre o altar","Compartilhar o reel com 'Veja o recado da sua rosa'","Enquete: 'O recado fez sentido?' Demais / Um pouco / Nada","Repost de comentários (com permissão)","Link do WhatsApp"]},
+
+{d:30,f:"Carrossel",p:"Agenda e ofertas",t:"Seu janeiro em 3 caminhos",o:"Recapitular a esteira e converter no fechamento do mês.",
+g:`Seu janeiro pode começar por um destes 3 caminhos`,
+v:`Capa com o altar completo à luz de vela. Slides com os três caminhos em vermelho, descrição curta em branco. Último slide com fundo vermelho escuro e o CTA.`,
+s:["Seu janeiro pode começar por um destes 3 caminhos","Caminho 1: Jogo de tarô. Para quem precisa de uma resposta direta sobre o ex, o amor ou a direção da vida.","Caminho 2: Trabalho Hoodoo. Para quem já sabe o que quer mover: caminhos, dinheiro, amor, proteção.","Caminho 3: Mandala do ano. Para quem quer o mapa dos 12 meses para consultar o ano inteiro.","Você pode escolher um, dois ou os três.","Em todos: valor fechado antes, processo explicado e sigilo total.","Em nenhum: promessa de prazo ou resultado.","O comando da sua vida continua sendo seu. Eu só te mostro o caminho com mais clareza.","Manda JOGO, HOODOO ou MANDALA no direct."],
+l:`Foram 30 dias de conversa por aqui: ex, virada, rituais, Hoodoo, verdades que doem um pouco e recados das cartas.
+
+Se você chegou até este post, já sabe como eu trabalho. Falo sem rodeio, explico o ritual antes, fecho o valor por escrito e não prometo o que a magia não entrega.
+
+Agora é com você. Se a dúvida é pontual, o jogo de tarô resolve. Se você já sabe o que quer mover, o trabalho Hoodoo é o caminho. Se quer atravessar o ano com um mapa na mão, a Mandala é para você.
+
+Obrigada a quem comentou, salvou e mandou para as amigas. Este perfil está crescendo por causa de vocês.
+
+Manda a palavra do seu caminho no direct.`,
+c:`Enviar JOGO, HOODOO ou MANDALA no direct.`,
+st:["Agradecimento com selfie no altar","Compartilhar o carrossel","Enquete: 'Qual caminho é o seu?' Jogo / Hoodoo / Mandala","Convite para o Canal do WhatsApp","Link do WhatsApp"]}
+];
+
+const KEY = "cfpd_bruxadasrosas_calendario_2026";
+let estado = {};
+try{ estado = JSON.parse(localStorage.getItem(KEY)) || {}; }catch(e){ estado = {}; }
+const salvar = () => { try{ localStorage.setItem(KEY, JSON.stringify(estado)); }catch(e){} };
+
+const esc = s => s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+const fmt = s => esc(s).replace(/\[([^\]]+)\]/g,'<mark>[$1]</mark>');
+
+function card(x){
+  const done = !!estado[x.d];
+  const slides = x.s ? `<div class="f"><div class="lb">Texto dos slides</div><div class="slides">${x.s.map(t=>`<div class="slide"><div>${fmt(t)}</div></div>`).join("")}</div></div>` : "";
+  const ganchoLb = x.f==="Carrossel" ? "Título do carrossel" : "Gancho na tela";
+  return `<article class="day${done?" done":""}" data-d="${x.d}" data-f="${x.f}">
+    <div class="dh">
+      <div class="dn"><div><small>DIA</small><b>${String(x.d).padStart(2,"0")}</b></div></div>
+      <div class="dt"><span class="fmt ${x.f}">${x.f}</span><span class="pl">${x.p}</span><h5>${esc(x.t)}<span class="chev">▼</span></h5></div>
+      <label class="ck" onclick="event.stopPropagation()"><span>Feito</span><input type="checkbox" ${done?"checked":""} aria-label="Marcar dia ${x.d} como feito"></label>
+    </div>
+    <div class="db">
+      <div class="f"><div class="lb">Objetivo estratégico</div><div class="tx">${fmt(x.o)}</div></div>
+      <div class="f"><div class="lb">${ganchoLb}</div><div class="hook tx">${fmt(x.g)}</div></div>
+      <div class="f"><div class="lb">Sugestão visual</div><div class="tx">${fmt(x.v)}</div></div>
+      ${slides}
+      <div class="f"><div class="lb">Legenda <button class="copy" data-copy="${x.d}">Copiar</button></div><div class="cap">${fmt(x.l)}</div></div>
+      <div class="f"><div class="lb">CTA</div><div class="cta">${fmt(x.c)}</div></div>
+      <div class="f"><div class="lb">Stories do dia (5)</div><ol class="st">${x.st.map(t=>`<li>${fmt(t)}</li>`).join("")}</ol></div>
+    </div>
+  </article>`;
+}
+
+function render(){
+  let html = "";
+  DIAS.forEach((x,i)=>{
+    if(i%7===0){ const w = Math.floor(i/7)+1; html += `<div class="week">${w<=4?"Semana "+w:"Fechamento"}</div>`; }
+    html += card(x);
+  });
+  document.getElementById("cal").innerHTML = html;
+}
+
+const ORDEM = ["nenhum","bronze","prata","ouro"];
+let ultimoNivel = null;
+function atualizar(silencioso){
+  const n = Object.values(estado).filter(Boolean).length;
+  const pct = n/30*100;
+  document.getElementById("cnt").textContent = n;
+  document.getElementById("bigBar").style.width = pct+"%";
+  document.getElementById("miniBar").style.width = pct+"%";
+  document.getElementById("miniTxt").textContent = n+"/30";
+  const seal = document.getElementById("seal"), ico = document.getElementById("sealIco"), txt = document.getElementById("sealTxt"), nx = document.getElementById("nextTxt"), mini = document.getElementById("miniSeal");
+  let nivel = "nenhum";
+  if(n>=30) nivel="ouro"; else if(n>=20) nivel="prata"; else if(n>=10) nivel="bronze";
+  seal.className = "seal" + (nivel!=="nenhum" ? " "+nivel : "");
+  const cores = {nenhum:"var(--line)",bronze:"var(--bronze)",prata:"var(--prata)",ouro:"var(--gold)"};
+  mini.style.background = cores[nivel];
+  if(nivel==="ouro"){ ico.textContent="★"; txt.textContent="Ouro"; nx.textContent="Calendário completo. 30 de 30 dias publicados."; }
+  else if(nivel==="prata"){ ico.textContent="✦"; txt.textContent="Prata"; nx.textContent=`Faltam ${30-n} dias para o selo ouro.`; }
+  else if(nivel==="bronze"){ ico.textContent="◆"; txt.textContent="Bronze"; nx.textContent=`Faltam ${20-n} dias para o selo prata.`; }
+  else { ico.textContent="◎"; txt.textContent="Sem selo"; nx.textContent=`Faltam ${10-n} dias para o selo bronze.`; }
+  if(!silencioso && ultimoNivel!==null && ORDEM.indexOf(nivel) > ORDEM.indexOf(ultimoNivel)){
+    toast(nivel==="ouro" ? "Selo OURO desbloqueado. Mês completo." : `Selo ${nivel.toUpperCase()} desbloqueado.`);
+  }
+  ultimoNivel = nivel;
+}
+
+function toast(m){ const t=document.getElementById("toast"); t.textContent=m; t.classList.add("show"); clearTimeout(t._h); t._h=setTimeout(()=>t.classList.remove("show"),2800); }
+
+let filtro = "all";
+function aplicarFiltro(){
+  document.querySelectorAll(".day").forEach(el=>{
+    const d = el.dataset.d, f = el.dataset.f;
+    const ok = filtro==="all" || f===filtro || (filtro==="pend" && !estado[d]);
+    el.style.display = ok ? "" : "none";
+  });
+  document.querySelectorAll(".week").forEach(w=>{
+    let el = w.nextElementSibling, vis=false;
+    while(el && !el.classList.contains("week")){ if(el.style.display!=="none") vis=true; el=el.nextElementSibling; }
+    w.style.display = vis ? "" : "none";
+  });
+}
+
+document.addEventListener("click", e=>{
+  const cp = e.target.closest(".copy");
+  if(cp){ e.stopPropagation(); const x = DIAS.find(d=>d.d==cp.dataset.copy); const txt = x.l;
+    const fallback = ()=>{ const ta=document.createElement("textarea"); ta.value=txt; document.body.appendChild(ta); ta.select(); try{document.execCommand("copy"); toast("Legenda copiada");}catch(_){} ta.remove(); };
+    if(navigator.clipboard){ navigator.clipboard.writeText(txt).then(()=>toast("Legenda copiada")).catch(fallback); } else fallback();
+    return; }
+  const h = e.target.closest(".dh");
+  if(h){ h.parentElement.classList.toggle("open"); return; }
+  const ch = e.target.closest("#filters .chip");
+  if(ch){ document.querySelectorAll("#filters .chip").forEach(c=>c.classList.remove("on")); ch.classList.add("on"); filtro = ch.dataset.f; aplicarFiltro(); }
+});
+document.addEventListener("change", e=>{
+  if(e.target.matches(".ck input")){
+    const art = e.target.closest(".day"); const d = art.dataset.d;
+    if(e.target.checked) estado[d] = true; else delete estado[d];
+    art.classList.toggle("done", e.target.checked);
+    salvar(); atualizar(false); if(filtro==="pend") aplicarFiltro();
+  }
+});
+document.getElementById("resetBtn").addEventListener("click", ()=>{
+  if(confirm("Zerar todo o progresso marcado no calendário?")){ estado={}; salvar(); render(); atualizar(true); aplicarFiltro(); toast("Progresso zerado"); }
+});
+
+if(LOGO_URL){ document.querySelectorAll(".cf-logo").forEach(el=>{ el.innerHTML = `<img src="${LOGO_URL}" alt="CF Performance Digital" style="height:${el.closest('footer')?112:38}px;width:auto;display:block">`; el.classList.add('logo-badge'); }); }
+
+render(); atualizar(true);
+</script>
+</body>
+</html>
